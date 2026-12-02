@@ -3116,5 +3116,81 @@
         "specialMatch": false
       }
     ]
+  },
+  {
+    "game": "megaMillions",
+    "drawDate": "2026-12-01",
+    "winning": [
+      11,
+      26,
+      29,
+      31,
+      52,
+      10
+    ],
+    "picks": [
+      [
+        2,
+        21,
+        38,
+        39,
+        55,
+        13
+      ],
+      [
+        4,
+        26,
+        59,
+        67,
+        70,
+        15
+      ],
+      [
+        24,
+        28,
+        31,
+        37,
+        53,
+        10
+      ],
+      [
+        4,
+        19,
+        33,
+        36,
+        69,
+        20
+      ],
+      [
+        16,
+        29,
+        35,
+        40,
+        67,
+        16
+      ]
+    ],
+    "results": [
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 1,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 1,
+        "specialMatch": true
+      },
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 1,
+        "specialMatch": false
+      }
+    ]
   }
 ]
