@@ -30,8 +30,21 @@
           <span class="eyebrow">PowerPlayAI · Privacy Policy</span>
         </div>
         <h2>Power Play AI - Privacy Policy</h2>
-      <p><em>Effective Date: October 6, 2026</em> (replaces the September 21, 2026 policy)</p>
+      <p><em>Effective Date: December 9, 2026</em> (adds the Android policy below; previous iOS disclosures follow)</p>
 
+      <h3 id="android">Android app privacy</h3>
+      <p>This section applies to PowerPlayAI for Android, published by Squatchcraft, LLC. The iOS-specific disclosures below do not describe the Android app. Android has no PowerPlayAI account, ads, ticket scanner or usage analytics. Number generation, saved lines, packs and draw-result processing run on your device.</p>
+      <h4>Subscriptions and app security</h4>
+      <p>Google Play processes payments. For subscription verification, the app sends a random installation identifier (also provided to Google Play as an obfuscated account identifier), the purchase token, and a Google Play Integrity token over HTTPS to our service hosted on Cloudflare. Our service asks Google to verify the subscription and app/device integrity and acknowledges eligible purchases. We do not receive your payment-card details. Google Play and Play Integrity process information under Google's privacy terms, including information needed to detect tampering and abuse.</p>
+      <p>Our billing ledger stores a SHA-256 hash derived from the purchase token, the original obfuscated installation identifier when supplied by Google, the product and plan, subscription state, expiry date, renewal status, test-purchase status, acknowledgment status and verification time. These identifiers are pseudonymous, not advertising identifiers. Raw purchase tokens and Integrity payloads are processed for verification but are not retained in this ledger or application logs. Google sends subscription lifecycle notifications through authenticated Google Cloud Pub/Sub to keep these records current.</p>
+      <h4>Retention and your choices</h4>
+      <p>We keep records needed for ongoing subscriptions, including paused subscriptions and those on billing hold. Once Google confirms a subscription has expired, a daily cleanup removes its billing record after the expiry date is more than 90 days old. Canceled pending purchases without an expiry date are removed after 90 days from their last verification. Deleting the app does not cancel a subscription; manage or cancel it in Google Play.</p>
+      <p>The app keeps its installation identifier and purchase tokens awaiting verification in Android's no-backup storage. A queued token is removed after successful server verification. Reinstalling removes that local installation state; Google Play can restore an eligible subscription. Saved lines and settings may be included in Android device backups under your device's settings. You can delete saved lines and packs in the app and control notifications in Android settings.</p>
+      <h4>Public data downloads</h4>
+      <p>The app downloads public lottery results, jackpot information and, for Quantum, published measurement files from squatchcraft.com. Quantum files, the local conditioning key and stream position remain on the device. No saved picks or purchase tokens are sent to the Quantum data feed. Network providers necessarily process connection information, such as an IP address, to deliver these requests. The app does not request location, camera, contacts or advertising-ID access.</p>
+      <p>We do not sell Android user data or use it for advertising. Google and Cloudflare provide the payment, security and hosting services described above. For Android support, privacy questions or a request concerning billing records, contact <a href="mailto:colsonrice@gmail.com">colsonrice@gmail.com</a>. Do not email passwords, private keys or payment-card details. PowerPlayAI is intended for adults of legal lottery-playing age.</p>
+      <hr>
+      <h3>iOS app disclosures</h3>
       <h3>The short version</h3>
       <p>Power Play AI has no accounts, no ads, and sells nothing about you. The prediction models run on your phone. The app does send a small amount of <strong>anonymous</strong> data to our own server so we can publish community results and fix what breaks, and if you choose to scan a paper ticket the photo is read by a third-party AI service. You can turn the usage analytics off in Settings at any time. This page lists exactly what leaves your device and why.</p>
 
