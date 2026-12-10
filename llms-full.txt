@@ -1,0 +1,3733 @@
+# PowerPlayAI: full text
+
+> PowerPlayAI is an iPhone app that generates lottery numbers for Powerball, Mega Millions and EuroMillions with AI-powered engines that run on the device, saves every line, checks it against the real draw and keeps the full record, misses included. It also scans paper tickets. It is for entertainment. Lottery draws are random: no app or model can predict them or change the odds, and PowerPlayAI does not claim to.
+
+Built 2026-12-10. Each section below is one page of https://www.squatchcraft.com. Odds are computed from each game's rules; winning numbers come from public records named on each page.
+
+## Key facts
+- Name: PowerPlayAI (also written "Power Play AI"). Publisher: SquatchCraft LLC, an independent studio in Indiana, USA.
+- Platform: iPhone, with an Apple Watch app and widgets. App Store: https://apps.apple.com/app/id6737205069
+- Games: Powerball and Mega Millions (United States), EuroMillions (Europe).
+- Cost: free to download. Two of four engines (Base, Random Balanced) are free. An optional monthly subscription, Enhanced, adds the Neuron and Quantum engines, unlimited ticket scans and every ticket pack size. No ads, no account.
+- App Store rating: 4.4 out of 5 from 57 ratings, as of 2026-12-10. Current version: 5.6.
+- What it does: makes a line, saves it for its draw, checks it against the winning numbers, keeps the result sealed until the user opens it, and keeps every result, misses included.
+- What it does not do: predict draws, change the odds, sell tickets or confirm prizes.
+- Evidence: the Neuron engine came first of 107 models scored on the same 1,170 real Powerball drawings, measured by how often a line matched at least one main number; replayed 40 times with fresh randomness, 39 runs finished ahead of random picking. Matching one number is not a prize, prize-level results were level with random, the test covers Powerball only, and it describes past drawings.
+- Odds, computed from the rules: Powerball jackpot 1 in 292,201,338 (5 of 69 plus 1 of 26); Mega Millions jackpot 1 in 290,472,336 (5 of 70 plus 1 of 24, since April 8, 2025); EuroMillions jackpot 1 in 139,838,160 (5 of 50 plus 2 of 12).
+- Not affiliated with MUSL, Powerball, Mega Millions or EuroMillions.
+
+---
+
+# AI lottery number generator
+
+URL: https://www.squatchcraft.com/ai-lottery-number-generator/
+Updated: 2026-12-10
+
+Pick a game and tap Generate for a random line right here. For AI-powered picks that are saved, checked against the real draw and scored, hits and misses alike, use the PowerPlayAI app.
+
+Powerball
+
+What this is: a plain random line, like a quick pick, made in your browser with its built-in secure random source. Nothing is sent anywhere or saved. The AI-powered engines run in the app. Generating numbers does not buy a ticket.
+
+Want the AI-powered engines? They run on your iPhone in PowerPlayAI, along with a ticket scanner and a sealed result for every draw.
+
+Download PowerPlayAI, free
+
+## This page and the app, side by side
+
+| | This page | PowerPlayAI on iPhone |
+
+| How a line is made | At random, in your browser | Four engines to choose from: Base learns from draw history, Random Balanced spreads a clean quick pick across the range, and Neuron and Quantum come with the Enhanced subscription |
+
+| Saves your numbers | No | Every line, filed under the draw it’s for |
+
+| Checks the draw | No | Automatically. The result stays sealed until you choose to open it |
+
+| Checks a paper ticket | No | Point the camera at it, or type the numbers in |
+
+| Keeps a record | No | Every result, the misses included |
+
+| Cost | Free | Free to download, with two engines free. No account, no ads |
+
+## What "AI" means here, and what it doesn’t
+
+The engines in the app read past draws on your phone and shape a line from them. That changes which numbers you get. It doesn’t change the odds. Every drawing is random and independent, and every possible line is exactly as likely as every other, whoever or whatever chose it.
+
+So we don’t ask you to take the picks on faith. Our house picks for Powerball and Mega Millions are published before each draw and scored after it (https://www.squatchcraft.com/powerplayai-picks/), and the community results (https://www.squatchcraft.com/powerplayai-dashboard/) show how lines made in the app have done, on good nights and bad ones. Whether a model's picks match more often in practice is something we’re testing in public (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/).
+
+## A generator for each game
+
+Powerball number generator Five numbers from 1 to 69 and one Powerball from 1 to 26. Drawn Monday, Wednesday and Saturday. 292,201,338 possible lines (https://www.squatchcraft.com/powerball-number-generator/)
+Mega Millions number generator Five numbers from 1 to 70 and one Mega Ball from 1 to 24. Drawn Tuesday and Friday. 290,472,336 possible lines (https://www.squatchcraft.com/mega-millions-number-generator/)
+EuroMillions number generator Five numbers from 1 to 50 and two Lucky Stars from 1 to 12. Drawn Tuesday and Friday. 139,838,160 possible lines (https://www.squatchcraft.com/euromillions-number-generator/)
+
+## Questions people ask
+
+**Is this lottery number generator free?**
+
+Yes. The generator on this page is free, needs no account and has no limit. The PowerPlayAI app is free to download too, with two of its four engines free to use.
+
+**Are the numbers really random?**
+
+Yes. Each line is drawn with your browser's built-in secure random source, without repeats, the same way a quick pick at a shop works. Nothing is sent to us and nothing is stored.
+
+**Can AI predict lottery numbers?**
+
+In theory no: a fair draw is random. We’re testing it in public anyway. Every line the Enhanced model makes is checked against the real draw, and so far those lines have matched at least one main number more often than chance, which may be luck and isn’t a prize. See the live experiment (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/).
+
+**What is the difference between a quick pick and an AI pick?**
+
+A quick pick is plain chance. An AI pick is shaped by a model that has read past draws. Both have the same chance in any single drawing. The difference is in which numbers you end up holding and, in the app, in what happens next: the line is saved, checked and scored for you.
+
+**Which games does it cover?**
+
+Powerball and Mega Millions in the United States, and EuroMillions in Europe. There’s a page for each: Powerball (https://www.squatchcraft.com/powerball-number-generator/), Mega Millions (https://www.squatchcraft.com/mega-millions-number-generator/) and EuroMillions (https://www.squatchcraft.com/euromillions-number-generator/).
+
+**Does generating numbers buy a ticket?**
+
+No. This page and the app make and track numbers. Tickets are bought from an official lottery retailer.
+
+---
+
+# Powerball number generator
+
+URL: https://www.squatchcraft.com/powerball-number-generator/
+Updated: 2026-12-10
+
+Five numbers from 1 to 69 and one Powerball from 1 to 26. Tap Generate for a random line, or get AI-powered Powerball picks in the PowerPlayAI app.
+
+Powerball
+
+What this is: a plain random line, like a quick pick, made in your browser with its built-in secure random source. Nothing is sent anywhere or saved. The AI-powered engines run in the app. Generating numbers does not buy a ticket.
+
+Playing Powerball this week? Make your line in PowerPlayAI and it’s saved for the draw, checked for you, and waiting sealed until you want to look.
+
+Download PowerPlayAI, free
+
+## How Powerball works
+
+Main numbers
+
+5 of 1–69
+
+Powerball
+
+1 of 1–26
+
+Draw days
+
+Monday · Wednesday · Saturday
+
+Possible lines
+
+292,201,338
+
+Powerball is played in the United States and, since July 2026, the United Kingdom. A line is five different main numbers and one Powerball. That makes 292,201,338 possible lines, so any one line has a 1 in 292,201,338 chance of matching every number, however it was chosen.
+
+## What the app adds for Powerball
+
+Four engines. Base learns from Powerball draw history. Random Balanced spreads a clean quick pick across the range. Neuron and Quantum come with the Enhanced subscription. All of them run on your phone.
+
+Ticket packs. The app can make a set of lines that repeats as few numbers as possible. Its Full Pack puts all 69 Powerball main numbers across 14 lines, with one unavoidable repeat. Coverage is arithmetic, not a prediction.
+
+Published picks. Our own Powerball picks go up on the published picks page (https://www.squatchcraft.com/powerplayai-picks/) before every draw and are scored there afterwards.
+
+A sealed result. After the draw, your result waits until you’re ready, then opens ball by ball. You can turn the ceremony off and just see the numbers.
+
+## What "AI" means here, and what it doesn’t
+
+The engines in the app read past draws on your phone and shape a line from them. That changes which numbers you get. It doesn’t change the odds. Every drawing is random and independent, and every possible line is exactly as likely as every other, whoever or whatever chose it.
+
+So we don’t ask you to take the picks on faith. Our house picks for Powerball and Mega Millions are published before each draw and scored after it (https://www.squatchcraft.com/powerplayai-picks/), and the community results (https://www.squatchcraft.com/powerplayai-dashboard/) show how lines made in the app have done, on good nights and bad ones. Whether a model's picks match more often in practice is something we’re testing in public (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/).
+
+## Questions people ask
+
+**How many numbers do I pick for Powerball?**
+
+Five main numbers from 1 to 69 and one Powerball from 1 to 26. The generator on this page follows those rules and never repeats a number within a line.
+
+**When is Powerball drawn?**
+
+Powerball is drawn every Monday, Wednesday and Saturday. The PowerPlayAI app shows a countdown to the next draw and can remind you on draw night without giving away the result.
+
+**Does a number generator change my chances in Powerball?**
+
+No. There are 292,201,338 possible Powerball lines and each is equally likely in every drawing. A generator, an AI model and your own favorite numbers all have the same chance.
+
+**Can I check my Powerball ticket?**
+
+Yes, in the app: point the camera at the ticket or type the numbers in, and it compares each line with the draw.
+
+**Is this the official lottery site?**
+
+No. PowerPlayAI is an independent app and this page isn’t affiliated with Powerball or any lottery operator. Tickets are bought from official retailers.
+
+More generators: all games (https://www.squatchcraft.com/ai-lottery-number-generator/) · Mega Millions number generator (https://www.squatchcraft.com/mega-millions-number-generator/) · EuroMillions number generator (https://www.squatchcraft.com/euromillions-number-generator/)
+
+---
+
+# Mega Millions number generator
+
+URL: https://www.squatchcraft.com/mega-millions-number-generator/
+Updated: 2026-12-10
+
+Five numbers from 1 to 70 and one Mega Ball from 1 to 24. Tap Generate for a random line, or get AI-powered Mega Millions picks in the PowerPlayAI app.
+
+Mega Millions
+
+What this is: a plain random line, like a quick pick, made in your browser with its built-in secure random source. Nothing is sent anywhere or saved. The AI-powered engines run in the app. Generating numbers does not buy a ticket.
+
+Playing Mega Millions this week? Make your line in PowerPlayAI and it’s saved for the draw, checked for you, and waiting sealed until you want to look.
+
+Download PowerPlayAI, free
+
+## How Mega Millions works
+
+Main numbers
+
+5 of 1–70
+
+Mega Ball
+
+1 of 1–24
+
+Draw days
+
+Tuesday · Friday
+
+Possible lines
+
+290,472,336
+
+Mega Millions is played in the United States. A line is five different main numbers and one Mega Ball. That makes 290,472,336 possible lines, so any one line has a 1 in 290,472,336 chance of matching every number, however it was chosen.
+
+## What the app adds for Mega Millions
+
+Four engines. Base learns from Mega Millions draw history. Random Balanced spreads a clean quick pick across the range. Neuron and Quantum come with the Enhanced subscription. All of them run on your phone.
+
+The current rules. Since April 2025 the Mega Ball runs from 1 to 24, and both this page and the app use that range.
+
+Published picks. Our own Mega Millions picks go up on the published picks page (https://www.squatchcraft.com/powerplayai-picks/) before every draw and are scored there afterwards.
+
+A sealed result. After the draw, your result waits until you’re ready, then opens ball by ball. You can turn the ceremony off and just see the numbers.
+
+## What "AI" means here, and what it doesn’t
+
+The engines in the app read past draws on your phone and shape a line from them. That changes which numbers you get. It doesn’t change the odds. Every drawing is random and independent, and every possible line is exactly as likely as every other, whoever or whatever chose it.
+
+So we don’t ask you to take the picks on faith. Our house picks for Powerball and Mega Millions are published before each draw and scored after it (https://www.squatchcraft.com/powerplayai-picks/), and the community results (https://www.squatchcraft.com/powerplayai-dashboard/) show how lines made in the app have done, on good nights and bad ones. Whether a model's picks match more often in practice is something we’re testing in public (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/).
+
+## Questions people ask
+
+**How many numbers do I pick for Mega Millions?**
+
+Five main numbers from 1 to 70 and one Mega Ball from 1 to 24. The generator on this page follows those rules and never repeats a number within a line.
+
+**When is Mega Millions drawn?**
+
+Mega Millions is drawn every Tuesday and Friday. The PowerPlayAI app shows a countdown to the next draw and can remind you on draw night without giving away the result.
+
+**Does a number generator change my chances in Mega Millions?**
+
+No. There are 290,472,336 possible Mega Millions lines and each is equally likely in every drawing. A generator, an AI model and your own favorite numbers all have the same chance.
+
+**Can I check my Mega Millions ticket?**
+
+Yes, in the app: point the camera at the ticket or type the numbers in, and it compares each line with the draw.
+
+**Is this the official lottery site?**
+
+No. PowerPlayAI is an independent app and this page isn’t affiliated with Mega Millions or any lottery operator. Tickets are bought from official retailers.
+
+More generators: all games (https://www.squatchcraft.com/ai-lottery-number-generator/) · Powerball number generator (https://www.squatchcraft.com/powerball-number-generator/) · EuroMillions number generator (https://www.squatchcraft.com/euromillions-number-generator/)
+
+---
+
+# EuroMillions number generator
+
+URL: https://www.squatchcraft.com/euromillions-number-generator/
+Updated: 2026-12-10
+
+Five numbers from 1 to 50 and two Lucky Stars from 1 to 12. Tap Generate for a random line, or get AI-powered EuroMillions picks in the PowerPlayAI app.
+
+EuroMillions
+
+What this is: a plain random line, like a quick pick, made in your browser with its built-in secure random source. Nothing is sent anywhere or saved. The AI-powered engines run in the app. Generating numbers does not buy a ticket.
+
+Playing EuroMillions this week? Make your line in PowerPlayAI and it’s saved for the draw, checked for you, and waiting sealed until you want to look.
+
+Download PowerPlayAI, free
+
+## How EuroMillions works
+
+Main numbers
+
+5 of 1–50
+
+Lucky Stars
+
+2 of 1–12
+
+Draw days
+
+Tuesday · Friday
+
+Possible lines
+
+139,838,160
+
+EuroMillions is played in nine European countries, including the UK, Ireland, France, Spain and Portugal. A line is five different main numbers and two Lucky Stars. That makes 139,838,160 possible lines, so any one line has a 1 in 139,838,160 chance of matching every number, however it was chosen.
+
+## What the app adds for EuroMillions
+
+Four engines. Base learns from EuroMillions draw history. Random Balanced spreads a clean quick pick across the range. Neuron and Quantum come with the Enhanced subscription. All of them run on your phone.
+
+Made for Europe. Where EuroMillions is sold, the app opens straight on it, in English, Spanish, French, German or Portuguese.
+
+Lucky Dip, with a memory. A Lucky Dip at the counter is forgotten the moment it prints. A line made in the app is kept, checked against Tuesday's or Friday's draw, and scored.
+
+A sealed result. After the draw, your result waits until you’re ready, then opens ball by ball. You can turn the ceremony off and just see the numbers.
+
+## What "AI" means here, and what it doesn’t
+
+The engines in the app read past draws on your phone and shape a line from them. That changes which numbers you get. It doesn’t change the odds. Every drawing is random and independent, and every possible line is exactly as likely as every other, whoever or whatever chose it.
+
+So we don’t ask you to take the picks on faith. Our house picks for Powerball and Mega Millions are published before each draw and scored after it (https://www.squatchcraft.com/powerplayai-picks/), and the community results (https://www.squatchcraft.com/powerplayai-dashboard/) show how lines made in the app have done, on good nights and bad ones. Whether a model's picks match more often in practice is something we’re testing in public (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/).
+
+## Questions people ask
+
+**How many numbers do I pick for EuroMillions?**
+
+Five main numbers from 1 to 50 and two Lucky Stars from 1 to 12. The generator on this page follows those rules and never repeats a number within a line.
+
+**When is EuroMillions drawn?**
+
+EuroMillions is drawn every Tuesday and Friday. The PowerPlayAI app shows a countdown to the next draw and can remind you on draw night without giving away the result.
+
+**Does a number generator change my chances in EuroMillions?**
+
+No. There are 139,838,160 possible EuroMillions lines and each is equally likely in every drawing. A generator, an AI model and your own favorite numbers all have the same chance.
+
+**Can I check my EuroMillions ticket?**
+
+Yes, in the app: point the camera at the ticket or type the numbers in, and it compares each line with the draw.
+
+**Is this the official lottery site?**
+
+No. PowerPlayAI is an independent app and this page isn’t affiliated with EuroMillions or any lottery operator. Tickets are bought from official retailers.
+
+More generators: all games (https://www.squatchcraft.com/ai-lottery-number-generator/) · Powerball number generator (https://www.squatchcraft.com/powerball-number-generator/) · Mega Millions number generator (https://www.squatchcraft.com/mega-millions-number-generator/)
+
+---
+
+# Lottery odds calculator
+
+URL: https://www.squatchcraft.com/lottery-odds-calculator/
+Updated: 2026-12-10
+
+Tell it how many numbers you pick and how many are in the machine. It'll tell you the odds, and show its working.
+
+Odds of matching every number
+
+1 in 292,201,338
+
+11,238,513 ways to choose 5 from 69 × 26 ways to choose 1 from 26 = 292,201,338 possible lines.
+
+## How the math works
+
+Lottery odds come down to one question: how many different lines are possible? If you pick k numbers from a pool of n, the count is "n choose k":
+
+n! ÷ (k! × (n − k)!)
+
+For Powerball's main numbers that's 69 choose 5, which is 11,238,513. The Powerball itself is 1 of 26. Multiply the two and you get 292,201,338. One of those lines matches everything, so the jackpot odds are 1 in 292,201,338.
+
+Playing more lines adds chances one at a time. Ten different lines make it 10 in 292,201,338. The odds move exactly as fast as the cost does.
+
+## The odds for each game
+
+Powerball odds Every prize tier, from the jackpot down. Any prize: about 1 in 24.9. Jackpot: 1 in 292,201,338 (https://www.squatchcraft.com/powerball-odds/)
+Mega Millions odds Every prize tier, from the jackpot down. Any prize: about 1 in 23.1. Jackpot: 1 in 290,472,336 (https://www.squatchcraft.com/mega-millions-odds/)
+EuroMillions odds Every prize tier, from the jackpot down. Any prize: about 1 in 13. Jackpot: 1 in 139,838,160 (https://www.squatchcraft.com/euromillions-odds/)
+
+Odds this long call for a good story. PowerPlayAI makes your line, seals the result and keeps the record.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**How do you calculate lottery odds?**
+
+Count the possible lines. The number of ways to choose k numbers from a pool of n is n! / (k! × (n − k)!). If the game has a second pool, work that out the same way and multiply the two. Your odds with one line are 1 in that total.
+
+**What are the odds of matching 5 numbers from 69?**
+
+There are 11,238,513 ways to choose 5 numbers from 69, so the odds of matching all five are 1 in 11,238,513. Add Powerball's 26 red balls and it becomes 1 in 292,201,338.
+
+**Does the order of the numbers matter?**
+
+No. In Powerball, Mega Millions and EuroMillions the numbers can be drawn in any order, which is why the calculation uses combinations and not permutations.
+
+**Do my odds change if I play every week?**
+
+Each draw is a fresh start with the same odds. Playing more draws gives you more separate chances, but no single draw gets easier.
+
+---
+
+# Powerball winning numbers
+
+URL: https://www.squatchcraft.com/powerball-winning-numbers/
+Data through: 2026-12-09
+
+The latest Powerball results, the last 60 draws, and a quick way to see whether your numbers have ever come up.
+
+Wednesday, December 9, 2026
+
+11 19 46 47 60 5
+
+Drawn every Monday, Wednesday and Saturday at 10:59 pm Eastern Time
+
+Latest result
+
+The most recent Powerball winning numbers in our record are 11, 19, 46, 47, 60 and Powerball 5, drawn on Wednesday, December 9, 2026.
+
+Holding a ticket? Scan it with PowerPlayAI and every line is checked against these numbers for you.
+
+Download PowerPlayAI, free
+
+## Have your numbers ever come up?
+
+Type a line. We'll check it against every Powerball draw since October 7, 2015, when today's main-number range began.
+
++
+
+## The last 60 Powerball draws
+
+(Source: New York State open data (data.ny.gov). Powerball shown in color.)
+
+| Draw date | Winning numbers |
+
+| December 9, 2026 | 11 19 46 47 60 5 |
+
+| December 7, 2026 | 3 6 19 60 69 19 |
+
+| December 5, 2026 | 3 8 36 38 44 7 |
+
+| December 2, 2026 | 1 28 34 39 44 16 |
+
+| November 30, 2026 | 1 4 32 51 68 23 |
+
+| November 28, 2026 | 1 25 38 44 67 2 |
+
+| November 25, 2026 | 23 43 57 58 68 12 |
+
+| November 23, 2026 | 7 9 27 40 58 19 |
+
+| November 21, 2026 | 5 29 33 36 45 22 |
+
+| November 18, 2026 | 18 31 43 51 62 12 |
+
+| November 16, 2026 | 17 35 48 60 69 17 |
+
+| November 14, 2026 | 9 44 49 51 68 4 |
+
+| November 11, 2026 | 8 42 45 51 57 17 |
+
+| November 9, 2026 | 13 34 41 45 48 25 |
+
+| November 7, 2026 | 3 36 37 56 61 21 |
+
+| November 4, 2026 | 15 34 41 53 56 21 |
+
+| November 2, 2026 | 7 23 29 64 66 23 |
+
+| October 31, 2026 | 2 4 18 50 56 20 |
+
+| October 28, 2026 | 11 13 16 47 60 13 |
+
+| October 26, 2026 | 18 26 49 50 54 1 |
+
+| October 24, 2026 | 4 5 15 19 55 19 |
+
+| October 21, 2026 | 1 21 44 50 57 5 |
+
+| October 19, 2026 | 8 31 32 42 48 23 |
+
+| October 17, 2026 | 12 13 24 32 35 11 |
+
+| October 14, 2026 | 3 34 37 42 46 20 |
+
+| October 12, 2026 | 22 28 38 51 69 9 |
+
+| October 10, 2026 | 1 4 19 33 51 15 |
+
+| October 7, 2026 | 11 13 14 21 65 19 |
+
+| October 5, 2026 | 16 23 32 36 54 9 |
+
+| October 3, 2026 | 4 42 44 55 59 14 |
+
+| September 30, 2026 | 4 6 23 33 44 13 |
+
+| September 28, 2026 | 17 21 29 42 49 7 |
+
+| September 26, 2026 | 14 40 52 55 57 24 |
+
+| September 23, 2026 | 5 15 26 29 30 14 |
+
+| September 21, 2026 | 2 7 9 17 58 20 |
+
+| September 19, 2026 | 18 30 41 45 68 10 |
+
+| September 16, 2026 | 2 21 24 25 64 7 |
+
+| September 14, 2026 | 19 20 57 61 67 22 |
+
+| September 12, 2026 | 14 16 23 58 69 3 |
+
+| September 9, 2026 | 9 40 42 55 65 23 |
+
+| September 7, 2026 | 15 19 28 39 56 3 |
+
+| September 5, 2026 | 15 40 47 53 59 9 |
+
+| September 2, 2026 | 3 10 29 58 64 14 |
+
+| August 31, 2026 | 11 17 25 37 49 10 |
+
+| August 29, 2026 | 18 56 62 65 67 18 |
+
+| August 26, 2026 | 12 32 45 50 58 2 |
+
+| August 24, 2026 | 3 16 33 38 68 2 |
+
+| August 22, 2026 | 13 31 54 57 65 23 |
+
+| August 19, 2026 | 10 21 58 61 64 17 |
+
+| August 17, 2026 | 8 15 25 49 65 22 |
+
+| August 15, 2026 | 5 8 27 29 63 13 |
+
+| August 12, 2026 | 4 26 66 67 69 9 |
+
+| August 10, 2026 | 6 37 54 55 64 10 |
+
+| August 8, 2026 | 5 9 35 54 63 7 |
+
+| August 5, 2026 | 14 20 59 60 61 25 |
+
+| August 3, 2026 | 8 30 41 48 54 4 |
+
+| August 1, 2026 | 6 17 27 48 50 5 |
+
+| July 29, 2026 | 30 36 40 42 57 2 |
+
+| July 27, 2026 | 6 26 46 58 65 25 |
+
+| July 25, 2026 | 3 4 24 36 47 17 |
+
+## More Powerball
+
+Number frequency Which Powerball numbers have come up most and least, and how long each has been away. (https://www.squatchcraft.com/powerball-number-frequency/)
+Powerball odds The chance of every prize, worked out from the rules. The jackpot is 1 in 292,201,338. (https://www.squatchcraft.com/powerball-odds/)
+How to play Powerball Rules, draw days, what a ticket costs and how prizes work. (https://www.squatchcraft.com/how-to-play-powerball/)
+Number generator A free random Powerball line, made in your browser. (https://www.squatchcraft.com/powerball-number-generator/)
+
+## Questions people ask
+
+**What were the latest Powerball winning numbers?**
+
+The Powerball numbers drawn on Wednesday, December 9, 2026 were 11, 19, 46, 47, 60 and Powerball 5. This page updates after every draw.
+
+**When is the next Powerball draw?**
+
+Powerball is drawn every Monday, Wednesday and Saturday at 10:59 pm Eastern Time. The countdown at the top of this page shows the next one in your local time.
+
+**Where do these numbers come from?**
+
+From New York State open data (data.ny.gov), a public record of each draw. We publish what it reports and nothing else. For anything that matters, such as claiming a prize, check the lottery's own site or an official retailer.
+
+**How soon after the draw are numbers posted?**
+
+The public record usually updates within a few hours of the draw, sometimes the next morning. The PowerPlayAI app checks for you and tells you when your result is ready.
+
+**How long do I have to claim a Powerball prize?**
+
+It depends on where you bought the ticket. Deadlines run from 90 days to a year from the draw date. Check with the lottery in the state where you played, and sign the back of your ticket now.
+
+**Does a number that came up last time come up less often next time?**
+
+No. Each draw is independent. The balls don't know what happened last week. Here's why "due" numbers aren't (https://www.squatchcraft.com/hot-cold-overdue-numbers/).
+
+---
+
+# Mega Millions winning numbers
+
+URL: https://www.squatchcraft.com/mega-millions-winning-numbers/
+Data through: 2026-12-08
+
+The latest Mega Millions results, the last 60 draws, and a quick way to see whether your numbers have ever come up.
+
+Tuesday, December 8, 2026
+
+29 32 42 45 57 15
+
+Drawn every Tuesday and Friday at 11:00 pm Eastern Time
+
+Latest result
+
+The most recent Mega Millions winning numbers in our record are 29, 32, 42, 45, 57 and Mega Ball 15, drawn on Tuesday, December 8, 2026.
+
+Holding a ticket? Scan it with PowerPlayAI and every line is checked against these numbers for you.
+
+Download PowerPlayAI, free
+
+## Have your numbers ever come up?
+
+Type a line. We'll check it against every Mega Millions draw since October 31, 2017, when today's main-number range began.
+
++
+
+## The last 60 Mega Millions draws
+
+(Source: New York State open data (data.ny.gov). Mega Ball shown in color.)
+
+| Draw date | Winning numbers |
+
+| December 8, 2026 | 29 32 42 45 57 15 |
+
+| December 4, 2026 | 10 17 23 33 49 13 |
+
+| December 1, 2026 | 11 26 29 31 52 10 |
+
+| November 27, 2026 | 8 16 18 33 48 19 |
+
+| November 24, 2026 | 38 42 44 45 62 16 |
+
+| November 20, 2026 | 32 35 48 58 61 21 |
+
+| November 17, 2026 | 3 10 19 28 33 21 |
+
+| November 13, 2026 | 10 22 33 49 57 18 |
+
+| November 10, 2026 | 2 18 25 30 65 22 |
+
+| November 6, 2026 | 27 34 44 53 64 1 |
+
+| November 3, 2026 | 4 24 31 62 70 3 |
+
+| October 30, 2026 | 5 10 38 49 68 17 |
+
+| October 27, 2026 | 14 19 21 45 67 3 |
+
+| October 23, 2026 | 3 7 46 49 51 5 |
+
+| October 20, 2026 | 13 28 33 35 48 3 |
+
+| October 16, 2026 | 2 15 31 41 68 11 |
+
+| October 13, 2026 | 11 12 15 40 66 17 |
+
+| October 9, 2026 | 2 7 16 63 70 8 |
+
+| October 6, 2026 | 26 32 42 51 54 22 |
+
+| October 2, 2026 | 6 37 40 41 55 10 |
+
+| September 29, 2026 | 10 15 16 27 64 23 |
+
+| September 25, 2026 | 25 57 58 67 68 16 |
+
+| September 22, 2026 | 7 13 26 37 68 8 |
+
+| September 18, 2026 | 4 9 24 56 68 1 |
+
+| September 15, 2026 | 27 36 43 57 58 16 |
+
+| September 11, 2026 | 3 30 33 53 62 22 |
+
+| September 8, 2026 | 17 30 43 58 66 20 |
+
+| September 4, 2026 | 6 26 34 59 61 24 |
+
+| September 1, 2026 | 1 22 51 61 63 17 |
+
+| August 28, 2026 | 8 17 29 42 55 2 |
+
+| August 25, 2026 | 7 10 47 48 50 14 |
+
+| August 21, 2026 | 1 25 34 48 57 24 |
+
+| August 18, 2026 | 5 19 30 38 59 12 |
+
+| August 14, 2026 | 3 23 27 46 60 11 |
+
+| August 11, 2026 | 1 20 30 46 68 17 |
+
+| August 7, 2026 | 17 20 32 54 57 23 |
+
+| August 4, 2026 | 14 21 51 55 65 21 |
+
+| July 31, 2026 | 4 18 26 43 51 4 |
+
+| July 28, 2026 | 34 48 49 59 70 12 |
+
+| July 24, 2026 | 2 5 42 44 60 1 |
+
+| July 21, 2026 | 25 37 59 68 70 10 |
+
+| July 17, 2026 | 22 34 45 48 55 14 |
+
+| July 14, 2026 | 2 4 10 48 56 22 |
+
+| July 10, 2026 | 2 39 44 46 56 23 |
+
+| July 7, 2026 | 2 31 35 36 63 12 |
+
+| July 3, 2026 | 5 9 29 47 57 16 |
+
+| June 30, 2026 | 26 41 50 53 62 12 |
+
+| June 26, 2026 | 5 13 30 33 52 6 |
+
+| June 23, 2026 | 48 51 60 63 66 20 |
+
+| June 19, 2026 | 13 16 21 26 50 12 |
+
+| June 16, 2026 | 12 20 53 67 70 12 |
+
+| June 12, 2026 | 9 17 24 39 51 3 |
+
+| June 9, 2026 | 9 30 36 38 40 3 |
+
+| June 5, 2026 | 13 30 50 52 66 2 |
+
+| June 2, 2026 | 15 26 43 48 60 12 |
+
+| May 29, 2026 | 19 24 47 59 65 7 |
+
+| May 26, 2026 | 1 5 49 51 59 7 |
+
+| May 22, 2026 | 3 22 34 54 61 8 |
+
+| May 19, 2026 | 10 26 34 56 64 6 |
+
+| May 15, 2026 | 17 23 25 52 61 3 |
+
+## More Mega Millions
+
+Number frequency Which Mega Millions numbers have come up most and least, and how long each has been away. (https://www.squatchcraft.com/mega-millions-number-frequency/)
+Mega Millions odds The chance of every prize, worked out from the rules. The jackpot is 1 in 290,472,336. (https://www.squatchcraft.com/mega-millions-odds/)
+How to play Mega Millions Rules, draw days, what a ticket costs and how prizes work. (https://www.squatchcraft.com/how-to-play-mega-millions/)
+Number generator A free random Mega Millions line, made in your browser. (https://www.squatchcraft.com/mega-millions-number-generator/)
+
+## Questions people ask
+
+**What were the latest Mega Millions winning numbers?**
+
+The Mega Millions numbers drawn on Tuesday, December 8, 2026 were 29, 32, 42, 45, 57 and Mega Ball 15. This page updates after every draw.
+
+**When is the next Mega Millions draw?**
+
+Mega Millions is drawn every Tuesday and Friday at 11:00 pm Eastern Time. The countdown at the top of this page shows the next one in your local time.
+
+**Where do these numbers come from?**
+
+From New York State open data (data.ny.gov), a public record of each draw. We publish what it reports and nothing else. For anything that matters, such as claiming a prize, check the lottery's own site or an official retailer.
+
+**How soon after the draw are numbers posted?**
+
+The public record usually updates within a few hours of the draw, sometimes the next morning. The PowerPlayAI app checks for you and tells you when your result is ready.
+
+**How long do I have to claim a Mega Millions prize?**
+
+It depends on where you bought the ticket. Deadlines run from 90 days to a year from the draw date. Check with the lottery in the state where you played, and sign the back of your ticket now.
+
+**Does a number that came up last time come up less often next time?**
+
+No. Each draw is independent. The balls don't know what happened last week. Here's why "due" numbers aren't (https://www.squatchcraft.com/hot-cold-overdue-numbers/).
+
+---
+
+# Powerball number frequency
+
+URL: https://www.squatchcraft.com/powerball-number-frequency/
+Data through: 2026-12-09
+
+How many times each Powerball number has been drawn since October 7, 2015, when today's main-number range began. Hot, cold and overdue, with one honest caveat attached.
+
+The short answer
+
+Across 1,444 Powerball draws since October 7, 2015, the most drawn main numbers are 21, 61, 64, 28, 23 and the least drawn are 13, 26, 46, 49, 34.
+
+That's history, not a forecast. Every draw is independent, so a hot number is no more likely next time, and an overdue one isn't "due".
+
+## Every main number, 1 to 69
+
+The small figure is how many times the number has been drawn. Brighter means more often.
+
+1
+
+98
+
+2
+
+104
+
+3
+
+117
+
+4
+
+103
+
+5
+
+96
+
+6
+
+110
+
+7
+
+98
+
+8
+
+99
+
+9
+
+98
+
+10
+
+95
+
+11
+
+102
+
+12
+
+106
+
+13
+
+80
+
+14
+
+97
+
+15
+
+99
+
+16
+
+113
+
+17
+
+103
+
+18
+
+108
+
+19
+
+108
+
+20
+
+102
+
+21
+
+128
+
+22
+
+92
+
+23
+
+121
+
+24
+
+101
+
+25
+
+92
+
+26
+
+84
+
+27
+
+119
+
+28
+
+122
+
+29
+
+97
+
+30
+
+103
+
+31
+
+102
+
+32
+
+121
+
+33
+
+119
+
+34
+
+88
+
+35
+
+94
+
+36
+
+121
+
+37
+
+114
+
+38
+
+99
+
+39
+
+110
+
+40
+
+106
+
+41
+
+94
+
+42
+
+102
+
+43
+
+101
+
+44
+
+117
+
+45
+
+105
+
+46
+
+85
+
+47
+
+115
+
+48
+
+95
+
+49
+
+86
+
+50
+
+105
+
+51
+
+96
+
+52
+
+110
+
+53
+
+115
+
+54
+
+101
+
+55
+
+96
+
+56
+
+104
+
+57
+
+103
+
+58
+
+102
+
+59
+
+113
+
+60
+
+99
+
+61
+
+127
+
+62
+
+114
+
+63
+
+117
+
+64
+
+126
+
+65
+
+94
+
+66
+
+103
+
+67
+
+105
+
+68
+
+102
+
+69
+
+119
+
+1,444 draws, October 7, 2015 to December 9, 2026. Source: New York State open data (data.ny.gov).
+
+## Most drawn main numbers
+
+| Number | Times drawn | Last drawn | Draws since |
+
+| 21 | 128 | October 21, 2026 | 21 |
+
+| 61 | 127 | November 7, 2026 | 14 |
+
+| 64 | 126 | November 2, 2026 | 16 |
+
+| 28 | 122 | December 2, 2026 | 3 |
+
+| 23 | 121 | November 25, 2026 | 6 |
+
+| 32 | 121 | November 30, 2026 | 4 |
+
+| 36 | 121 | December 5, 2026 | 2 |
+
+| 27 | 119 | November 23, 2026 | 7 |
+
+| 33 | 119 | November 21, 2026 | 8 |
+
+| 69 | 119 | December 7, 2026 | 1 |
+
+## Least drawn main numbers
+
+| Number | Times drawn | Last drawn | Draws since |
+
+| 13 | 80 | November 9, 2026 | 13 |
+
+| 26 | 84 | October 26, 2026 | 19 |
+
+| 46 | 85 | December 9, 2026 | 0 |
+
+| 49 | 86 | November 14, 2026 | 11 |
+
+| 34 | 88 | December 2, 2026 | 3 |
+
+| 22 | 92 | October 12, 2026 | 25 |
+
+| 25 | 92 | November 28, 2026 | 5 |
+
+| 35 | 94 | November 16, 2026 | 10 |
+
+| 41 | 94 | November 9, 2026 | 13 |
+
+| 65 | 94 | October 7, 2026 | 27 |
+
+## Longest since last drawn
+
+| Number | Times drawn | Last drawn | Draws since |
+
+| 63 | 117 | August 15, 2026 | 50 |
+
+| 10 | 95 | September 2, 2026 | 42 |
+
+| 20 | 102 | September 14, 2026 | 37 |
+
+| 30 | 103 | September 23, 2026 | 33 |
+
+| 52 | 110 | September 26, 2026 | 32 |
+
+| 59 | 113 | October 3, 2026 | 29 |
+
+| 14 | 97 | October 7, 2026 | 27 |
+
+| 65 | 94 | October 7, 2026 | 27 |
+
+| 22 | 92 | October 12, 2026 | 25 |
+
+| 12 | 106 | October 17, 2026 | 23 |
+
+## The last 50 draws
+
+Looking only at the 50 most recent draws, the numbers drawn most are 44 (7), 58 (7), 3 (6), 4 (6), 15 (6), 19 (6), 42 (6), 51 (6). Short windows swing a lot, which is why "hot streaks" come and go.
+
+## Powerball
+
+The Powerball has run from 1 to 26 since October 7, 2015. That's 1,444 draws.
+
+1
+
+60
+
+2
+
+57
+
+3
+
+59
+
+4
+
+67
+
+5
+
+62
+
+6
+
+52
+
+7
+
+49
+
+8
+
+46
+
+9
+
+59
+
+10
+
+51
+
+11
+
+49
+
+12
+
+50
+
+13
+
+54
+
+14
+
+68
+
+15
+
+47
+
+16
+
+41
+
+17
+
+47
+
+18
+
+62
+
+19
+
+54
+
+20
+
+63
+
+21
+
+65
+
+22
+
+49
+
+23
+
+55
+
+24
+
+63
+
+25
+
+61
+
+26
+
+54
+
+Most drawn: 14 (68), 4 (67), 21 (65), 20 (63), 24 (63). Least drawn: 16 (41), 8 (46), 15 (47), 17 (47), 7 (49).
+
+## What chance alone looks like
+
+If every number were perfectly equal, you still wouldn't see equal counts. Over 1,444 draws, each main number should appear about 105 times, and ordinary luck spreads that out: most numbers will land anywhere from 85 to 124.
+
+Right now, 64 of the 69 main numbers are inside that range. In other words, this table looks like what a fair machine produces. The "hot" numbers aren't on a roll. They're the ones luck happened to favor so far.
+
+So use this page for curiosity, for picking numbers you like the look of, or for settling an argument. Just don't expect it to tell you what's next. More on hot, cold and overdue numbers (https://www.squatchcraft.com/hot-cold-overdue-numbers/).
+
+See it as a heatmap. PowerPlayAI shows hot, cold and overdue Powerball numbers and makes you a line in one tap.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**What are the most common Powerball numbers?**
+
+Since October 7, 2015, the most drawn main numbers are 21 (128 times), 61 (127 times), 64 (126 times), 28 (122 times), 23 (121 times). That's across 1,444 draws, as of December 9, 2026.
+
+**What are the least common Powerball numbers?**
+
+Over the same 1,444 draws, the least drawn main numbers are 13 (80), 26 (84), 46 (85), 49 (86), 34 (88).
+
+**Which Powerball numbers are overdue?**
+
+The main numbers that have gone longest without appearing are 63 (50 draws), 10 (42 draws), 20 (37 draws), 30 (33 draws), 52 (32 draws). "Overdue" is only a description. A number that's been away for a while is exactly as likely as any other in the next draw.
+
+**Should I play the hot numbers?**
+
+It makes no difference to your chances. Every Powerball line has the same 1 in 292,201,338 chance of matching all the numbers, whatever came up before. Play the numbers you enjoy.
+
+**Why do some numbers come up more than others?**
+
+Chance is lumpy. Over 1,444 draws you'd expect each main number about 105 times, and luck alone spreads the counts from roughly 85 to 124. 64 of the 69 numbers sit inside that range, which is what random draws look like.
+
+More Powerball: winning numbers (https://www.squatchcraft.com/powerball-winning-numbers/) · odds (https://www.squatchcraft.com/powerball-odds/) · how to play (https://www.squatchcraft.com/how-to-play-powerball/) · number generator (https://www.squatchcraft.com/powerball-number-generator/)
+
+---
+
+# Mega Millions number frequency
+
+URL: https://www.squatchcraft.com/mega-millions-number-frequency/
+Data through: 2026-12-08
+
+How many times each Mega Millions number has been drawn since October 31, 2017, when today's main-number range began. Hot, cold and overdue, with one honest caveat attached.
+
+The short answer
+
+Across 951 Mega Millions draws since October 31, 2017, the most drawn main numbers are 10, 17, 31, 3, 42 and the least drawn are 51, 65, 67, 23, 45.
+
+That's history, not a forecast. Every draw is independent, so a hot number is no more likely next time, and an overdue one isn't "due".
+
+## Every main number, 1 to 70
+
+The small figure is how many times the number has been drawn. Brighter means more often.
+
+1
+
+64
+
+2
+
+67
+
+3
+
+81
+
+4
+
+69
+
+5
+
+60
+
+6
+
+66
+
+7
+
+65
+
+8
+
+75
+
+9
+
+58
+
+10
+
+91
+
+11
+
+76
+
+12
+
+61
+
+13
+
+67
+
+14
+
+78
+
+15
+
+72
+
+16
+
+69
+
+17
+
+85
+
+18
+
+75
+
+19
+
+72
+
+20
+
+73
+
+21
+
+63
+
+22
+
+75
+
+23
+
+56
+
+24
+
+73
+
+25
+
+66
+
+26
+
+73
+
+27
+
+69
+
+28
+
+63
+
+29
+
+71
+
+30
+
+73
+
+31
+
+83
+
+32
+
+63
+
+33
+
+74
+
+34
+
+66
+
+35
+
+58
+
+36
+
+57
+
+37
+
+65
+
+38
+
+79
+
+39
+
+64
+
+40
+
+73
+
+41
+
+60
+
+42
+
+81
+
+43
+
+77
+
+44
+
+68
+
+45
+
+56
+
+46
+
+74
+
+47
+
+59
+
+48
+
+74
+
+49
+
+62
+
+50
+
+56
+
+51
+
+54
+
+52
+
+68
+
+53
+
+65
+
+54
+
+59
+
+55
+
+61
+
+56
+
+68
+
+57
+
+68
+
+58
+
+77
+
+59
+
+71
+
+60
+
+58
+
+61
+
+67
+
+62
+
+71
+
+63
+
+64
+
+64
+
+74
+
+65
+
+54
+
+66
+
+75
+
+67
+
+54
+
+68
+
+64
+
+69
+
+62
+
+70
+
+66
+
+951 draws, October 31, 2017 to December 8, 2026. Source: New York State open data (data.ny.gov).
+
+## Most drawn main numbers
+
+| Number | Times drawn | Last drawn | Draws since |
+
+| 10 | 91 | December 4, 2026 | 1 |
+
+| 17 | 85 | December 4, 2026 | 1 |
+
+| 31 | 83 | December 1, 2026 | 2 |
+
+| 3 | 81 | November 17, 2026 | 6 |
+
+| 42 | 81 | December 8, 2026 | 0 |
+
+| 38 | 79 | November 24, 2026 | 4 |
+
+| 14 | 78 | October 27, 2026 | 12 |
+
+| 43 | 77 | September 15, 2026 | 24 |
+
+| 58 | 77 | November 20, 2026 | 5 |
+
+| 11 | 76 | December 1, 2026 | 2 |
+
+## Least drawn main numbers
+
+| Number | Times drawn | Last drawn | Draws since |
+
+| 51 | 54 | October 23, 2026 | 13 |
+
+| 65 | 54 | November 10, 2026 | 8 |
+
+| 67 | 54 | October 27, 2026 | 12 |
+
+| 23 | 56 | December 4, 2026 | 1 |
+
+| 45 | 56 | December 8, 2026 | 0 |
+
+| 50 | 56 | August 25, 2026 | 30 |
+
+| 36 | 57 | September 15, 2026 | 24 |
+
+| 9 | 58 | September 18, 2026 | 23 |
+
+| 35 | 58 | November 20, 2026 | 5 |
+
+| 60 | 58 | August 14, 2026 | 33 |
+
+## Longest since last drawn
+
+| Number | Times drawn | Last drawn | Draws since |
+
+| 69 | 62 | April 14, 2026 | 68 |
+
+| 39 | 64 | July 10, 2026 | 43 |
+
+| 20 | 73 | August 11, 2026 | 34 |
+
+| 60 | 58 | August 14, 2026 | 33 |
+
+| 47 | 59 | August 25, 2026 | 30 |
+
+| 50 | 56 | August 25, 2026 | 30 |
+
+| 1 | 64 | September 1, 2026 | 28 |
+
+| 59 | 71 | September 4, 2026 | 27 |
+
+| 36 | 57 | September 15, 2026 | 24 |
+
+| 43 | 77 | September 15, 2026 | 24 |
+
+## The last 50 draws
+
+Looking only at the 50 most recent draws, the numbers drawn most are 48 (9), 2 (7), 10 (7), 26 (7), 33 (7), 57 (7), 68 (7), 30 (6). Short windows swing a lot, which is why "hot streaks" come and go.
+
+## Mega Ball
+
+The Mega Ball has run from 1 to 24 since April 8, 2025. That's 175 draws, which is a small sample, so expect these counts to look uneven.
+
+1
+
+10
+
+2
+
+8
+
+3
+
+8
+
+4
+
+6
+
+5
+
+6
+
+6
+
+7
+
+7
+
+9
+
+8
+
+7
+
+9
+
+6
+
+10
+
+9
+
+11
+
+4
+
+12
+
+13
+
+13
+
+4
+
+14
+
+6
+
+15
+
+3
+
+16
+
+12
+
+17
+
+9
+
+18
+
+6
+
+19
+
+6
+
+20
+
+4
+
+21
+
+7
+
+22
+
+7
+
+23
+
+7
+
+24
+
+11
+
+Most drawn: 12 (13), 16 (12), 24 (11), 1 (10), 7 (9). Least drawn: 15 (3), 11 (4), 13 (4), 20 (4), 4 (6).
+
+## What chance alone looks like
+
+If every number were perfectly equal, you still wouldn't see equal counts. Over 951 draws, each main number should appear about 68 times, and ordinary luck spreads that out: most numbers will land anywhere from 53 to 83.
+
+Right now, 68 of the 70 main numbers are inside that range. In other words, this table looks like what a fair machine produces. The "hot" numbers aren't on a roll. They're the ones luck happened to favor so far.
+
+So use this page for curiosity, for picking numbers you like the look of, or for settling an argument. Just don't expect it to tell you what's next. More on hot, cold and overdue numbers (https://www.squatchcraft.com/hot-cold-overdue-numbers/).
+
+See it as a heatmap. PowerPlayAI shows hot, cold and overdue Mega Millions numbers and makes you a line in one tap.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**What are the most common Mega Millions numbers?**
+
+Since October 31, 2017, the most drawn main numbers are 10 (91 times), 17 (85 times), 31 (83 times), 3 (81 times), 42 (81 times). That's across 951 draws, as of December 8, 2026.
+
+**What are the least common Mega Millions numbers?**
+
+Over the same 951 draws, the least drawn main numbers are 51 (54), 65 (54), 67 (54), 23 (56), 45 (56).
+
+**Which Mega Millions numbers are overdue?**
+
+The main numbers that have gone longest without appearing are 69 (68 draws), 39 (43 draws), 20 (34 draws), 60 (33 draws), 47 (30 draws). "Overdue" is only a description. A number that's been away for a while is exactly as likely as any other in the next draw.
+
+**Should I play the hot numbers?**
+
+It makes no difference to your chances. Every Mega Millions line has the same 1 in 290,472,336 chance of matching all the numbers, whatever came up before. Play the numbers you enjoy.
+
+**Why do some numbers come up more than others?**
+
+Chance is lumpy. Over 951 draws you'd expect each main number about 68 times, and luck alone spreads the counts from roughly 53 to 83. 68 of the 70 numbers sit inside that range, which is what random draws look like.
+
+More Mega Millions: winning numbers (https://www.squatchcraft.com/mega-millions-winning-numbers/) · odds (https://www.squatchcraft.com/mega-millions-odds/) · how to play (https://www.squatchcraft.com/how-to-play-mega-millions/) · number generator (https://www.squatchcraft.com/mega-millions-number-generator/)
+
+---
+
+# When's the next draw?
+
+URL: https://www.squatchcraft.com/lottery-draw-times/
+Updated: 2026-12-10
+
+Draw days and times for Powerball, Mega Millions and EuroMillions, with a countdown to each one in your own time zone.
+
+Powerball Monday, Wednesday and Saturday · 10:59 pm Eastern Time
+
+Drawn every Monday, Wednesday and Saturday at 10:59 pm Eastern Time
+
+Mega Millions Tuesday and Friday · 11:00 pm Eastern Time
+
+Drawn every Tuesday and Friday at 11:00 pm Eastern Time
+
+EuroMillions Tuesday and Friday · about 9:05 pm Paris time
+
+Drawn every Tuesday and Friday at about 9:05 pm Paris time
+
+Countdowns use each game's official draw time, shown in your device's time zone.
+
+## Draw days at a glance
+
+| Game | Draw days | Draw time | Where it's drawn |
+
+| Powerball | Monday, Wednesday and Saturday | 10:59 pm Eastern Time | Tallahassee, Florida |
+
+| Mega Millions | Tuesday and Friday | 11:00 pm Eastern Time | Atlanta, Georgia |
+
+| EuroMillions | Tuesday and Friday | About 9:05 pm Paris time | Paris |
+
+Powerball has also been sold in the United Kingdom since July 2026. It's the same drawing, which lands at about 4 am UK time the following morning.
+
+Results are usually public within a few hours of the draw. You'll find them here: Powerball winning numbers (https://www.squatchcraft.com/powerball-winning-numbers/) · Mega Millions winning numbers (https://www.squatchcraft.com/mega-millions-winning-numbers/).
+
+Want the countdown on your lock screen? PowerPlayAI's widgets show the jackpot and the time to the next draw.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**What time is the Powerball drawing?**
+
+Powerball is drawn at 10:59 pm Eastern Time every Monday, Wednesday and Saturday, in Tallahassee, Florida.
+
+**What time is the Mega Millions drawing?**
+
+Mega Millions is drawn at 11:00 pm Eastern Time every Tuesday and Friday, in Atlanta, Georgia.
+
+**What time is the EuroMillions draw?**
+
+EuroMillions is drawn every Tuesday and Friday at about 9:05 pm Paris time, which is about 8:05 pm in the UK and Ireland.
+
+**How late can I buy a ticket?**
+
+Sales close before the draw, and the cut-off depends on where you buy. In the US it's usually one to two hours before a Powerball or Mega Millions drawing. For EuroMillions it's 7:30 pm in the UK and 8:15 pm in France on draw nights. Check with your own lottery, and don't leave it to the last minute.
+
+**Are draws held on holidays?**
+
+Yes. Powerball, Mega Millions and EuroMillions draws go ahead on their usual nights, public holidays included.
+
+---
+
+# How to play Powerball
+
+URL: https://www.squatchcraft.com/how-to-play-powerball/
+Updated: 2026-12-10
+
+Five numbers, one Powerball, Monday, Wednesday or Saturday. Here's everything else worth knowing, in about four minutes.
+
+The short answer
+
+To play Powerball, choose five numbers from 1 to 69 and one Powerball from 1 to 26. A line costs $2. Draws are every Monday, Wednesday and Saturday at 10:59 pm Eastern Time. Match every number for the jackpot, at odds of 1 in 292,201,338; the odds of any prize are about 1 in 24.9.
+
+On this page: Step by step · Cost · Prizes and odds · The jackpot · Where it's sold · Good to know
+
+## Step by step
+
+- Choose five numbers from 1 to 69 and one Powerball from 1 to 26, or ask for a quick pick.
+- Decide whether to add Power Play or, where it's offered, Double Play.
+- Buy your ticket before the sales cut-off, usually an hour or two before the drawing.
+- Check your numbers after the drawing, and sign the back of your ticket.
+
+Main numbers
+
+5 of 1–69
+
+Powerball
+
+1 of 1–26
+
+Draw days
+
+Monday · Wednesday · Saturday
+
+Possible lines
+
+292,201,338
+
+## What it costs
+
+A play costs $2. For $1 more, Power Play multiplies any prize below the jackpot by 2, 3, 4, 5 or 10. The 10X is only in the mix when the advertised jackpot is $150 million or less, and the Match 5 prize with Power Play is always $2 million. In some states, another $1 buys Double Play: a second drawing with your same numbers and a top prize of $10 million.
+
+## Prizes and odds
+
+(Odds are worked out from the rules: 5 from 69 and 1 from 26. Any prize: 1 in 24.9.)
+
+| Match | Prize | Odds |
+
+| 5 + Powerball | Jackpot | 1 in 292,201,338 |
+
+| 5 | $1,000,000 | 1 in 11,688,054 |
+
+| 4 + Powerball | $50,000 | 1 in 913,129 |
+
+| 4 | $100 | 1 in 36,525 |
+
+| 3 + Powerball | $100 | 1 in 14,494 |
+
+| 3 | $7 | 1 in 580 |
+
+| 2 + Powerball | $7 | 1 in 701 |
+
+| 1 + Powerball | $4 | 1 in 92 |
+
+| Powerball only | $4 | 1 in 38.3 |
+
+Prizes shown are for a standard play without Power Play. There's more on what these numbers mean on the Powerball odds page (https://www.squatchcraft.com/powerball-odds/).
+
+## The jackpot
+
+The jackpot starts at $20 million and grows until someone matches all six numbers. You can take it as an annuity, 30 payments over 29 years with each payment 5% bigger than the last, or as a smaller lump sum. The record is $2.04 billion, won on a single ticket in California on November 7, 2022.
+
+## Where it's sold
+
+Powerball is sold in 45 US states, Washington DC, Puerto Rico and the US Virgin Islands. Since July 21, 2026 it's also sold in the United Kingdom, where a line costs £4 and players are in the same drawing. Alabama, Alaska, Hawaii, Nevada and Utah don't sell it.
+
+## Good to know
+
+Prizes below the jackpot are fixed amounts everywhere except California, where they depend on sales and the number of winners. In the US you usually need to be 18 to play, and 19 or 21 in a few states.
+
+Every line has the same chance, however it was chosen. No system, app or lucky shop changes that. Play for fun, set a budget you're happy to lose, and know where to get help (https://www.squatchcraft.com/responsible-play/) if it stops being fun.
+
+Playing Powerball? PowerPlayAI makes your line, saves it for the draw and checks it for you.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**How do you play Powerball?**
+
+Pick five numbers from 1 to 69 and one Powerball from 1 to 26. Match all of them to take the jackpot; match fewer for a smaller prize. Draws are every Monday, Wednesday and Saturday.
+
+**How much does a Powerball ticket cost?**
+
+A play costs $2.
+
+**What are the odds of the Powerball jackpot?**
+
+1 in 292,201,338 for each line. The odds of any prize at all are about 1 in 24.9. Full odds table (https://www.squatchcraft.com/powerball-odds/).
+
+**What days is Powerball drawn?**
+
+Every Monday, Wednesday and Saturday at 10:59 pm Eastern Time, in Tallahassee, Florida. See the next draw in your time zone (https://www.squatchcraft.com/lottery-draw-times/).
+
+**Can I pick my own numbers?**
+
+Yes. You can choose your own or let the terminal pick at random. Both have the same chance. Quick pick or your own numbers? (https://www.squatchcraft.com/quick-pick-vs-choosing-your-own-numbers/)
+
+**Do I have to match the Powerball to get a prize?**
+
+No, but it helps. Matching just the Powerball pays the smallest prize, and you need at least three main numbers to get a prize without it.
+
+More Powerball: odds (https://www.squatchcraft.com/powerball-odds/) · winning numbers (https://www.squatchcraft.com/powerball-winning-numbers/) · number frequency (https://www.squatchcraft.com/powerball-number-frequency/) · number generator (https://www.squatchcraft.com/powerball-number-generator/)
+
+---
+
+# How to play Mega Millions
+
+URL: https://www.squatchcraft.com/how-to-play-mega-millions/
+Updated: 2026-12-10
+
+Five numbers, one Mega Ball, Tuesday or Friday. Here's everything else worth knowing, in about four minutes.
+
+The short answer
+
+To play Mega Millions, choose five numbers from 1 to 70 and one Mega Ball from 1 to 24. A line costs $5. Draws are every Tuesday and Friday at 11:00 pm Eastern Time. Match every number for the jackpot, at odds of 1 in 290,472,336; the odds of any prize are about 1 in 23.1.
+
+On this page: Step by step · Cost · Prizes and odds · The jackpot · Where it's sold · Good to know
+
+## Step by step
+
+- Choose five numbers from 1 to 70 and one Mega Ball from 1 to 24, or ask for a quick pick.
+- Your ticket is printed with its multiplier. There's nothing extra to choose.
+- Buy before the sales cut-off, usually an hour or two before the drawing.
+- Check your numbers after the drawing, and sign the back of your ticket.
+
+Main numbers
+
+5 of 1–70
+
+Mega Ball
+
+1 of 1–24
+
+Draw days
+
+Tuesday · Friday
+
+Possible lines
+
+290,472,336
+
+## What it costs
+
+A play costs $5. Every play comes with a built-in multiplier, picked at random: 2X, 3X, 4X, 5X or 10X. It applies to every prize except the jackpot, so the smallest prize is at least $10 and a Match 5 pays between $2 million and $10 million. There's no separate add-on to buy; the old Megaplier was retired in April 2025.
+
+## Prizes and odds
+
+(Odds are worked out from the rules: 5 from 70 and 1 from 24. Any prize: 1 in 23.1.)
+
+| Match | Prize | Odds |
+
+| 5 + Mega Ball | Jackpot | 1 in 290,472,336 |
+
+| 5 | $1,000,000 | 1 in 12,629,232 |
+
+| 4 + Mega Ball | $10,000 | 1 in 893,761 |
+
+| 4 | $500 | 1 in 38,859 |
+
+| 3 + Mega Ball | $200 | 1 in 13,965 |
+
+| 3 | $10 | 1 in 607 |
+
+| 2 + Mega Ball | $10 | 1 in 665 |
+
+| 1 + Mega Ball | $7 | 1 in 85.8 |
+
+| Mega Ball only | $5 | 1 in 35.2 |
+
+Prizes shown are before the multiplier. There's more on what these numbers mean on the Mega Millions odds page (https://www.squatchcraft.com/mega-millions-odds/).
+
+## The jackpot
+
+The jackpot starts at $50 million. You can take it as an annuity, 30 payments over 29 years with each payment 5% bigger than the last, or as a smaller lump sum. The record is $1.602 billion, won in Florida on August 8, 2023.
+
+## Where it's sold
+
+Mega Millions is sold in 45 US states, Washington DC and the US Virgin Islands. Alabama, Alaska, Hawaii, Nevada and Utah don't sell it.
+
+## Good to know
+
+The game changed on April 8, 2025: the price went from $2 to $5, the Mega Ball pool shrank from 25 to 24, and the multiplier became part of every ticket. If a site or app still offers you a Mega Ball of 25, it's out of date. You usually need to be 18 to play, and 19 or 21 in a few states.
+
+Every line has the same chance, however it was chosen. No system, app or lucky shop changes that. Play for fun, set a budget you're happy to lose, and know where to get help (https://www.squatchcraft.com/responsible-play/) if it stops being fun.
+
+Playing Mega Millions? PowerPlayAI makes your line, saves it for the draw and checks it for you.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**How do you play Mega Millions?**
+
+Pick five numbers from 1 to 70 and one Mega Ball from 1 to 24. Match all of them to take the jackpot; match fewer for a smaller prize. Draws are every Tuesday and Friday.
+
+**How much does a Mega Millions ticket cost?**
+
+A play costs $5.
+
+**What are the odds of the Mega Millions jackpot?**
+
+1 in 290,472,336 for each line. The odds of any prize at all are about 1 in 23.1. Full odds table (https://www.squatchcraft.com/mega-millions-odds/).
+
+**What days is Mega Millions drawn?**
+
+Every Tuesday and Friday at 11:00 pm Eastern Time, in Atlanta, Georgia. See the next draw in your time zone (https://www.squatchcraft.com/lottery-draw-times/).
+
+**Can I pick my own numbers?**
+
+Yes. You can choose your own or let the terminal pick at random. Both have the same chance. Quick pick or your own numbers? (https://www.squatchcraft.com/quick-pick-vs-choosing-your-own-numbers/)
+
+**Do I have to match the Mega Ball to get a prize?**
+
+No, but it helps. Matching just the Mega Ball pays the smallest prize, and you need at least three main numbers to get a prize without it.
+
+More Mega Millions: odds (https://www.squatchcraft.com/mega-millions-odds/) · winning numbers (https://www.squatchcraft.com/mega-millions-winning-numbers/) · number frequency (https://www.squatchcraft.com/mega-millions-number-frequency/) · number generator (https://www.squatchcraft.com/mega-millions-number-generator/)
+
+---
+
+# How to play EuroMillions
+
+URL: https://www.squatchcraft.com/how-to-play-euromillions/
+Updated: 2026-12-10
+
+Five numbers, two Lucky Stars, Tuesday or Friday. Here's everything else worth knowing, in about four minutes.
+
+The short answer
+
+To play EuroMillions, choose five numbers from 1 to 50 and two Lucky Stars from 1 to 12. A line costs €2.50. Draws are every Tuesday and Friday at about 9:05 pm Paris time. Match every number for the jackpot, at odds of 1 in 139,838,160; the odds of any prize are about 1 in 13.
+
+On this page: Step by step · Cost · Prizes and odds · The jackpot · Where it's sold · Good to know
+
+## Step by step
+
+- Choose five numbers from 1 to 50 and two Lucky Stars from 1 to 12, or ask for a Lucky Dip.
+- Add any extras your country offers, if you want them.
+- Buy before sales close on draw night: 7:30 pm in the UK, 8:15 pm in France.
+- Check your numbers after the draw. Results are usually out within the hour.
+
+Main numbers
+
+5 of 1–50
+
+Lucky Stars
+
+2 of 1–12
+
+Draw days
+
+Tuesday · Friday
+
+Possible lines
+
+139,838,160
+
+## What it costs
+
+A line costs €2.50 in most countries and CHF 3.50 in Switzerland. In the UK it's £2.50, which includes automatic entry into Millionaire Maker. Some countries add their own extras: Ireland offers Plus for €1 more, and a French ticket includes My Million.
+
+## Prizes and odds
+
+(Odds are worked out from the rules: 5 from 50 and 2 from 12. Any prize: 1 in 13.)
+
+| Match | Odds |
+
+| 5 + 2 Lucky Stars | 1 in 139,838,160 |
+
+| 5 + 1 Lucky Star | 1 in 6,991,908 |
+
+| 5 | 1 in 3,107,515 |
+
+| 4 + 2 Lucky Stars | 1 in 621,503 |
+
+| 4 + 1 Lucky Star | 1 in 31,075 |
+
+| 3 + 2 Lucky Stars | 1 in 14,125 |
+
+| 4 | 1 in 13,811 |
+
+| 2 + 2 Lucky Stars | 1 in 985 |
+
+| 3 + 1 Lucky Star | 1 in 706 |
+
+| 3 | 1 in 314 |
+
+| 1 + 2 Lucky Stars | 1 in 188 |
+
+| 2 + 1 Lucky Star | 1 in 49.3 |
+
+| 2 | 1 in 21.9 |
+
+There's more on what these numbers mean on the EuroMillions odds page (https://www.squatchcraft.com/euromillions-odds/).
+
+## The jackpot
+
+The jackpot starts at €17 million and rolls over when nobody matches all seven numbers. It's capped at €250 million. It can sit at the cap for four draws, and in the fifth it has to be paid out: if nobody matches everything, it rolls down to the next prize tier. The €250 million cap was reached and won three times in 2025.
+
+## Where it's sold
+
+EuroMillions is played in nine countries: Austria, Belgium, France, Ireland, Luxembourg, Portugal, Spain, Switzerland and the United Kingdom. Everyone is in the same draw.
+
+## Good to know
+
+There are no fixed prize amounts. Each of the 13 prize tiers gets a share of that draw's prize fund, split between the winners in that tier, so prizes change from draw to draw. You need to be 18 to play. Changes are on the way: new rules announced for the draw of March 2, 2027 would raise the jackpot cap and add a 14th prize tier. Not every operator has confirmed them yet, and we'll update this page when they take effect.
+
+Every line has the same chance, however it was chosen. No system, app or lucky shop changes that. Play for fun, set a budget you're happy to lose, and know where to get help (https://www.squatchcraft.com/responsible-play/) if it stops being fun.
+
+Playing EuroMillions? PowerPlayAI makes your line, saves it for the draw and checks it for you.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**How do you play EuroMillions?**
+
+Pick five numbers from 1 to 50 and two Lucky Stars from 1 to 12. Match all of them to take the jackpot; match fewer for a smaller prize. Draws are every Tuesday and Friday.
+
+**How much does a EuroMillions ticket cost?**
+
+A line costs €2.50 in most countries and CHF 3.50 in Switzerland.
+
+**What are the odds of the EuroMillions jackpot?**
+
+1 in 139,838,160 for each line. The odds of any prize at all are about 1 in 13. Full odds table (https://www.squatchcraft.com/euromillions-odds/).
+
+**What days is EuroMillions drawn?**
+
+Every Tuesday and Friday at about 9:05 pm Paris time. See the next draw in your time zone (https://www.squatchcraft.com/lottery-draw-times/).
+
+**Can I pick my own numbers?**
+
+Yes. You can choose your own or let the terminal pick at random. Both have the same chance. Quick pick or your own numbers? (https://www.squatchcraft.com/quick-pick-vs-choosing-your-own-numbers/)
+
+**Do I have to match a Lucky Star to get a prize?**
+
+No. The smallest prize is for two main numbers with no Lucky Stars.
+
+More EuroMillions: odds (https://www.squatchcraft.com/euromillions-odds/) · number generator (https://www.squatchcraft.com/euromillions-number-generator/)
+
+---
+
+# Powerball odds
+
+URL: https://www.squatchcraft.com/powerball-odds/
+Updated: 2026-12-10
+
+The jackpot is 1 in 292,201,338. Here's where that number comes from, the odds of every other prize, and what any of it means for the ticket in your hand.
+
+The short answer
+
+The odds of the Powerball jackpot are 1 in 292,201,338 per line. The odds of any prize are about 1 in 24.9. Every line has the same odds, whether you chose it, a machine did or an app did.
+
+## Odds of every prize
+
+(Odds are worked out from the rules: 5 from 69 and 1 from 26. Any prize: 1 in 24.9.)
+
+| Match | Prize | Odds |
+
+| 5 + Powerball | Jackpot | 1 in 292,201,338 |
+
+| 5 | $1,000,000 | 1 in 11,688,054 |
+
+| 4 + Powerball | $50,000 | 1 in 913,129 |
+
+| 4 | $100 | 1 in 36,525 |
+
+| 3 + Powerball | $100 | 1 in 14,494 |
+
+| 3 | $7 | 1 in 580 |
+
+| 2 + Powerball | $7 | 1 in 701 |
+
+| 1 + Powerball | $4 | 1 in 92 |
+
+| Powerball only | $4 | 1 in 38.3 |
+
+## Where the big number comes from
+
+There are 11,238,513 ways to choose 5 numbers from 69, and 26 possible Powerball numbers. Multiply them and you get 292,201,338 possible lines. Yours is one of them.
+
+Want to check the working, or try another game? Use the odds calculator (https://www.squatchcraft.com/lottery-odds-calculator/).
+
+## What that looks like in real life
+
+- Play one line in every draw, three times a week, and on average you'd wait about 1.9 million years for a jackpot.
+
+- In any one draw, a line matches none of the main numbers 67.8% of the time, exactly one 28.3% of the time, and three or more just 0.18% of the time.
+
+- Of all the lines that get a prize, 92% get one of the two smallest: Powerball only or 1 + Powerball.
+
+None of this is a reason not to play. It's a reason to play for the fun of it, with money you won't miss.
+
+## Why every line has the same odds
+
+The machine doesn't know what was drawn last week, which numbers are popular or how your line was picked. Every one of the 292,201,338 lines is equally likely, every time. Hot numbers, overdue numbers, birthdays, quick picks and AI picks all sit on the same odds. More on hot and cold numbers (https://www.squatchcraft.com/hot-cold-overdue-numbers/).
+
+What your choice of numbers can change is how many people you'd share a jackpot with. That's the quick pick question (https://www.squatchcraft.com/quick-pick-vs-choosing-your-own-numbers/).
+
+Know the odds, enjoy the draw. PowerPlayAI saves your Powerball line and checks it, so draw night takes one tap.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**What are the odds of the Powerball jackpot?**
+
+1 in 292,201,338 for each line you play. There are 292,201,338 possible lines and only one matches every number.
+
+**What are the odds of any Powerball prize?**
+
+About 1 in 24.9. Most of those are the smallest prizes: 92% of all prize-winning lines are in the two lowest tiers.
+
+**Do more lines help?**
+
+Each extra line adds one more chance. Ten different lines make the jackpot odds 1 in 29,220,134, which is ten times as likely and still very unlikely. Cost goes up exactly as fast as your chances do.
+
+**Do some numbers have shorter odds than others?**
+
+No. Every number is equally likely in every draw, and so is every line. 1, 2, 3, 4, 5 is exactly as likely as any line that looks random.
+
+**Can an app or a system change the odds?**
+
+No. An app can choose your numbers, remember them and check them. It can't make them more likely to be drawn. Anyone who says otherwise is selling something.
+
+More Powerball: how to play (https://www.squatchcraft.com/how-to-play-powerball/) · winning numbers (https://www.squatchcraft.com/powerball-winning-numbers/) · number frequency (https://www.squatchcraft.com/powerball-number-frequency/) · number generator (https://www.squatchcraft.com/powerball-number-generator/)
+
+---
+
+# Mega Millions odds
+
+URL: https://www.squatchcraft.com/mega-millions-odds/
+Updated: 2026-12-10
+
+The jackpot is 1 in 290,472,336. Here's where that number comes from, the odds of every other prize, and what any of it means for the ticket in your hand.
+
+The short answer
+
+The odds of the Mega Millions jackpot are 1 in 290,472,336 per line. The odds of any prize are about 1 in 23.1. Every line has the same odds, whether you chose it, a machine did or an app did.
+
+## Odds of every prize
+
+(Odds are worked out from the rules: 5 from 70 and 1 from 24. Any prize: 1 in 23.1.)
+
+| Match | Prize | Odds |
+
+| 5 + Mega Ball | Jackpot | 1 in 290,472,336 |
+
+| 5 | $1,000,000 | 1 in 12,629,232 |
+
+| 4 + Mega Ball | $10,000 | 1 in 893,761 |
+
+| 4 | $500 | 1 in 38,859 |
+
+| 3 + Mega Ball | $200 | 1 in 13,965 |
+
+| 3 | $10 | 1 in 607 |
+
+| 2 + Mega Ball | $10 | 1 in 665 |
+
+| 1 + Mega Ball | $7 | 1 in 85.8 |
+
+| Mega Ball only | $5 | 1 in 35.2 |
+
+## Where the big number comes from
+
+There are 12,103,014 ways to choose 5 numbers from 70, and 24 possible Mega Ball numbers. Multiply them and you get 290,472,336 possible lines. Yours is one of them.
+
+Want to check the working, or try another game? Use the odds calculator (https://www.squatchcraft.com/lottery-odds-calculator/).
+
+## What that looks like in real life
+
+- Play one line in every draw, two times a week, and on average you'd wait about 2.8 million years for a jackpot.
+
+- In any one draw, a line matches none of the main numbers 68.2% of the time, exactly one 28.0% of the time, and three or more just 0.17% of the time.
+
+- Of all the lines that get a prize, 93% get one of the two smallest: Mega Ball only or 1 + Mega Ball.
+
+None of this is a reason not to play. It's a reason to play for the fun of it, with money you won't miss.
+
+## Why every line has the same odds
+
+The machine doesn't know what was drawn last week, which numbers are popular or how your line was picked. Every one of the 290,472,336 lines is equally likely, every time. Hot numbers, overdue numbers, birthdays, quick picks and AI picks all sit on the same odds. More on hot and cold numbers (https://www.squatchcraft.com/hot-cold-overdue-numbers/).
+
+What your choice of numbers can change is how many people you'd share a jackpot with. That's the quick pick question (https://www.squatchcraft.com/quick-pick-vs-choosing-your-own-numbers/).
+
+Know the odds, enjoy the draw. PowerPlayAI saves your Mega Millions line and checks it, so draw night takes one tap.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**What are the odds of the Mega Millions jackpot?**
+
+1 in 290,472,336 for each line you play. There are 290,472,336 possible lines and only one matches every number.
+
+**What are the odds of any Mega Millions prize?**
+
+About 1 in 23.1. Most of those are the smallest prizes: 93% of all prize-winning lines are in the two lowest tiers.
+
+**Do more lines help?**
+
+Each extra line adds one more chance. Ten different lines make the jackpot odds 1 in 29,047,234, which is ten times as likely and still very unlikely. Cost goes up exactly as fast as your chances do.
+
+**Do some numbers have shorter odds than others?**
+
+No. Every number is equally likely in every draw, and so is every line. 1, 2, 3, 4, 5 is exactly as likely as any line that looks random.
+
+**Can an app or a system change the odds?**
+
+No. An app can choose your numbers, remember them and check them. It can't make them more likely to be drawn. Anyone who says otherwise is selling something.
+
+More Mega Millions: how to play (https://www.squatchcraft.com/how-to-play-mega-millions/) · winning numbers (https://www.squatchcraft.com/mega-millions-winning-numbers/) · number frequency (https://www.squatchcraft.com/mega-millions-number-frequency/) · number generator (https://www.squatchcraft.com/mega-millions-number-generator/)
+
+---
+
+# EuroMillions odds
+
+URL: https://www.squatchcraft.com/euromillions-odds/
+Updated: 2026-12-10
+
+The jackpot is 1 in 139,838,160. Here's where that number comes from, the odds of every other prize, and what any of it means for the ticket in your hand.
+
+The short answer
+
+The odds of the EuroMillions jackpot are 1 in 139,838,160 per line. The odds of any prize are about 1 in 13. Every line has the same odds, whether you chose it, a machine did or an app did.
+
+## Odds of every prize
+
+(Odds are worked out from the rules: 5 from 50 and 2 from 12. Any prize: 1 in 13.)
+
+| Match | Odds |
+
+| 5 + 2 Lucky Stars | 1 in 139,838,160 |
+
+| 5 + 1 Lucky Star | 1 in 6,991,908 |
+
+| 5 | 1 in 3,107,515 |
+
+| 4 + 2 Lucky Stars | 1 in 621,503 |
+
+| 4 + 1 Lucky Star | 1 in 31,075 |
+
+| 3 + 2 Lucky Stars | 1 in 14,125 |
+
+| 4 | 1 in 13,811 |
+
+| 2 + 2 Lucky Stars | 1 in 985 |
+
+| 3 + 1 Lucky Star | 1 in 706 |
+
+| 3 | 1 in 314 |
+
+| 1 + 2 Lucky Stars | 1 in 188 |
+
+| 2 + 1 Lucky Star | 1 in 49.3 |
+
+| 2 | 1 in 21.9 |
+
+## Where the big number comes from
+
+There are 2,118,760 ways to choose 5 numbers from 50, and 66 ways to choose 2 Lucky Stars from 12. Multiply them and you get 139,838,160 possible lines. Yours is one of them.
+
+Want to check the working, or try another game? Use the odds calculator (https://www.squatchcraft.com/lottery-odds-calculator/).
+
+## What that looks like in real life
+
+- Play one line in every draw, two times a week, and on average you'd wait about 1.3 million years for a jackpot.
+
+- In any one draw, a line matches none of the main numbers 57.7% of the time, exactly one 35.2% of the time, and three or more just 0.48% of the time.
+
+- Of all the lines that get a prize, 86% get one of the two smallest: 2 or 2 + 1 Lucky Star.
+
+None of this is a reason not to play. It's a reason to play for the fun of it, with money you won't miss.
+
+## Why every line has the same odds
+
+The machine doesn't know what was drawn last week, which numbers are popular or how your line was picked. Every one of the 139,838,160 lines is equally likely, every time. Hot numbers, overdue numbers, birthdays, quick picks and AI picks all sit on the same odds. More on hot and cold numbers (https://www.squatchcraft.com/hot-cold-overdue-numbers/).
+
+What your choice of numbers can change is how many people you'd share a jackpot with. That's the quick pick question (https://www.squatchcraft.com/quick-pick-vs-choosing-your-own-numbers/).
+
+Know the odds, enjoy the draw. PowerPlayAI saves your EuroMillions line and checks it, so draw night takes one tap.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**What are the odds of the EuroMillions jackpot?**
+
+1 in 139,838,160 for each line you play. There are 139,838,160 possible lines and only one matches every number.
+
+**What are the odds of any EuroMillions prize?**
+
+About 1 in 13. Most of those are the smallest prizes: 86% of all prize-winning lines are in the two lowest tiers.
+
+**Do more lines help?**
+
+Each extra line adds one more chance. Ten different lines make the jackpot odds 1 in 13,983,816, which is ten times as likely and still very unlikely. Cost goes up exactly as fast as your chances do.
+
+**Do some numbers have shorter odds than others?**
+
+No. Every number is equally likely in every draw, and so is every line. 1, 2, 3, 4, 5 is exactly as likely as any line that looks random.
+
+**Can an app or a system change the odds?**
+
+No. An app can choose your numbers, remember them and check them. It can't make them more likely to be drawn. Anyone who says otherwise is selling something.
+
+More EuroMillions: how to play (https://www.squatchcraft.com/how-to-play-euromillions/) · number generator (https://www.squatchcraft.com/euromillions-number-generator/)
+
+---
+
+# Powerball vs Mega Millions
+
+URL: https://www.squatchcraft.com/powerball-vs-mega-millions/
+Updated: 2026-12-10
+
+Two games, nearly the same odds, very different tickets. Here's how they compare, without the hype.
+
+The short answer
+
+The jackpot odds are almost identical: 1 in 292,201,338 for Powerball and 1 in 290,472,336 for Mega Millions. The real differences are price and prizes. Powerball costs $2 a line with fixed smaller prizes. Mega Millions costs $5 a line, and every ticket carries a multiplier that makes its smaller prizes larger.
+
+## Side by side
+
+| | Powerball | Mega Millions |
+
+| Pick | 5 of 1–69 + 1 of 1–26 | 5 of 1–70 + 1 of 1–24 |
+
+| Price per line | $2 | $5 |
+
+| Jackpot odds | 1 in 292,201,338 | 1 in 290,472,336 |
+
+| Odds of any prize | 1 in 24.9 | 1 in 23.1 |
+
+| Draw nights | Monday, Wednesday and Saturday | Tuesday and Friday |
+
+| Draw time | 10:59 pm Eastern Time | 11:00 pm Eastern Time |
+
+| Starting jackpot | $20 million | $50 million |
+
+| Multiplier | Power Play, $1 extra (2X to 10X) | Built in to every ticket (2X to 10X) |
+
+| Match 5 prize | $1 million ($2 million with Power Play) | $2 million to $10 million |
+
+| Smallest prize | $4 | $10 to $50 |
+
+| Record jackpot | $2.04 billion (Nov 7, 2022) | $1.602 billion (Aug 8, 2023) |
+
+| Where | 45 US states, Washington DC, Puerto Rico and the US Virgin Islands, and since July 21, 2026 the United Kingdom | 45 states, Washington DC and the US Virgin Islands |
+
+## What your money buys
+
+Spend $10 on Powerball and you hold five lines: jackpot odds of about 1 in 58,440,268 for the night. Spend $10 on Mega Millions and you hold two: about 1 in 145,236,168. Powerball gives you more shots at the jackpot per dollar. Mega Millions gives you larger prizes when you match a few numbers.
+
+Neither is the "smart" choice. Both are long shots, by design. Pick the one whose draw night you enjoy.
+
+## Go deeper
+
+How to play Powerball Rules, Power Play, Double Play and every prize. (https://www.squatchcraft.com/how-to-play-powerball/)
+How to play Mega Millions The rules since April 2025, the built-in multiplier and every prize. (https://www.squatchcraft.com/how-to-play-mega-millions/)
+Powerball odds Every tier, calculated. (https://www.squatchcraft.com/powerball-odds/)
+Mega Millions odds Every tier, calculated. (https://www.squatchcraft.com/mega-millions-odds/)
+
+Play one, or both. PowerPlayAI keeps your Powerball and Mega Millions lines apart, and checks each on its own draw night.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**Which is easier to hit, Powerball or Mega Millions?**
+
+Per line, the Mega Millions jackpot is very slightly more likely: 1 in 290,472,336 against 1 in 292,201,338. But a Mega Millions line costs $5 and a Powerball line costs $2, so $10 buys five Powerball lines or two Mega Millions lines.
+
+**Which has the bigger jackpots?**
+
+Both have paid out more than a billion dollars. Powerball holds the record at $2.04 billion (November 2022); the Mega Millions record is $1.602 billion (August 2023). Mega Millions starts higher after a win, at $50 million against $20 million.
+
+**Can I play both?**
+
+Yes. They're separate games on different nights: Powerball on Monday, Wednesday and Saturday, Mega Millions on Tuesday and Friday. Every state that sells one sells both.
+
+**Are the smaller prizes different?**
+
+Yes. Mega Millions' prizes below the jackpot are multiplied by 2 to 10 on every ticket, so they're larger, and the ticket costs more. Powerball's are fixed unless you pay $1 extra for Power Play.
+
+---
+
+# Can AI predict lottery numbers? We're finding out.
+
+URL: https://www.squatchcraft.com/can-ai-predict-lottery-numbers/
+Updated: 2026-12-10
+
+In theory, no: a fair draw is random. We’re testing it anyway, in the open. Every line the app's Enhanced model makes is checked against the real draw, and the running count is right here, good nights and bad.
+
+## The experiment so far
+
+How often a line matched at least one main number, for every line people have made in the app and had checked against a real draw. As of December 10, 2026, the Enhanced model is ahead of random.
+
+Powerball matched at least one main number
+
+Enhanced model 36.5%
+
+Random picks made in the app 31.5%
+
+Pure chance, by the math 32.2%
+
+2,663 of 7,292 Enhanced lines · 899 of 2,851 random lines
+
+Mega Millions matched at least one main number
+
+Enhanced model 36.2%
+
+Random picks made in the app 34.5%
+
+Pure chance, by the math 31.8%
+
+900 of 2,483 Enhanced lines · 336 of 973 random lines
+
+Count as of December 10, 2026. It updates as draws are checked.
+
+"Enhanced model" is the engine the app calls Neuron. This is a live count of lines people have made in the app. It's separate from the Powerball benchmark (https://www.squatchcraft.com/powerplayai-proof.html), which looks back over past drawings.
+
+## How to read those numbers
+
+01 · NOT A PRIZE
+
+### One number pays nothing
+
+Matching a single main number isn’t a prize in either game, and the gap hasn’t shown up as prize money. This measures the picks, not winnings.
+
+02 · NIGHTS, NOT LINES
+
+### Lines rise and fall together
+
+Lines made for the same draw often share numbers, so one draw can lift or sink hundreds at once. A handful of very good nights carry much of the gap.
+
+03 · STILL OPEN
+
+### It could be luck
+
+There haven’t been enough draws to tell luck from skill. That’s why this is an experiment and not a claim. The count keeps running either way.
+
+## Why the textbook answer is no
+
+A lottery machine has no memory. The balls drawn last week have no effect on the balls drawn tonight, so a number that hasn’t appeared for months isn’t "due". Powerball has 292,201,338 possible lines and Mega Millions 290,472,336, and in a fair draw each is as likely as any other.
+
+That’s the theory, and we think it deserves checking against real draws instead of being taken on trust in either direction. So the app keeps score, and we publish it.
+
+## How we keep it honest
+
+We make PowerPlayAI, so we have every reason to oversell it. Instead we publish. Our house picks go up on a public page before each draw (https://www.squatchcraft.com/powerplayai-picks/), with a timestamp anyone can check, and are scored against the real numbers afterwards. The community results (https://www.squatchcraft.com/powerplayai-dashboard/) show every model in the app side by side, including the free random one the Enhanced model is measured against.
+
+If the gap closes, this page will show that too.
+
+## Signs a lottery "predictor" isn’t being straight with you
+
+- It promises prizes, or says it has cracked a pattern in the draws.
+
+- It charges for "predicted" numbers.
+
+- It shows its good nights and hides the rest.
+
+- It never says the draw is random.
+
+Play for fun, with money you can afford to lose.
+
+Add your line to the count. Make one in PowerPlayAI before the next draw and open the sealed result afterwards.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**Is the Enhanced model ahead of random?**
+
+As of December 10, 2026, yes, on one measure: lines made by the Enhanced model have matched at least one main number more often than chance alone would give. The running count is at the top of this page. It may be luck, it isn’t a prize, and it says nothing about any future draw.
+
+**Does that mean an Enhanced line is more likely to pay out?**
+
+No. Matching one main number pays nothing, and the gap hasn’t shown up as prize money. Every draw is random, and we make no claim about what any line will do next.
+
+**Can ChatGPT predict lottery numbers?**
+
+A chatbot will give you numbers, and nobody has shown that they do any differently from chance. It also keeps no record. The point of this experiment is the record: every line is checked against the real draw and counted, good nights and bad.
+
+**Do hot numbers come up more often?**
+
+They came up more often in the past, which is all "hot" means. Each draw is independent, so past frequency doesn’t carry over to the next one. The app shows hot, cold and overdue numbers as history, not as a forecast.
+
+**How do I know the count is honest?**
+
+Our house picks for Powerball and Mega Millions are published before every draw (https://www.squatchcraft.com/powerplayai-picks/) with a timestamp anyone can check, and the community results (https://www.squatchcraft.com/powerplayai-dashboard/) are public, the losing nights included. Nothing is removed when a night goes badly.
+
+---
+
+# Quick pick, or your own numbers?
+
+URL: https://www.squatchcraft.com/quick-pick-vs-choosing-your-own-numbers/
+Updated: 2026-12-10
+
+It's the oldest argument at the lottery counter. The math settles half of it in one sentence. The other half is more interesting.
+
+The short answer
+
+It makes no difference to your chance of matching the numbers. Every line is equally likely, however it was chosen. The one thing your choice can change is how many other people hold the same line, and so how many ways a jackpot would be split.
+
+## The half that math settles
+
+A lottery machine doesn't know how your numbers were picked. Your grandmother's birthday, a random quick pick and the line 1, 2, 3, 4, 5 all have precisely the same chance of coming out. No method of choosing makes a line more or less likely.
+
+That's also why most winners are quick pick players: most players are quick pick players.
+
+## The half that's more interesting
+
+People aren't random. Left to choose, we reach for birthdays (so, lots of numbers from 1 to 31), lucky sevens, tidy patterns on the play slip and last week's winning line. Thousands of other people reach for the same ones.
+
+Those lines are no less likely to be drawn. But when one of them is, more people are holding it, and the jackpot gets split more ways. A line nobody else chose is worth more if it comes up.
+
+A quick pick sidesteps this by accident. It has no favorite numbers, so it spreads across the whole range, including the unfashionable end above 31.
+
+## So which should you do?
+
+- If you enjoy choosing, choose. That's a perfectly good reason. Consider going beyond birthdays so you're less likely to share.
+
+- If you don't care, take the quick pick. It's fast and it avoids the crowd.
+
+- If you want a record, use something that remembers. A quick pick slip is forgotten the moment it's printed. A line made in an app is saved, checked and scored.
+
+Whichever you choose, the odds stay where the game's rules put them. See the odds for each game (https://www.squatchcraft.com/lottery-guides/).
+
+Like a quick pick, with a memory. PowerPlayAI makes a line in one tap, then saves it and checks it against the draw.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**Is quick pick or choosing your own numbers more likely to hit?**
+
+Neither. Every line has the same chance of being drawn. A machine-picked line and a hand-picked line are equally likely to match.
+
+**Do most jackpot winners use quick pick?**
+
+Most do, because most tickets are quick picks. Neither Powerball nor Mega Millions publishes an official figure. If quick picks make up most tickets and most winners, that's what "no difference" looks like.
+
+**Are quick pick numbers really random?**
+
+Yes. The terminal draws each number with a random number generator, without repeats within a line.
+
+**Can two people get the same quick pick?**
+
+Yes. Quick picks are independent, so the same line can be printed twice. With hundreds of millions of possible lines, it's rare for any given pair.
+
+**Is an AI pick different from a quick pick?**
+
+The numbers are different: a model shapes its line from past draws, where a quick pick is plain chance. The odds aren't. In the PowerPlayAI app, the practical difference is what happens next: the line is saved, checked and scored for you.
+
+Try one now: the free number generator (https://www.squatchcraft.com/ai-lottery-number-generator/) makes a random line in your browser.
+
+---
+
+# Hot, cold and overdue numbers
+
+URL: https://www.squatchcraft.com/hot-cold-overdue-numbers/
+Updated: 2026-12-10
+
+Every lottery has numbers that seem to be on a roll and numbers that seem to be hiding. Here's what's really going on.
+
+The short answer
+
+Hot numbers have been drawn most often, cold numbers least often, and overdue numbers haven't appeared for the longest. All three describe the past. None of them predicts the next draw, because every draw is independent and every number is equally likely each time.
+
+## Why the counts are never even
+
+Flip a coin 100 times and you won't get exactly 50 heads. Draw lottery balls a thousand times and you won't see each number the same number of times. Uneven counts aren't a sign that something is up. They're what randomness looks like up close.
+
+In Powerball, each main number has a 5 in 69 chance of showing up in any one draw. Over hundreds of draws, some numbers will land well above average and some well below, purely by luck. Call the lucky ones "hot" and the unlucky ones "cold" and you've described a pattern that was always going to appear.
+
+## The trap: "it's due"
+
+A number hasn't come up in 60 draws. Surely it's due?
+
+It isn't. The machine has no memory and the balls don't take turns. The chance of that number in tonight's draw is exactly what it was 60 draws ago. This mistake is common enough to have a name, the gambler's fallacy, and it has emptied a lot of wallets.
+
+The opposite belief, that a hot number will stay hot, is the same mistake wearing a different hat.
+
+## What frequency charts are good for
+
+- Curiosity. It's fun to know that one number has turned up half as often again as another.
+
+- Choosing numbers you like. If you'd rather play a line with a story than a line without one, go ahead. It costs you nothing in odds.
+
+- Checking the machine is fair. Over time, the counts should look like chance. They do.
+
+What they're not good for is forecasting. We show them anyway, with the caveat attached, because pretending they don't exist would be less honest than explaining them. See for yourself: Powerball number frequency (https://www.squatchcraft.com/powerball-number-frequency/) · Mega Millions number frequency (https://www.squatchcraft.com/mega-millions-number-frequency/).
+
+## How PowerPlayAI uses them
+
+The app has a heatmap of hot, cold and overdue numbers, read straight off real draw history. It's labeled as history. The engines that learn from past draws produce different lines from a quick pick, but they don't change the odds, and we keep a public count (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/) of how their lines have really done.
+
+Curious which numbers are running hot? The heatmap is in PowerPlayAI, next to the button that makes your line.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**What is a hot number?**
+
+A number that's been drawn more often than most over some stretch of past draws. It describes history. It doesn't make the number more likely next time.
+
+**What is a cold number?**
+
+A number that's been drawn less often than most over some stretch of past draws.
+
+**What is an overdue number?**
+
+A number that hasn't been drawn for a long time. The name suggests it's owed an appearance. It isn't. The next draw doesn't know how long it's been.
+
+**Do hot numbers keep coming up?**
+
+No more than any other number. Each draw is independent of the last, so past frequency doesn't carry forward.
+
+**Why do lottery apps show hot and cold numbers, then?**
+
+Because they're interesting, and because lots of people like choosing numbers with a story behind them. An honest app shows them as history and says so.
+
+---
+
+# Ticket packs and coverage
+
+URL: https://www.squatchcraft.com/lottery-number-coverage/
+Updated: 2026-12-10
+
+If you're playing several lines, it's worth a minute to think about how they overlap. Here's the arithmetic, and where it stops.
+
+The short answer
+
+A ticket pack is a set of lines built to repeat as few numbers as possible, so together they cover more of the board. It's arithmetic, not a forecast: a pack changes how your numbers are spread across lines. It doesn't change the odds of any line.
+
+## The arithmetic
+
+Powerball has 69 main numbers and a line holds 5. So it takes 14 lines to give every main number a place. 14 lines have 70 slots, which is 1 more than 69, so exactly one number appears twice. That's the Full Pack in PowerPlayAI: all 69 main numbers across 14 lines, with one unavoidable repeat.
+
+Buy 14 separate quick picks instead and they'll overlap by chance. Some numbers will show up three times and others won't appear at all.
+
+## What coverage does
+
+With every main number somewhere in your pack, each main number that's drawn lands on one of your lines. You'll always have matches to look at.
+
+Now the honest part: those matches are usually scattered. One on this line, one on that. A prize needs several matches on the same line, and coverage doesn't arrange that.
+
+## What coverage doesn't do
+
+- It doesn't make any single line more likely to match.
+
+- It doesn't say anything about the Powerball. Coverage here is about the main numbers.
+
+- It doesn't turn a pack into a better deal than the same number of other lines. More lines cost more, and the cost rises exactly as fast as your chances.
+
+## Packs and wheels are different things
+
+A wheel starts with a group of numbers you like and builds lines out of combinations of them. If enough of your group is drawn, at least one line catches several of them together. The catch is in the "if": you're concentrating on a few numbers, and when they don't come up, none of your lines does much.
+
+A pack spreads the other way, across the whole board. Neither changes the odds of the game. They're two ways of arranging the same long shot.
+
+## Pack sizes in PowerPlayAI
+
+Packs come in four sizes and work with every engine. The Starter pack is free; the larger ones come with Enhanced. Before you make a pack, the app shows how much of the board that size will cover. After, it shows the numbers your pack really holds.
+
+A pack is still a set of lottery lines. Decide what you're happy to spend first, then pick a size that fits. A few thoughts on keeping it fun (https://www.squatchcraft.com/responsible-play/).
+
+Playing several lines this week? Make them as a pack in PowerPlayAI and see the coverage before you buy.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**What is a ticket pack?**
+
+A set of lines made together so they repeat as few numbers as possible. Instead of five random lines that might overlap, you get lines that spread across the board.
+
+**Does covering more numbers change my odds?**
+
+Each line still has the same odds as any other. A pack of 14 lines has 14 chances at the jackpot, the same as any 14 different lines. What coverage changes is how your matches are spread, not how likely a prize is.
+
+**What is lottery wheeling?**
+
+Wheeling means choosing a group of numbers and playing a set of lines built from them, so that if enough of your group is drawn, at least one line catches several of them together. It concentrates on a few numbers. A pack does the opposite and spreads across all of them.
+
+**Why does the Full Pack have 14 lines?**
+
+Because 69 main numbers at 5 per line need 14 lines. That's 70 slots for 69 numbers, so one number has to appear twice.
+
+**Are packs free?**
+
+The Starter pack is free. The larger packs come with the Enhanced subscription.
+
+---
+
+# How to choose a lottery app
+
+URL: https://www.squatchcraft.com/how-to-choose-a-lottery-app/
+Updated: 2026-12-10
+
+There are hundreds of lottery number apps. Some are useful. Some promise things no app can deliver. These eight questions sort one from the other in about five minutes.
+
+The short answer
+
+Choose a lottery app that says plainly that draws are random, keeps a record that includes its misses, charges for features and not "predictions", uses the current rules, and tells you what data it collects. No app can change the odds, so judge them on honesty and convenience.
+
+## The eight questions
+
+### 1. Does it say, out loud, that draws are random?
+
+An honest lottery app says it early and often. If the word "random" is missing from the listing, ask why.
+
+How PowerPlayAI answers: It's on every page of this site and inside the app.
+
+### 2. Does it show its misses?
+
+Anyone can screenshot a good night. Look for a record that keeps the bad ones.
+
+How PowerPlayAI answers: Every result stays in your history, and our house picks are published before each draw and scored after, whatever happens.
+
+### 3. Does it charge for "predicted" numbers?
+
+Paying for a forecast of a random event is paying for nothing. Paying for features is a different thing.
+
+How PowerPlayAI answers: Two engines are free. The subscription adds engines, unlimited scans and larger packs. It doesn't sell predictions, because there aren't any.
+
+### 4. Does it get the rules right?
+
+Try a quick test: Mega Millions' Mega Ball has run from 1 to 24 since April 2025. An app still offering 25 hasn't been maintained.
+
+How PowerPlayAI answers: The app and this site use the current rules, and each guide shows when it was last checked.
+
+### 5. Does it tell you what data it collects?
+
+You shouldn't need an account to generate six numbers. Read the privacy label before you install.
+
+How PowerPlayAI answers: No account, no ads and no selling data. The privacy policy lists what the app sends and how to turn analytics off.
+
+### 6. Does it confirm prizes, or estimate them?
+
+Only the lottery can confirm a prize. An app that says "you won" without that caveat is overreaching.
+
+How PowerPlayAI answers: It shows what matched and an estimate for a standard ticket, and tells you to confirm with a retailer.
+
+### 7. Is the subscription easy to leave?
+
+Subscriptions bought through the App Store can be canceled in your Apple account settings in a few taps. Be wary of anything that makes it harder.
+
+How PowerPlayAI answers: It's a standard App Store subscription. Cancel any time in Settings.
+
+### 8. Does it cover your game, on your phone?
+
+Obvious, but check before you pay for anything.
+
+How PowerPlayAI answers: Powerball, Mega Millions and EuroMillions, on iPhone. If you play another game or use another phone, it isn't for you yet.
+
+## Where we come up short
+
+We make PowerPlayAI, so weigh this page accordingly. To be fair to the alternatives: it's iPhone only. It covers three games, and there are apps that cover dozens of state games. Its scanner sometimes needs you to confirm a line it couldn't read cleanly. And two of its four engines sit behind a subscription.
+
+If one of those is a deal-breaker, the eight questions above will still help you pick something else.
+
+Put it to the test. PowerPlayAI is free to download, so you can ask it all eight questions yourself.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**Can any app predict lottery numbers?**
+
+No. Draws are random and independent. An app can generate numbers, keep track of them and check them for you. It can't tell you what will be drawn.
+
+**Are lottery number generator apps worth using?**
+
+If you'd otherwise take a quick pick, a generator gives you the same odds with some extras: saved lines, automatic checking, reminders. They're a convenience, not an edge.
+
+**Is it safe to scan my ticket with an app?**
+
+Check what happens to the photo. In PowerPlayAI the photo is read on your phone and isn't uploaded. Whatever app you use, keep the paper ticket: it's the only proof the lottery accepts.
+
+---
+
+# Lottery glossary
+
+URL: https://www.squatchcraft.com/lottery-glossary/
+Updated: 2026-12-10
+
+Lotteries have their own vocabulary. Here it is in plain English, one or two sentences a term.
+
+**Annuity**: A jackpot paid in installments instead of all at once. Powerball and Mega Millions pay 30 payments over 29 years, each 5% larger than the last.
+
+**Cash option**: The lump sum you can take instead of the annuity. It's smaller than the advertised jackpot, because the advertised figure includes the interest the annuity would earn.
+
+**Cold number**: A number that's been drawn less often than most in past draws. It describes history, not the future.
+
+**Coverage**: How many different numbers a set of lines holds between them. More coverage means less repetition. It doesn't change any line's odds.
+
+**Double Play**: A Powerball add-on, sold in some states for $1, that enters your numbers in a second drawing with a top prize of $10 million.
+
+**Draw**: One run of the lottery machine. Also called a drawing. Each one is independent of every other.
+
+**Gambler's fallacy**: The belief that a random event is "due" because it hasn't happened lately. Lottery balls have no memory, so it's never true of a draw.
+
+**Hot number**: A number that's been drawn more often than most in past draws. It describes history, not the future.
+
+**Jackpot**: The top prize, for matching every number. It grows each time nobody takes it.
+
+**Jackpot cap**: A limit on how large a jackpot can grow. EuroMillions caps its jackpot at €250 million.
+
+**Line**: One full set of numbers for one draw: for Powerball, five main numbers and a Powerball. Also called a play or a board.
+
+**Lucky Dip**: What the UK calls a quick pick: a line chosen at random by the terminal.
+
+**Lucky Stars**: The two extra numbers in EuroMillions, chosen from 1 to 12.
+
+**Main numbers**: The larger group of numbers in a line. Powerball and Mega Millions call them white balls.
+
+**Mega Ball**: The extra number in Mega Millions, chosen from 1 to 24.
+
+**Multiplier**: A number that multiplies prizes below the jackpot. It's built in to every Mega Millions ticket and optional in Powerball, where it's called Power Play.
+
+**Odds**: How likely something is, usually written "1 in" some number. Jackpot odds of 1 in 292,201,338 mean one line in that many matches everything.
+
+**Overdue number**: A number that hasn't been drawn for a long time. The name is misleading: it's no more likely to appear next.
+
+**Pari-mutuel**: A prize that's a share of a prize pool, split between winners, so the amount changes from draw to draw. EuroMillions prizes work this way, and so do Powerball prizes in California.
+
+**Power Play**: A Powerball add-on, $1 per play, that multiplies prizes below the jackpot by 2, 3, 4, 5 or 10.
+
+**Powerball**: Both the game and its extra number, the red ball chosen from 1 to 26.
+
+**Quick pick**: A line chosen at random by the lottery terminal. It has the same odds as a line you choose yourself.
+
+**Rollover**: What happens when nobody takes the jackpot: the money carries into the next draw.
+
+**Sealed result**: In PowerPlayAI, a result the app has checked but not shown you yet. It stays hidden until you open it.
+
+**Ticket pack**: In PowerPlayAI, a set of lines made together so they repeat as few numbers as possible.
+
+**Wheel**: A set of lines built from combinations of a chosen group of numbers, so that several of them land on the same line if enough of the group is drawn.
+
+Want these in context? Start with how to play Powerball (https://www.squatchcraft.com/how-to-play-powerball/), Mega Millions (https://www.squatchcraft.com/how-to-play-mega-millions/) or EuroMillions (https://www.squatchcraft.com/how-to-play-euromillions/).
+
+---
+
+# Play for fun. Stop when it isn't.
+
+URL: https://www.squatchcraft.com/responsible-play/
+Updated: 2026-12-10
+
+A lottery ticket buys a few days of "what if". That's the product. Here's how to keep it that way, and where to turn if it stops being fun.
+
+The short answer
+
+Treat the lottery as entertainment, not a plan. Decide what you'll spend before you play, never chase losses, and never play with money you need. If it's stopped being fun, free and confidential help is a phone call away.
+
+## Five habits that keep it fun
+
+- Set a budget first. Decide what a week of "what if" is worth to you, and treat it as spent.
+
+- Know the odds. Jackpot odds run from about 1 in 140 million to 1 in 292 million. A ticket is a daydream, not an investment.
+
+- Don't chase. Last week's miss doesn't make this week's ticket more likely. Nothing is ever "due".
+
+- Keep it separate. Rent, bills and savings come first. Lottery money comes from what's left for fun.
+
+- Take breaks. Skipping a draw costs you nothing. The game will be there next week.
+
+## Signs it's becoming a problem
+
+- Spending more than you planned, or more than you can afford.
+
+- Playing to get back what you've lost.
+
+- Hiding how much you play from people close to you.
+
+- Feeling anxious or low when you can't play.
+
+- Borrowing, or skipping bills, to buy tickets.
+
+If any of that sounds familiar, talking to someone helps, and it's free.
+
+## Where to get help
+
+**United States**: 1-800-MY-RESET (1-800-697-3738), the National Problem Gambling Helpline. Call, text or chat, any time. ncpgambling.org (https://www.ncpgambling.org/)
+
+**United Kingdom**: 0808 8020 133, the National Gambling Helpline run by GamCare. Free, any time. gamcare.org.uk (https://www.gamcare.org.uk/)
+
+**Ireland**: 1800 936 725, the National Gambling Helpline. gamblingcare.ie (https://www.gamblingcare.ie/)
+
+**Anywhere**: Gambling Therapy offers free online support in many languages. gamblingtherapy.org (https://www.gamblingtherapy.org/)
+
+Helpline details checked December 10, 2026.
+
+## What PowerPlayAI does, and doesn't
+
+The app makes numbers, saves them and checks them. It doesn't sell tickets, take bets or hold money. It doesn't tell you a jackpot is "due" or that a line is likely to come in, because neither is ever true. And its record keeps your misses in plain sight, which is the most honest reminder of the odds we know how to build.
+
+## Questions people ask
+
+**Is PowerPlayAI a gambling app?**
+
+No. You can't place a bet, buy a ticket or win money in it. It makes and tracks lottery numbers for people who already play.
+
+**Does using the app make playing more likely to pay off?**
+
+No. Nothing changes the odds of a draw. Please never spend more because an app, a system or a feeling told you tonight was different.
+
+**How old do I have to be?**
+
+Old enough to play the lottery where you live: 18 in most places, and 19 or 21 in a few US states.
+
+---
+
+# Lottery numbers that keep the receipts.
+
+URL: https://www.squatchcraft.com/powerplayai.html
+Updated: 2026-12-10
+
+PowerPlayAI makes your Powerball, Mega Millions or EuroMillions line in one tap, saves it for the draw, checks it against the real numbers and keeps score. Hits and misses.
+
+## How it works
+
+01 · GET YOUR NUMBERS
+
+### One tap, one line
+
+Pick a game and an engine. Two engines are free, and all four run on your phone.
+
+02 · SAVED FOR THE DRAW
+
+### Nothing to remember
+
+Your line is filed under the draw it's for, with a countdown. Scan a paper ticket and it's filed too.
+
+03 · SEALED RESULT
+
+### No spoilers
+
+After the draw, your result waits. Open it when you like, ball by ball, or skip the ceremony.
+
+04 · THE RECORD
+
+### Every result stays
+
+Good nights and bad ones. A track record only counts if the misses are still in it.
+
+Home: your line, the jackpot and a countdown to the draw.
+
+Your Numbers: every line waiting on a draw.
+
+Open a result when you're ready and see how each line did.
+
+Results: every draw scored, misses included.
+
+Ticket packs: more of the board, less repetition.
+
+Screens from PowerPlayAI 5.6 with sample lines and results.
+
+## What's inside
+
+Four engines Base and Random Balanced are free. Neuron and Quantum come with Enhanced. Here's what each one does. (https://www.squatchcraft.com/powerplayai-how-it-works/)
+Ticket scanner Point your camera at a ticket. The app reads every play and checks it against the draw. (https://www.squatchcraft.com/lottery-ticket-scanner/)
+Ticket packs Sets of lines that cover more numbers with less repetition. Coverage is arithmetic, not a forecast. (https://www.squatchcraft.com/lottery-number-coverage/)
+Hot, cold and overdue A heatmap read straight off real draw history. Interesting as history. Useless as a crystal ball. (https://www.squatchcraft.com/hot-cold-overdue-numbers/)
+Widgets and Apple Watch The jackpot and a live countdown on your lock screen, home screen and wrist. (https://www.squatchcraft.com/powerplayai-how-it-works/#widgets)
+Private by design No account. No ads. No selling data. The engines run on your phone. (https://www.squatchcraft.com/powerplayai-privacy.html)
+
+## Straight about the odds
+
+Lottery draws are random. No app changes that, this one included. An engine changes which numbers you hold, not how likely they are to come up.
+
+So we don't ask you to take anything on trust. We publish the benchmark (https://www.squatchcraft.com/powerplayai-proof.html) behind the Neuron engine, including the 106 models that lost to it. Our house picks go up on a public page before every draw (https://www.squatchcraft.com/powerplayai-picks/) and get scored after. And the community results (https://www.squatchcraft.com/powerplayai-dashboard/) show how lines made in the app have done, on good nights and bad ones.
+
+## Free, and what Enhanced adds
+
+(Enhanced is an auto-renewing monthly subscription. The App Store shows the price for your country, and you can cancel any time in your Apple account settings.)
+
+| | Free | Enhanced subscription |
+
+| Engines | Base and Random Balanced | All four, including Neuron and Quantum |
+
+| Saved lines and results | Yes, every line | Yes, every line |
+
+| Sealed results | Yes | Yes |
+
+| Ticket scans | Five a month | Unlimited |
+
+| Ticket packs | Starter pack | Every pack size |
+
+| Widgets and Apple Watch | Yes | Yes |
+
+| Ads | None | None |
+
+## Three games
+
+Powerball 5 numbers from 1 to 69 plus 1 Powerball from 1 to 26. Drawn Monday, Wednesday and Saturday. How to play, odds and numbers (https://www.squatchcraft.com/how-to-play-powerball/)
+Mega Millions 5 numbers from 1 to 70 plus 1 Mega Ball from 1 to 24. Drawn Tuesday and Friday. How to play, odds and numbers (https://www.squatchcraft.com/how-to-play-mega-millions/)
+EuroMillions 5 numbers from 1 to 50 plus 2 Lucky Stars from 1 to 12. Drawn Tuesday and Friday. How to play, odds and numbers (https://www.squatchcraft.com/how-to-play-euromillions/)
+
+## Try it right here
+
+Want a line this second? The free number generator (https://www.squatchcraft.com/ai-lottery-number-generator/) makes a random one in your browser. Curious about the math? Start with the guides (https://www.squatchcraft.com/lottery-guides/): how each game works, what the odds really are, and why "hot" numbers aren't.
+
+## Questions people ask about PowerPlayAI
+
+**What is PowerPlayAI?**
+
+PowerPlayAI is an iPhone app that makes lottery numbers for Powerball, Mega Millions and EuroMillions, saves every line, checks it against the real draw and keeps the full record, misses included. It also scans paper tickets. It's made by SquatchCraft LLC and it's free to download.
+
+**Can PowerPlayAI predict the lottery?**
+
+No, and nothing can. Lottery draws are random, and every possible line has the same chance in every drawing. What the app does is make a line, remember it, check it and keep score, so you can see how its picks have really done. Here's the running count (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/).
+
+**Is PowerPlayAI free?**
+
+Yes. The app is free to download, with two of its four engines, saved lines, sealed results, a starter ticket pack and five ticket scans a month included. A monthly subscription called Enhanced adds the Neuron and Quantum engines, unlimited scans and every pack size.
+
+**Which lotteries does it cover?**
+
+Powerball and Mega Millions in the United States, and EuroMillions in Europe. The app opens on the games sold where you are, and you can switch region in Settings.
+
+**Does the app buy tickets?**
+
+No. PowerPlayAI makes and tracks numbers. You buy tickets from an official lottery retailer, and the app isn't affiliated with any lottery.
+
+**Do I need an account?**
+
+No. There are no accounts and no ads, and we don't sell data. The engines run on your phone. The app does send a small amount of anonymous usage data, which you can switch off in Settings. The privacy policy (https://www.squatchcraft.com/powerplayai-privacy.html) lists all of it.
+
+More answers on the questions page (https://www.squatchcraft.com/powerplayai-faq/), and the plain facts on the fact sheet (https://www.squatchcraft.com/powerplayai-about/).
+
+---
+
+# How PowerPlayAI works
+
+URL: https://www.squatchcraft.com/powerplayai-how-it-works/
+Updated: 2026-12-10
+
+Make a line. The app saves it, checks it against the real draw and shows you the result when you're ready. Here's each part, in plain words.
+
+In one paragraph
+
+PowerPlayAI is an iPhone app for Powerball, Mega Millions and EuroMillions. You tap once to get a line from one of four engines. The app files the line under its draw, checks it when the numbers come in, keeps the result sealed until you open it, and adds it to a record that includes every miss.
+
+On this page: Getting numbers · The four engines · Draw night · The record · Ticket packs · Scanner · Widgets and Watch · Free and Enhanced
+
+## Getting numbers
+
+Open the app and tap the button. That's the whole job. You get one full line for the game on screen, and it's saved the moment it's made. The app works out which draw is next and files the line under it, so you never have to.
+
+The app opens on the games sold where you are: Powerball and Mega Millions in the United States, EuroMillions in Europe. You can switch in Settings.
+
+## The four engines
+
+(All four engines run on your iPhone. None of them changes the odds of a drawing.)
+
+| Engine | What it does | Included |
+
+| Base | Learns from the game's draw history and shapes a line from it. | Free |
+
+| Random Balanced | A clean quick pick, spread across the range. It's also the fair comparison every other engine gets measured against. | Free |
+
+| Neuron | Scores many candidate lines against patterns learned from draw history and keeps the one it rates highest. This is the engine behind the published Powerball benchmark (https://www.squatchcraft.com/powerplayai-proof.html). | Enhanced |
+
+| Quantum | Starts from a neural network's pick and reshapes it using randomness made from measurements taken on IBM quantum hardware. If those haven't reached your phone, it uses the phone's own randomness, and the line's label says which. | Enhanced |
+
+"AI" here means something specific and modest. The engines read past draws and shape a line from them. They don't see the future, and no engine changes the odds. If you want the long version, read can AI predict lottery numbers? (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/)
+
+## Draw night
+
+The app counts down to the draw and can remind you it's coming. After the draw, it fetches the winning numbers and checks every line you saved.
+
+Then it waits. Your result stays sealed until you open it: no spoiler in a notification, on a widget or on the home screen. Open it and the balls land one at a time, matches ringed in gold. If you'd rather skip the drum roll, turn the ceremony off.
+
+## The record
+
+Your Numbers holds every line that's waiting on a draw. Results holds everything that's already happened, scored, including the draws where nothing matched.
+
+That's deliberate. Most number generators hand you a line and hope you forget it. A record with the bad nights left in is the only kind worth having.
+
+## Ticket packs
+
+A pack is a set of lines built to repeat as few numbers as possible. The Full Pack for Powerball puts all 69 main numbers across 14 lines, with one unavoidable repeat. That's arithmetic, not a forecast: a pack covers more of the board, and each line still has the same odds as any other. More on coverage (https://www.squatchcraft.com/lottery-number-coverage/).
+
+## Ticket scanner
+
+Bought a paper ticket? Point the camera at it. The app reads every play and checks it against the draw. How the scanner works (https://www.squatchcraft.com/lottery-ticket-scanner/).
+
+## Widgets and Apple Watch
+
+Lock-screen and home-screen widgets show the jackpot and a live countdown to the next draw. The Apple Watch app does the same on your wrist. None of them ever shows a result you haven't opened.
+
+## Free, and what Enhanced adds
+
+(Enhanced is an auto-renewing monthly subscription. The App Store shows the price for your country, and you can cancel any time in your Apple account settings.)
+
+| | Free | Enhanced subscription |
+
+| Engines | Base and Random Balanced | All four, including Neuron and Quantum |
+
+| Saved lines and results | Yes, every line | Yes, every line |
+
+| Sealed results | Yes | Yes |
+
+| Ticket scans | Five a month | Unlimited |
+
+| Ticket packs | Starter pack | Every pack size |
+
+| Widgets and Apple Watch | Yes | Yes |
+
+| Ads | None | None |
+
+The app speaks English, Spanish, French, German and Portuguese. There's no account to create and there are no ads.
+
+That's the tour. The app takes about a minute to try: no account, no sign-up.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**Which engine should I use?**
+
+Whichever you like the look of. Every line has the same chance in a drawing, so this is a matter of taste. Base and Random Balanced are free. If you want to see how the engines have done, the community results (https://www.squatchcraft.com/powerplayai-dashboard/) show them side by side.
+
+**Do the engines need an internet connection?**
+
+The engines run on your phone. The app goes online to fetch draw results and jackpots, and Quantum downloads its measurement files when it can. Without them it uses the phone's own randomness and says so.
+
+**Can I get more than one line?**
+
+Yes. Tap again for a new line, or use a ticket pack for a set of lines designed to repeat as few numbers as possible.
+
+**What does "sealed" mean?**
+
+After a draw, the app checks your lines but doesn't show you the outcome until you open it. Notifications, widgets and the home screen don't give it away either. If you'd rather just see the numbers, turn the ceremony off in Settings.
+
+---
+
+# Scan a ticket. Know in a second.
+
+URL: https://www.squatchcraft.com/lottery-ticket-scanner/
+Updated: 2026-12-10
+
+Point your iPhone at a Powerball, Mega Millions or EuroMillions ticket. PowerPlayAI reads every play on it and checks each one against the draw. No squinting at rows of tiny numbers.
+
+The short answer
+
+To check a lottery ticket with your iPhone, open PowerPlayAI, tap the scanner and point the camera at the ticket. The app reads each play, shows you the lines to confirm, then compares them with the winning numbers for that draw. If the draw hasn't happened yet, the lines are saved and checked when it does.
+
+## How to scan a ticket
+
+01 · OPEN THE SCANNER
+
+### Tap the camera
+
+It's on the Home and Results tabs. Lay the ticket flat, in decent light.
+
+02 · CHECK THE LINES
+
+### Confirm what it read
+
+Every play appears as a row of numbers. Fix anything that's off before you go on.
+
+03 · SEE THE RESULT
+
+### Matched against the draw
+
+Each line is compared with the winning numbers. Matches are marked, and the ticket joins your record.
+
+## When a photo is hard to read
+
+Creased tickets, thermal paper that's faded, a shadow across the numbers: it happens. When the app can't read a ticket cleanly, it doesn't guess. It shows you the rows it found, marks each one "check this line", and leaves a blank wherever a number was missing. Nothing is scored until every line is complete and you say so.
+
+If it can't find any rows at all, you get a simple form to type the numbers in, with the game and draw date already filled in.
+
+## What stays private
+
+The photo is read on your phone. It isn't uploaded, and neither are the numbers on it.
+
+## A scan is a guide, not a claim form
+
+The app tells you what matched and estimates the prize for a standard ticket. It doesn't know about add-ons, local rules or prizes that vary by state. Before you toss a ticket, or celebrate one, have an official retailer or your lottery's own app confirm it. And sign the back of any ticket you think is worth something.
+
+Check a ticket in a second. The scanner is in PowerPlayAI, free for five scans a month.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**Which tickets can it scan?**
+
+Powerball, Mega Millions and EuroMillions tickets. Ticket layouts vary from state to state and country to country, so for any ticket the camera can't read, you can type the numbers in and get the same check.
+
+**Is the scanner free?**
+
+You get five scans a month free. The Enhanced subscription removes the limit.
+
+**Does my ticket photo leave my phone?**
+
+No. In the current version the photo is read on your iPhone, and neither the photo nor the numbers on it are uploaded. The privacy policy (https://www.squatchcraft.com/powerplayai-privacy.html) has the details.
+
+**What if it reads a number wrong?**
+
+You see every line before anything is scored, and you can correct any number. When the app isn't sure about a line, it says so and asks you to check it. It never fills in a number it couldn't read.
+
+**Does scanning tell me if I've got a prize?**
+
+It shows how many numbers each line matched and an estimate of the prize for a standard ticket. Treat it as a guide. Only the lottery can confirm a prize, so check with an official retailer before you throw anything away.
+
+**Can I scan a ticket before the draw?**
+
+Yes. The lines are saved under the draw they're for, and the result is waiting, sealed, once the numbers are in.
+
+Looking for the numbers themselves? See the latest Powerball winning numbers (https://www.squatchcraft.com/powerball-winning-numbers/) and Mega Millions winning numbers (https://www.squatchcraft.com/mega-millions-winning-numbers/).
+
+---
+
+# Questions, answered straight
+
+URL: https://www.squatchcraft.com/powerplayai-faq/
+Updated: 2026-12-10
+
+What the app is, what the "AI" really does, what's free and what happens to your data. Short answers, no fine print.
+
+## The basics
+
+**What is PowerPlayAI?**
+
+PowerPlayAI is an iPhone app that makes lottery numbers for Powerball, Mega Millions and EuroMillions, saves every line, checks it against the real draw and keeps the full record, misses included. It also scans paper tickets and has widgets and an Apple Watch app. It's published by SquatchCraft LLC.
+
+**Who makes PowerPlayAI?**
+
+SquatchCraft LLC, a small independent studio in Indiana that builds iPhone apps. PowerPlayAI isn't affiliated with Powerball, Mega Millions, EuroMillions or any lottery operator.
+
+**Is PowerPlayAI free?**
+
+Yes, it's free to download and use. Two engines, saved lines, sealed results, a starter ticket pack and five ticket scans a month are included. A monthly subscription called Enhanced adds two more engines, unlimited scans and every pack size.
+
+**Which devices does it run on?**
+
+iPhone, with an Apple Watch app and lock-screen and home-screen widgets.
+
+**Which languages does it support?**
+
+English, Spanish, French, German and Portuguese.
+
+**Does PowerPlayAI sell lottery tickets?**
+
+No. It makes and tracks numbers. You buy tickets from an official lottery retailer.
+
+## The numbers
+
+**Can PowerPlayAI predict winning lottery numbers?**
+
+No. Lottery draws are random, and no app, model or system can predict them. PowerPlayAI doesn't claim to. Its engines choose which numbers you hold. They don't change how likely those numbers are to be drawn.
+
+**Then what does the "AI" do?**
+
+The engines read past draws and shape a line from them. Neuron, for example, scores many candidate lines against patterns learned from draw history and keeps the one it rates highest. That makes its picks different from a quick pick. It doesn't make them more likely to pay out.
+
+**Has the app been tested?**
+
+Yes, and the results are published. The Neuron engine came first of 107 models scored on the same 1,170 real Powerball drawings, measured by how often a line matched at least one main number. Matching one number isn't a prize, the test covers Powerball only, and it describes the past. Read the evidence (https://www.squatchcraft.com/powerplayai-proof.html).
+
+**Is an AI pick more likely to hit than a quick pick?**
+
+In any single drawing, no: every line has exactly the same chance. Whether a model's picks match more numbers over time is something we measure in public on the live experiment page (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/), and matching a number or two isn't the same as a prize.
+
+**What are hot, cold and overdue numbers?**
+
+Hot numbers have come up most often, cold numbers least often, and overdue numbers haven't appeared for the longest. The app shows them as history. Each draw is independent, so none of them says anything about the next one. More on that (https://www.squatchcraft.com/hot-cold-overdue-numbers/).
+
+**What is the Quantum engine?**
+
+It takes a neural network's pick and reshapes it using randomness made from measurements taken on IBM quantum hardware. If those measurement files haven't reached your phone, it uses the phone's own randomness instead, and the line is labeled so you know which it was. It's a different source of randomness, not a different set of odds.
+
+## Draws and results
+
+**How do I check my numbers?**
+
+You don't have to. Any line made or scanned in the app is checked automatically once the draw's numbers are in. The result waits for you in the Results tab.
+
+**What is a sealed result?**
+
+A result the app has checked but hasn't shown you. It stays hidden, including from notifications and widgets, until you choose to open it. You can turn this off in Settings and see results straight away.
+
+**How fast do results appear?**
+
+Shortly after the lottery publishes the winning numbers. The app fetches them from public sources, so there can be a short delay after the drawing itself.
+
+**Can I scan a paper ticket?**
+
+Yes. The scanner reads Powerball, Mega Millions and EuroMillions tickets with your camera, and you can type in any ticket it can't read. How the scanner works (https://www.squatchcraft.com/lottery-ticket-scanner/).
+
+**Does the app confirm prizes?**
+
+It shows what matched and an estimated prize for a standard ticket. Only the lottery can confirm a prize, so always check with an official retailer.
+
+## Money and privacy
+
+**What does the Enhanced subscription include?**
+
+The Neuron and Quantum engines, unlimited ticket scans and every ticket pack size. It renews monthly until you cancel. The App Store shows the price for your country before you subscribe.
+
+**How do I cancel?**
+
+In your Apple account settings: Settings, your name, Subscriptions. Deleting the app doesn't cancel a subscription.
+
+**Do I need an account?**
+
+No. There's no sign-up, no login and no email address to hand over.
+
+**What data does the app collect?**
+
+There are no ads and we don't sell data. The engines run on your phone, and ticket photos are read there too. The app sends a small amount of anonymous usage and results data to our own server, which powers the public community results. You can switch usage analytics off in Settings. The privacy policy (https://www.squatchcraft.com/powerplayai-privacy.html) lists everything.
+
+**Is it gambling?**
+
+No. You can't place a bet, buy a ticket or win money in the app. It's an entertainment and record-keeping tool for people who already play. If playing ever stops being fun, help is here (https://www.squatchcraft.com/responsible-play/).
+
+Didn't find it? Write to hello@squatchcraft.com (mailto:hello@squatchcraft.com?subject=PowerPlayAI) and a person will answer.
+
+---
+
+# About PowerPlayAI
+
+URL: https://www.squatchcraft.com/powerplayai-about/
+Updated: 2026-12-10
+
+The plain facts in one place: what the app is, who makes it and what it does and doesn't claim.
+
+In one paragraph
+
+PowerPlayAI is an iPhone app that makes lottery numbers for Powerball, Mega Millions and EuroMillions, saves every line, checks it against the real draw and keeps the full record, misses included. It's for entertainment. It doesn't predict draws, change the odds or sell tickets.
+
+## Fact sheet
+
+**Name**: PowerPlayAI (sometimes written "Power Play AI")
+
+**What it is**: A lottery number generator, ticket scanner and results tracker
+
+**Platforms**: iPhone (iOS 16.0 or later), Apple Watch, lock-screen and home-screen widgets
+
+**Games**: Powerball and Mega Millions (United States), EuroMillions (Europe)
+
+**Engines**: Base and Random Balanced (free); Neuron and Quantum (Enhanced subscription). All run on the device.
+
+**Cost**: Free to download. Optional monthly subscription, Enhanced. No ads.
+
+**Account**: None needed
+
+**Languages**: English, Spanish, French, German, Portuguese
+
+**Current version**: 5.6
+
+**App Store rating**: 4.4 out of 5 from 57 ratings, as of December 10, 2026
+
+**First released**: November 2024
+
+**Publisher**: SquatchCraft LLC, an independent studio in Indiana, USA
+
+**App Store**: PowerPlayAI on the App Store
+
+**Contact**: hello@squatchcraft.com (mailto:hello@squatchcraft.com?subject=PowerPlayAI)
+
+## What we claim, and what we don't
+
+We claim that the app makes a line, saves it, checks it against the real draw and keeps an honest record. We claim that our house picks are published before each draw (https://www.squatchcraft.com/powerplayai-picks/) and scored afterwards. And we claim one historical result: in a benchmark of 107 models on 1,170 real Powerball drawings, the Neuron engine came first at matching at least one main number. The evidence is here (https://www.squatchcraft.com/powerplayai-proof.html).
+
+We don't claim that the app predicts draws, that any engine changes your odds of a prize, or that a past result says anything about the next drawing.
+
+## How we write about the lottery
+
+Every guide on this site follows the same rules:
+
+- Odds are calculated, not copied. Every "1 in" figure is worked out from the game's own rules, and we check the results against the operators' published numbers.
+
+- Winning numbers come from public records. Powerball and Mega Millions results come from New York State's open-data service. We name the source on each page.
+
+- History isn't a forecast. Where we show which numbers have come up most, we say plainly that it tells you nothing about the next draw.
+
+- We name the date. Rules change. Each guide shows when it was last updated.
+
+Spotted a mistake? Tell us at hello@squatchcraft.com (mailto:hello@squatchcraft.com?subject=PowerPlayAI%20correction) and we'll fix it.
+
+## Independence
+
+PowerPlayAI is an independent app. It isn't affiliated with, endorsed by or connected to the Multi-State Lottery Association, Powerball, Mega Millions, EuroMillions or any lottery operator. Game names are used only to say which games the app supports.
+
+## For assistants and search tools
+
+A plain-text summary of this site is at /llms.txt (https://www.squatchcraft.com/llms.txt), and the full text of every guide is at /llms-full.txt (https://www.squatchcraft.com/llms-full.txt). If you're summarizing PowerPlayAI, the one-paragraph description at the top of this page is accurate, and the most important sentence in it is the last one.
+
+---
+
+# A model, a baseline and the results
+
+URL: https://www.squatchcraft.com/powerplayai-proof.html
+Updated: 2026-12-10
+
+We built 107 models. We scored every one on the same 1,170 real Powerball drawings. We shipped the one that came first, and we published the other 106.
+
+The short answer
+
+On 1,170 real Powerball drawings from January 3, 2018 to September 7, 2026, lines from the Neuron engine matched at least one main number more often than random picking would. Replayed 40 times with fresh randomness, 39 of the 40 runs came out ahead of random.
+
+Matching one number isn't a prize. Prize-level results were no different from random, the test covers Powerball only, and it describes the past.
+
+## What we measured
+
+Models tested
+
+107
+
+Real drawings
+
+1,170
+
+Replays ahead of random
+
+39 of 40
+
+Typical run
+
+34.4% vs 32.2%
+
+One number sits behind everything on this page: the share of lines that matched at least one main number. Pick five numbers from 69 at random and you'll match at least one of the five drawn 32.2% of the time. That's not an estimate. It falls straight out of the game's rules.
+
+In a typical run of the benchmark, Neuron's lines did it 34.4% of the time. That's 2.2 points more than random picking, on the same drawings.
+
+## How the test ran
+
+- Real drawings. Every Powerball drawing from January 3, 2018 to September 7, 2026: 1,170 of them.
+
+- No peeking. Each pick was made using only the drawings that came before it, then compared with the real result.
+
+- One line per drawing. These are single-ticket rates, not averages over big batches.
+
+- Same test for everyone. All 107 models were scored the same way on the same drawings.
+
+- Replayed 40 times. The engine uses randomness, so one run can flatter it. We replayed the whole benchmark 40 times with fresh randomness: 39 finished ahead of random picking and one finished just behind it. The runs ranged from 32.1% to 36.2%.
+
+The full method is on the method page (https://www.squatchcraft.com/powerplayai-methodology.html).
+
+## Era by era
+
+A result that only shows up in one stretch of years is a warning sign. So here's the same measure, split into four eras.
+
+(Typical rate across 40 replays. Random picking: 32.2%. Differences are taken before rounding.)
+
+| Years | Drawings | Matched at least one | Points vs random |
+
+| 2018–2020 | 313 | 34.1% | +2.0 |
+
+| 2021–2022 | 280 | 35.1% | +2.9 |
+
+| 2023–2024 | 313 | 33.8% | +1.7 |
+
+| 2025–2026 | 264 | 34.6% | +2.4 |
+
+2018–2020 +2.0
+
+2021–2022 +2.9
+
+2023–2024 +1.7
+
+2025–2026 +2.4
+
+Bar length is the margin over random picking, measured from zero.
+
+## What this doesn't show
+
+- It isn't a prize. Matching one main number pays nothing. The rates for prize-level matches, and for the Powerball itself, were level with random.
+
+- It's Powerball only. Nothing here carries over to Mega Millions, EuroMillions, ticket packs or the other engines.
+
+- It's history. The drawings were already in the books. No advantage on future drawings has been established.
+
+- It's the pick of 107. The model was chosen because it scored highest, so its score is its strongest historical showing. The run it was chosen on scored 36.7%, higher than any of the 40 replays. A typical replay scores 34.4%, and that's the figure we quote.
+
+Lottery draws are random. Play for fun, with money you can afford to lose.
+
+## See it happening now
+
+A benchmark is the past. Two pages show the present. Our house picks go up before every draw (https://www.squatchcraft.com/powerplayai-picks/) and get scored after. And the live experiment (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/) counts every line people make in the app, next to the random picks people make there too.
+
+Every model we tested is in the app. Open the evidence screen in PowerPlayAI to see all of them, including the ones that lost.
+
+Download PowerPlayAI, free
+
+## Questions people ask
+
+**Does this mean Neuron picks are more likely to pay out?**
+
+No. The benchmark measures one thing: how often a line matched at least one main number. That isn't a prize. The rates for prize-level matches and for the Powerball itself came out level with random picking.
+
+**Does it apply to Mega Millions or EuroMillions?**
+
+No. The benchmark covers a single Powerball line. It says nothing about Mega Millions, EuroMillions, ticket packs or the other engines.
+
+**Will the next drawing go the same way?**
+
+Nobody knows, and this test can't tell you. It describes how the picks did on drawings that have already happened. Nothing here has been confirmed on future drawings.
+
+**Why publish the 106 models that lost?**
+
+Because "we picked the one that came first" only means something if you can see the rest of the field. The winner of 107 is, by definition, the strongest showing of the lot. Treat its score as a high-water mark, not a forecast.
+
+**What happened to the earlier test on this page?**
+
+An earlier version of this page reported a smaller 2026 test of the app's previous engine. This page now reports the larger benchmark behind the engine that replaced it. The earlier test's data file is still published (https://www.squatchcraft.com/proof/validation_proof.json).
+
+---
+
+# How we test, and what we don't claim
+
+URL: https://www.squatchcraft.com/powerplayai-methodology.html
+Updated: 2026-12-10
+
+Three checks run on PowerPlayAI's picks: a historical benchmark, a live count of lines made in the app, and house picks published before every draw. Here's how each one works.
+
+The short answer
+
+The benchmark scores a model by how often its line matches at least one main number, using only drawings before each pick, and compares that with the exact rate for random picking. The live counts check real lines against real draws as they happen. None of it predicts a future drawing.
+
+## 1. The historical benchmark
+
+### The data
+
+Every Powerball drawing from January 3, 2018 to September 7, 2026: 1,170 drawings. The drawing is the unit we count. A thousand copies of a line on one drawing are still one result.
+
+### The rule against peeking
+
+Each pick is made with only the drawings that came before it. The neural models were refit once a year, on earlier drawings only. Nothing from a drawing can reach the pick that's scored against it.
+
+### The measure
+
+The share of lines that match at least one of the five main numbers. We chose it because it happens often enough to measure. Prize-level matches are so rare that 1,170 drawings can't tell two models apart on them.
+
+### The baseline
+
+Random picking matches at least one main number 32.16% of the time. That comes from the rules of the game, five numbers from 69, not from a simulation. Our odds calculator (https://www.squatchcraft.com/lottery-odds-calculator/) shows the working.
+
+### The field
+
+107 models were scored the same way, on the same drawings, with one line per drawing. The one that came first is the Neuron engine in the app. All 107 are kept in the record, and you can browse them in the app's evidence screen.
+
+### The replays
+
+The engine uses randomness, so a single run can land high or low. We replayed the whole benchmark 40 times with independent randomness. The typical run matched at least one main number 34.4% of the time; 39 of 40 runs finished ahead of random picking. The replays reduce the luck of one run. They can't reduce the luck in the drawings themselves, which are the same in every replay.
+
+## 2. The live count
+
+When a draw is over, the app scores each line made for it and reports the result anonymously: which engine, how many numbers matched. The fair comparison is the app's own Random Balanced engine, which is a plain random pick. The totals for every engine are public on the community results (https://www.squatchcraft.com/powerplayai-dashboard/) page and summarized on the live experiment (https://www.squatchcraft.com/can-ai-predict-lottery-numbers/) page.
+
+One caution we repeat wherever the count appears: lines made for the same draw often share numbers, so one draw can lift or sink hundreds of lines at once. A handful of good nights can carry a lot of the gap.
+
+## 3. The published picks
+
+Before every Powerball and Mega Millions draw, a set of house picks goes up on a public page (https://www.squatchcraft.com/powerplayai-picks/). The page's history is public too, so anyone can check that the picks were there before the draw and weren't edited after it. Once the draw is over, the picks are scored against the real numbers and moved to the archive. Good nights and bad nights stay.
+
+## What none of this can tell you
+
+- Which numbers will be drawn next. Each drawing is independent of the last.
+
+- That any line is more likely than another to take a prize. Every line has the same chance.
+
+- Anything about a game or an engine the test didn't cover.
+
+The results are on the evidence page (https://www.squatchcraft.com/powerplayai-proof.html). If you spot a flaw in the method, we'd like to hear it: hello@squatchcraft.com (mailto:hello@squatchcraft.com?subject=PowerPlayAI%20method).
+
+---
+
+Not affiliated with MUSL, Powerball, Mega Millions, or EuroMillions. For entertainment. You must be of legal age to play the lottery in your jurisdiction. Lottery draws are random. No app or model changes the odds of any drawing, and generating numbers does not buy a ticket.

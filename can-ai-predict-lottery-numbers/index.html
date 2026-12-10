@@ -6,16 +6,23 @@
 <title>Can AI Predict Lottery Numbers? Our live experiment | PowerPlayAI</title>
 <meta name="description" content="Every draw is random, so in theory no. We test it anyway: every pick the Enhanced model makes in PowerPlayAI is checked against the real draw. See the running count against random.">
 <link rel="canonical" href="https://www.squatchcraft.com/can-ai-predict-lottery-numbers/">
-<meta name="apple-itunes-app" content="app-id=6737205069">
-<meta property="og:type" content="website">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6737205069, affiliate-data=pt=100346802&ct=webcanai">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="PowerPlayAI">
-<meta property="og:title" content="Can AI Predict Lottery Numbers? Our live experiment | PowerPlayAI">
+<meta property="og:title" content="Can AI Predict Lottery Numbers? Our live experiment">
 <meta property="og:description" content="Every draw is random, so in theory no. We test it anyway: every pick the Enhanced model makes in PowerPlayAI is checked against the real draw. See the running count against random.">
 <meta property="og:url" content="https://www.squatchcraft.com/can-ai-predict-lottery-numbers/">
-<meta property="og:image" content="https://www.squatchcraft.com/assets/icons/powerplayai.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.squatchcraft.com/assets/web/powerplayai-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.squatchcraft.com/assets/web/powerplayai-og.png">
+<meta property="article:published_time" content="2026-11-12">
+<meta property="article:modified_time" content="2026-12-10">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/favicon-192.png">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="PowerPlayAI for language models">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,900&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -138,62 +145,147 @@ td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
 footer{border-top:1px solid var(--border);margin-top:30px;padding:30px 0 56px;color:var(--faint);font-size:.8rem}
 footer .disc{max-width:70ch;margin-bottom:12px;line-height:1.6}
 footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+
+/* site navigation */
+.nav-links{flex-wrap:nowrap}
+@media(max-width:760px){nav{flex-wrap:wrap}.nav-links{order:3;width:100%;overflow-x:auto;gap:16px;padding-bottom:4px;-webkit-overflow-scrolling:touch}.nav-links a.plain{display:inline!important;white-space:nowrap}.nav-links .nav-cta{display:none}.nav-cta.top{display:inline-block}}
+@media(min-width:761px){.nav-cta.top{display:none}}
+.crumbs{font-family:var(--mono);font-size:.72rem;color:var(--faint);margin:6px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--ink)}
+.byline{font-family:var(--mono);font-size:.74rem;color:var(--faint);margin-top:18px}
+.byline a{color:var(--muted)}
+h2[id],h3[id]{scroll-margin-top:16px}
+.prose h3{margin:26px 0 8px}
+.prose ol{color:var(--muted);max-width:66ch;margin:0 0 14px 22px}
+.prose .wide{max-width:none}
+.answer .k{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.answer p+p{margin-top:10px}
+.answer a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--gold)}
+.toc{margin:26px 0 0;padding:16px 20px;border:1px solid var(--border);border-radius:14px;background:var(--surface);font-size:.92rem}
+.toc b{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:8px;font-weight:500}
+.toc a{color:var(--muted);text-decoration:none;display:inline-block;margin:0 16px 6px 0}
+.toc a:hover{color:var(--ink)}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+caption{caption-side:bottom;text-align:left;font-family:var(--mono);font-size:.72rem;color:var(--faint);padding:12px 16px;border-top:1px solid var(--border)}
+table.tight{min-width:0}
+@media(max-width:520px){table.tight th,table.tight td{padding:11px 10px;font-size:.86rem}table.tight td:first-child{white-space:normal}}
+.ball.sm{width:32px;height:32px;font-size:.84rem;animation:none}
+.ball.still{animation:none}
+td .balls{flex-wrap:nowrap;gap:5px}
+.latest{position:relative;background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--border);border-radius:22px;padding:24px;margin-top:22px;overflow:hidden}
+.latest::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,var(--game),transparent);opacity:.85}
+.latest .when{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-bottom:14px}
+.latest .balls{gap:9px}
+.latest .ball{width:52px;height:52px;font-size:1.2rem}
+@media(max-width:430px){.latest .ball{width:42px;height:42px;font-size:1rem}.latest .balls{gap:6px}}
+.next{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:baseline;margin-top:18px;padding-top:16px;border-top:1px dashed var(--border);font-size:.92rem;color:var(--muted)}
+.next b{color:var(--ink);font-family:var(--mono);font-weight:500}
+.grid-heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px;margin-top:18px}
+.cell{border:1px solid var(--border);border-radius:12px;padding:9px 6px;text-align:center;background:color-mix(in srgb,var(--game) calc(var(--heat)*38%),var(--surface))}
+.cell .n{font-weight:700;font-size:1.02rem;color:var(--ink)}
+.cell .c{font-family:var(--mono);font-size:.68rem;color:var(--muted)}
+.checker{margin-top:18px;padding:22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+.checker .inputs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.checker input{width:58px;min-height:48px;text-align:center;font:600 1.05rem var(--sans);color:var(--ink);background:var(--surface-2);border:1px solid var(--border);border-radius:12px}
+.checker input.sp{border-color:var(--game)}
+.checker .plus{color:var(--faint);font-family:var(--mono)}
+.checker output{display:block;color:var(--muted);font-size:.95rem;margin-top:10px;max-width:62ch}
+.checker output b{color:var(--ink)}
+.calc{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:14px 0}
+.calc label{display:block;font-size:.84rem;color:var(--muted)}
+.calc input{display:block;width:100%;margin-top:6px;min-height:48px;padding:0 12px;font:600 1.05rem var(--sans);color:var(--ink);background:var(--surface-2);border:1px solid var(--border);border-radius:12px}
+.big{font-family:var(--mono);font-size:clamp(1.3rem,4vw,2rem);color:var(--gold);font-variant-numeric:tabular-nums;margin:6px 0}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 14px;margin-top:20px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.shots figure{flex:0 0 auto;width:min(62vw,250px);scroll-snap-align:start}
+.shots img{width:100%;height:auto;border-radius:26px;border:1px solid var(--border);display:block;background:var(--surface)}
+.shots figcaption{font-size:.82rem;color:var(--muted);margin-top:10px;line-height:1.45}
+.hero-cta{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.hero-cta .sub{font-family:var(--mono);font-size:.74rem;color:var(--faint)}
+.rating{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.rating b{color:var(--gold);font-weight:500}
+.kv{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:10px 22px;margin:16px 0;font-size:.95rem}
+.kv dt{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding-top:3px}
+.kv dd{color:var(--muted)}
+.kv dd b{color:var(--ink)}
+@media(max-width:520px){.kv{grid-template-columns:1fr;gap:2px 0}.kv dd{margin-bottom:10px}}
+.terms dt{font-family:var(--serif);font-weight:600;font-size:1.08rem;color:var(--ink);margin-top:20px}
+.terms dd{color:var(--muted);max-width:66ch;margin-top:4px}
+.related{margin-top:44px}
+.related h2{margin-top:0}
+.bars{margin-top:16px}
+.bar{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center;margin-bottom:10px;font-size:.88rem;color:var(--muted)}
+.bar .t{height:10px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:99px;background:var(--gold)}
+.bar .v{font-family:var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
+/* footer */
+.fcols{display:grid;gap:26px 22px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:30px}
+.fcols h4{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:10px}
+.fcols a{display:block;color:var(--faint);text-decoration:none;font-size:.86rem;padding:4px 0}
+.fcols a:hover{color:var(--ink)}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PowerPlayAI","operatingSystem":"iOS","applicationCategory":"UtilitiesApplication","description":"AI-powered lottery number generator for Powerball, Mega Millions and EuroMillions that saves every line and checks it against the real draw.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://apps.apple.com/app/id6737205069"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Enhanced model ahead of random?","acceptedAnswer":{"@type":"Answer","text":"As of 12 November 2026, yes, on one measure: lines made by the Enhanced model have matched at least one main number more often than chance alone would give. The running count is at the top of this page. It may be luck, it is not a prize, and it says nothing about any future draw."}},{"@type":"Question","name":"Does that mean an Enhanced line is more likely to pay out?","acceptedAnswer":{"@type":"Answer","text":"No. Matching one main number pays nothing, and the gap has not shown up as prize money. Every draw is random, and we make no claim about what any line will do next."}},{"@type":"Question","name":"Can ChatGPT predict lottery numbers?","acceptedAnswer":{"@type":"Answer","text":"A chatbot will give you numbers, and nobody has shown that they do any differently from chance. It also keeps no record. The point of this experiment is the record: every line is checked against the real draw and counted, good nights and bad."}},{"@type":"Question","name":"Do hot numbers come up more often?","acceptedAnswer":{"@type":"Answer","text":"They came up more often in the past, which is all \"hot\" means. Each draw is independent, so past frequency does not carry over to the next one. The app shows hot, cold and overdue numbers as history, not as a forecast."}},{"@type":"Question","name":"How do I know the count is honest?","acceptedAnswer":{"@type":"Answer","text":"Our house picks for Powerball and Mega Millions are published before every draw with a timestamp anyone can check, and the community results are public, the losing nights included. Nothing is removed when a night goes badly."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"PowerPlayAI","item":"https://www.squatchcraft.com/powerplayai.html"},{"@type":"ListItem","position":2,"name":"Guides and numbers","item":"https://www.squatchcraft.com/lottery-guides/"},{"@type":"ListItem","position":3,"name":"This page","item":"https://www.squatchcraft.com/can-ai-predict-lottery-numbers/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Can AI predict lottery numbers? We're finding out.","description":"Every draw is random, so in theory no. We test it anyway: every pick the Enhanced model makes in PowerPlayAI is checked against the real draw. See the running count against random.","datePublished":"2026-11-12","dateModified":"2026-12-10","mainEntityOfPage":"https://www.squatchcraft.com/can-ai-predict-lottery-numbers/","inLanguage":"en","image":"https://www.squatchcraft.com/assets/web/powerplayai-og.png","author":{"@type":"Organization","name":"PowerPlayAI","url":"https://www.squatchcraft.com/powerplayai-about/"},"publisher":{"@type":"Organization","@id":"https://www.squatchcraft.com/#squatchcraft","name":"SquatchCraft LLC","url":"https://www.squatchcraft.com/","logo":"https://www.squatchcraft.com/assets/icons/powerplayai.png"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Enhanced model ahead of random?","acceptedAnswer":{"@type":"Answer","text":"As of December 10, 2026, yes, on one measure: lines made by the Enhanced model have matched at least one main number more often than chance alone would give. The running count is at the top of this page. It may be luck, it isn’t a prize, and it says nothing about any future draw."}},{"@type":"Question","name":"Does that mean an Enhanced line is more likely to pay out?","acceptedAnswer":{"@type":"Answer","text":"No. Matching one main number pays nothing, and the gap hasn’t shown up as prize money. Every draw is random, and we make no claim about what any line will do next."}},{"@type":"Question","name":"Can ChatGPT predict lottery numbers?","acceptedAnswer":{"@type":"Answer","text":"A chatbot will give you numbers, and nobody has shown that they do any differently from chance. It also keeps no record. The point of this experiment is the record: every line is checked against the real draw and counted, good nights and bad."}},{"@type":"Question","name":"Do hot numbers come up more often?","acceptedAnswer":{"@type":"Answer","text":"They came up more often in the past, which is all \"hot\" means. Each draw is independent, so past frequency doesn’t carry over to the next one. The app shows hot, cold and overdue numbers as history, not as a forecast."}},{"@type":"Question","name":"How do I know the count is honest?","acceptedAnswer":{"@type":"Answer","text":"Our house picks for Powerball and Mega Millions are published before every draw with a timestamp anyone can check, and the community results are public, the losing nights included. Nothing is removed when a night goes badly."}}]}</script>
 </head>
 <body>
 <div class="wrap">
-  <nav>
+  <nav aria-label="PowerPlayAI">
     <a class="brand" href="/powerplayai.html"><span class="dot"></span> PowerPlayAI</a>
+    <a class="nav-cta top" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webcanai&mt=8">Get the app</a>
     <div class="nav-links">
       <a class="plain" href="/ai-lottery-number-generator/">Generator</a>
+      <a class="plain" href="/lottery-guides/">Guides and numbers</a>
+      <a class="plain" href="/powerplayai-how-it-works/">How it works</a>
+      <a class="plain" href="/powerplayai-proof.html">Evidence</a>
       <a class="plain" href="/powerplayai-picks/">Published picks</a>
-      <a class="nav-cta" href="https://apps.apple.com/app/id6737205069?ct=webcanai">Get the app</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webcanai&mt=8">Get the app</a>
     </div>
   </nav>
   <header class="hero">
-    <div class="eyebrow">A live experiment · counted in public</div>
+    <div class="crumbs" aria-label="Breadcrumb"><a href="/powerplayai.html">PowerPlayAI</a><span aria-hidden="true">/</span><a href="/lottery-guides/">Guides and numbers</a><span aria-hidden="true">/</span><span>Can AI predict the lottery?</span></div>
+    <div class="eyebrow" style="margin-top:22px">A live experiment · counted in public</div>
     <h1>Can AI predict lottery numbers? <em>We're finding out.</em></h1>
-    <p class="lead">In theory, no: a fair draw is random. We are testing it anyway, in the open. Every line the app's Enhanced model makes is checked against the real draw, and the running count is right here, good nights and bad.</p>
+    <p class="lead">In theory, no: a fair draw is random. We’re testing it anyway, in the open. Every line the app's Enhanced model makes is checked against the real draw, and the running count is right here, good nights and bad.</p><p class="byline">By <a href="/powerplayai-about/">the PowerPlayAI team</a> · Updated <time datetime="2026-12-10">December 10, 2026</time></p>
   </header>
   <main>
 
 <h2 style="margin-top:18px">The experiment so far</h2>
-<div class="prose"><p>How often a line matched <b>at least one main number</b>, for every line people have made in the app and had checked against a real draw. As of 12 November 2026, the Enhanced model is ahead of random.</p></div>
+<div class="prose"><p>How often a line matched <b>at least one main number</b>, for every line people have made in the app and had checked against a real draw. As of December 10, 2026, the Enhanced model is ahead of random.</p></div>
 <div class="scores">
 <div class="score" data-score="powerball" data-chance="0.3215728806827024" style="--game:#e4342b">
   <div class="score-top"><span class="gen-game">Powerball</span><span class="gen-rule">matched at least one main number</span></div>
-  <div class="row"><span class="lbl">Enhanced model</span><span class="track"><span class="fill enh" data-bar="enh" style="width:61.6%"></span></span><span class="val" data-val="enh">37.0%</span></div>
-  <div class="row"><span class="lbl">Random picks made in the app</span><span class="track"><span class="fill" data-bar="ctl" style="width:53.4%"></span></span><span class="val" data-val="ctl">32.0%</span></div>
-  <div class="row"><span class="lbl">Pure chance, by the maths</span><span class="track"><span class="fill" style="width:53.6%"></span></span><span class="val">32.2%</span></div>
-  <p class="score-n" data-n>2,468 of 6,676 Enhanced lines · 799 of 2,493 random lines</p>
+  <div class="row"><span class="lbl">Enhanced model</span><span class="track"><span class="fill enh" data-bar="enh" style="width:60.9%"></span></span><span class="val" data-val="enh">36.5%</span></div>
+  <div class="row"><span class="lbl">Random picks made in the app</span><span class="track"><span class="fill" data-bar="ctl" style="width:52.6%"></span></span><span class="val" data-val="ctl">31.5%</span></div>
+  <div class="row"><span class="lbl">Pure chance, by the math</span><span class="track"><span class="fill" style="width:53.6%"></span></span><span class="val">32.2%</span></div>
+  <p class="score-n" data-n>2,663 of 7,292 Enhanced lines · 899 of 2,851 random lines</p>
 </div>
 <div class="score" data-score="megaMillions" data-chance="0.31753462402009947" style="--game:#f5b301">
   <div class="score-top"><span class="gen-game">Mega Millions</span><span class="gen-rule">matched at least one main number</span></div>
-  <div class="row"><span class="lbl">Enhanced model</span><span class="track"><span class="fill enh" data-bar="enh" style="width:61.1%"></span></span><span class="val" data-val="enh">36.7%</span></div>
-  <div class="row"><span class="lbl">Random picks made in the app</span><span class="track"><span class="fill" data-bar="ctl" style="width:56.6%"></span></span><span class="val" data-val="ctl">34.0%</span></div>
-  <div class="row"><span class="lbl">Pure chance, by the maths</span><span class="track"><span class="fill" style="width:52.9%"></span></span><span class="val">31.8%</span></div>
-  <p class="score-n" data-n>835 of 2,276 Enhanced lines · 194 of 571 random lines</p>
+  <div class="row"><span class="lbl">Enhanced model</span><span class="track"><span class="fill enh" data-bar="enh" style="width:60.4%"></span></span><span class="val" data-val="enh">36.2%</span></div>
+  <div class="row"><span class="lbl">Random picks made in the app</span><span class="track"><span class="fill" data-bar="ctl" style="width:57.6%"></span></span><span class="val" data-val="ctl">34.5%</span></div>
+  <div class="row"><span class="lbl">Pure chance, by the math</span><span class="track"><span class="fill" style="width:52.9%"></span></span><span class="val">31.8%</span></div>
+  <p class="score-n" data-n>900 of 2,483 Enhanced lines · 336 of 973 random lines</p>
 </div></div>
-<p class="note" style="border-top:0;padding-top:0" data-asof>Count as of 12 November 2026. It updates as draws are checked.</p>
+<p class="note" style="border-top:0;padding-top:0" data-asof>Count as of December 10, 2026. It updates as draws are checked.</p>
+<div class="prose"><p>"Enhanced model" is the engine the app calls Neuron. This is a live count of lines people have made in the app. It's separate from the <a href="/powerplayai-proof.html">Powerball benchmark</a>, which looks back over past drawings.</p></div>
 <h2>How to read those numbers</h2>
 <div class="steps">
-  <div class="step"><div class="n">01 · NOT A PRIZE</div><h3>One number pays nothing</h3><p>Matching a single main number is not a prize in either game, and the gap has not shown up as prize money. This measures the picks, not winnings.</p></div>
+  <div class="step"><div class="n">01 · NOT A PRIZE</div><h3>One number pays nothing</h3><p>Matching a single main number isn’t a prize in either game, and the gap hasn’t shown up as prize money. This measures the picks, not winnings.</p></div>
   <div class="step"><div class="n">02 · NIGHTS, NOT LINES</div><h3>Lines rise and fall together</h3><p>Lines made for the same draw often share numbers, so one draw can lift or sink hundreds at once. A handful of very good nights carry much of the gap.</p></div>
-  <div class="step"><div class="n">03 · STILL OPEN</div><h3>It could be luck</h3><p>There have not been enough draws to tell luck from skill. That is why this is an experiment and not a claim. The count keeps running either way.</p></div>
+  <div class="step"><div class="n">03 · STILL OPEN</div><h3>It could be luck</h3><p>There haven’t been enough draws to tell luck from skill. That’s why this is an experiment and not a claim. The count keeps running either way.</p></div>
 </div>
 <h2>Why the textbook answer is no</h2>
 <div class="prose">
-<p>A lottery machine has no memory. The balls drawn last week have no effect on the balls drawn tonight, so a number that has not appeared for months is not "due". Powerball has 292,201,338 possible lines and Mega Millions 290,472,336, and in a fair draw each is as likely as any other.</p>
-<p>That is the theory, and we think it deserves checking against real draws instead of being taken on trust in either direction. So the app keeps score, and we publish it.</p>
+<p>A lottery machine has no memory. The balls drawn last week have no effect on the balls drawn tonight, so a number that hasn’t appeared for months isn’t "due". Powerball has 292,201,338 possible lines and Mega Millions 290,472,336, and in a fair draw each is as likely as any other.</p>
+<p>That’s the theory, and we think it deserves checking against real draws instead of being taken on trust in either direction. So the app keeps score, and we publish it.</p>
 </div>
 <h2>How we keep it honest</h2>
 <div class="prose">
 <p>We make PowerPlayAI, so we have every reason to oversell it. Instead we publish. Our house picks go up on a <a href="/powerplayai-picks/">public page before each draw</a>, with a timestamp anyone can check, and are scored against the real numbers afterwards. The <a href="/powerplayai-dashboard/">community results</a> show every model in the app side by side, including the free random one the Enhanced model is measured against.</p>
 <p>If the gap closes, this page will show that too.</p>
 </div>
-<h2>Signs a lottery "predictor" is not being straight with you</h2>
+<h2>Signs a lottery "predictor" isn’t being straight with you</h2>
 <div class="prose">
 <ul>
 <li>It promises prizes, or says it has cracked a pattern in the draws.</li>
@@ -203,69 +295,26 @@ footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
 </ul>
 <p>Play for fun, with money you can afford to lose.</p>
 </div>
-<div class="app"><p><b>Add your line to the count.</b> Make one in PowerPlayAI before the next draw and open the sealed result afterwards.</p><a class="btn" href="https://apps.apple.com/app/id6737205069?ct=webcanai">Download PowerPlayAI, free</a></div>
-<h2>Questions people ask</h2><div class="faq"><details><summary>Is the Enhanced model ahead of random?</summary><p>As of 12 November 2026, yes, on one measure: lines made by the Enhanced model have matched at least one main number more often than chance alone would give. The running count is at the top of this page. It may be luck, it is not a prize, and it says nothing about any future draw.</p></details><details><summary>Does that mean an Enhanced line is more likely to pay out?</summary><p>No. Matching one main number pays nothing, and the gap has not shown up as prize money. Every draw is random, and we make no claim about what any line will do next.</p></details><details><summary>Can ChatGPT predict lottery numbers?</summary><p>A chatbot will give you numbers, and nobody has shown that they do any differently from chance. It also keeps no record. The point of this experiment is the record: every line is checked against the real draw and counted, good nights and bad.</p></details><details><summary>Do hot numbers come up more often?</summary><p>They came up more often in the past, which is all "hot" means. Each draw is independent, so past frequency does not carry over to the next one. The app shows hot, cold and overdue numbers as history, not as a forecast.</p></details><details><summary>How do I know the count is honest?</summary><p>Our house picks for Powerball and Mega Millions are <a href="/powerplayai-picks/">published before every draw</a> with a timestamp anyone can check, and the <a href="/powerplayai-dashboard/">community results</a> are public, the losing nights included. Nothing is removed when a night goes badly.</p></details></div>
+<div class="app"><p><b>Add your line to the count.</b> Make one in PowerPlayAI before the next draw and open the sealed result afterwards.</p><a class="btn" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webcanai&mt=8">Download PowerPlayAI, free</a></div>
+<h2 id="questions">Questions people ask</h2><div class="faq"><details><summary>Is the Enhanced model ahead of random?</summary><p>As of December 10, 2026, yes, on one measure: lines made by the Enhanced model have matched at least one main number more often than chance alone would give. The running count is at the top of this page. It may be luck, it isn’t a prize, and it says nothing about any future draw.</p></details><details><summary>Does that mean an Enhanced line is more likely to pay out?</summary><p>No. Matching one main number pays nothing, and the gap hasn’t shown up as prize money. Every draw is random, and we make no claim about what any line will do next.</p></details><details><summary>Can ChatGPT predict lottery numbers?</summary><p>A chatbot will give you numbers, and nobody has shown that they do any differently from chance. It also keeps no record. The point of this experiment is the record: every line is checked against the real draw and counted, good nights and bad.</p></details><details><summary>Do hot numbers come up more often?</summary><p>They came up more often in the past, which is all "hot" means. Each draw is independent, so past frequency doesn’t carry over to the next one. The app shows hot, cold and overdue numbers as history, not as a forecast.</p></details><details><summary>How do I know the count is honest?</summary><p>Our house picks for Powerball and Mega Millions are <a href="/powerplayai-picks/">published before every draw</a> with a timestamp anyone can check, and the <a href="/powerplayai-dashboard/">community results</a> are public, the losing nights included. Nothing is removed when a night goes badly.</p></details></div>
   <div class="final">
     <h2>Join the experiment.</h2>
-    <p>Make a line in PowerPlayAI before the next draw. It is saved, checked against the real numbers, and added to the count. Free to download on iPhone.</p>
-    <a class="btn" href="https://apps.apple.com/app/id6737205069?ct=webcanai">Download PowerPlayAI, free</a>
+    <p>Make a line in PowerPlayAI before the next draw. It’s saved, checked against the real numbers, and added to the count. Free to download on iPhone.</p>
+    <a class="btn" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webcanai&mt=8">Download PowerPlayAI, free</a>
   </div>
   </main>
   <footer>
+    <div class="fcols">
+<div><h4>Tools</h4><a href="/ai-lottery-number-generator/">AI number generator</a><a href="/powerball-number-generator/">Powerball generator</a><a href="/mega-millions-number-generator/">Mega Millions generator</a><a href="/euromillions-number-generator/">EuroMillions generator</a><a href="/lottery-odds-calculator/">Odds calculator</a></div>
+<div><h4>Winning numbers</h4><a href="/powerball-winning-numbers/">Powerball winning numbers</a><a href="/mega-millions-winning-numbers/">Mega Millions winning numbers</a><a href="/powerball-number-frequency/">Powerball number frequency</a><a href="/mega-millions-number-frequency/">Mega Millions number frequency</a><a href="/lottery-draw-times/">Draw days and times</a></div>
+<div><h4>Guides</h4><a href="/how-to-play-powerball/">How to play Powerball</a><a href="/how-to-play-mega-millions/">How to play Mega Millions</a><a href="/how-to-play-euromillions/">How to play EuroMillions</a><a href="/powerball-odds/">Powerball odds</a><a href="/mega-millions-odds/">Mega Millions odds</a><a href="/euromillions-odds/">EuroMillions odds</a><a href="/powerball-vs-mega-millions/">Powerball vs Mega Millions</a><a href="/can-ai-predict-lottery-numbers/">Can AI predict the lottery?</a><a href="/quick-pick-vs-choosing-your-own-numbers/">Quick pick vs your own numbers</a><a href="/hot-cold-overdue-numbers/">Hot, cold and overdue numbers</a><a href="/lottery-number-coverage/">Ticket packs and coverage</a><a href="/how-to-choose-a-lottery-app/">How to choose a lottery app</a><a href="/lottery-glossary/">Lottery glossary</a><a href="/responsible-play/">Responsible play</a><a href="/lottery-guides/">Guides and numbers</a></div>
+<div><h4>PowerPlayAI</h4><a href="/powerplayai.html">PowerPlayAI</a><a href="/powerplayai-how-it-works/">How it works</a><a href="/lottery-ticket-scanner/">Ticket scanner</a><a href="/powerplayai-faq/">Questions and answers</a><a href="/powerplayai-about/">About and fact sheet</a><a href="/powerplayai-proof.html">The evidence</a><a href="/powerplayai-methodology.html">The method</a><a href="/powerplayai-picks/">Published picks</a><a href="/powerplayai-dashboard/">Community results</a></div>
+</div>
     <p class="disc">Not affiliated with MUSL, Powerball, Mega Millions, or EuroMillions. For entertainment. You must be of legal age to play the lottery in your jurisdiction. Lottery draws are random. No app or model changes the odds of any drawing, and generating numbers does not buy a ticket.</p>
-    <p>© SquatchCraft LLC · <a href="/ai-lottery-number-generator/">Number generator</a> · <a href="/powerball-number-generator/">Powerball</a> · <a href="/mega-millions-number-generator/">Mega Millions</a> · <a href="/euromillions-number-generator/">EuroMillions</a> · <a href="/can-ai-predict-lottery-numbers/">Can AI predict the lottery?</a> · <a href="/powerplayai-picks/">Published picks</a> · <a href="/powerplayai-dashboard/">Community results</a> · <a href="/powerplayai-privacy.html">Privacy</a></p>
+    <p>© SquatchCraft LLC · <a href="/">SquatchCraft</a> · <a href="/powerplayai-privacy.html">Privacy</a> · <a href="/responsible-play/">Responsible play</a> · <a href="/llms.txt">llms.txt</a></p>
   </footer>
 </div>
-<script>
-(function(){
-  var GAMES = {"powerball":{"name":"Powerball","slug":"powerball-number-generator","color":"#e4342b","main":5,"mainMax":69,"special":1,"specialMax":26,"specialName":"Powerball","specialPlural":"Powerball","days":"Monday, Wednesday and Saturday","where":"the United States"},"megamillions":{"name":"Mega Millions","slug":"mega-millions-number-generator","color":"#f5b301","main":5,"mainMax":70,"special":1,"specialMax":24,"specialName":"Mega Ball","specialPlural":"Mega Ball","days":"Tuesday and Friday","where":"the United States"},"euromillions":{"name":"EuroMillions","slug":"euromillions-number-generator","color":"#3d7bff","main":5,"mainMax":50,"special":2,"specialMax":12,"specialName":"Lucky Star","specialPlural":"Lucky Stars","days":"Tuesday and Friday","where":"nine European countries, including the UK, Ireland, France, Spain and Portugal"}};
-  function rnd(max){var lim=Math.floor(4294967296/max)*max,b=new Uint32Array(1);do{crypto.getRandomValues(b)}while(b[0]>=lim);return 1+(b[0]%max)}
-  function draw(n,max){var s=[];while(s.length<n){var v=rnd(max);if(s.indexOf(v)<0)s.push(v)}return s.sort(function(a,b){return a-b})}
-  function pad(n){return n<10?'0'+n:''+n}
-  document.querySelectorAll('[data-gen]').forEach(function(root){
-    var key=root.getAttribute('data-gen'), last=[];
-    var linesEl=root.querySelector('.lines'), countEl=root.querySelector('select'), copyEl=root.querySelector('[data-copy]');
-    function g(){return GAMES[key]}
-    function paint(rows){
-      linesEl.innerHTML='';
-      rows.forEach(function(r,i){
-        var line=document.createElement('div');line.className='line';
-        var balls=document.createElement('div');balls.className='balls';
-        r.main.concat(r.special).forEach(function(n,j){
-          var b=document.createElement('span');b.className='ball'+(j>=r.main.length?' special':'');
-          b.style.animationDelay=(i*0.08+j*0.04)+'s';b.textContent=n;balls.appendChild(b)});
-        line.setAttribute('aria-label',g().name+' line '+(i+1)+': '+r.main.join(', ')+' and '+g().specialName+' '+r.special.join(', '));
-        line.appendChild(balls);linesEl.appendChild(line)});
-    }
-    function blank(){
-      var line=document.createElement('div');line.className='line';var balls=document.createElement('div');balls.className='balls';
-      for(var j=0;j<g().main+g().special;j++){var b=document.createElement('span');b.className='ball blank';b.textContent='?';balls.appendChild(b)}
-      line.appendChild(balls);linesEl.innerHTML='';linesEl.appendChild(line);
-    }
-    function head(){
-      root.style.setProperty('--game',g().color);
-      var nm=root.querySelector('.gen-game'),rl=root.querySelector('.gen-rule');
-      if(nm)nm.textContent=g().name;
-      if(rl)rl.textContent=g().main+' of 1\u2013'+g().mainMax+' + '+g().special+' '+(g().special>1?g().specialPlural:g().specialName)+' of 1\u2013'+g().specialMax;
-    }
-    root.querySelector('.go').addEventListener('click',function(){
-      var n=parseInt(countEl.value,10)||1;last=[];
-      for(var i=0;i<n;i++)last.push({main:draw(g().main,g().mainMax),special:draw(g().special,g().specialMax)});
-      paint(last);if(copyEl)copyEl.hidden=false;
-    });
-    if(copyEl)copyEl.addEventListener('click',function(){
-      var text=last.map(function(r){return g().name+': '+r.main.map(pad).join(' ')+' + '+r.special.map(pad).join(' ')}).join('\n');
-      if(navigator.clipboard)navigator.clipboard.writeText(text).then(function(){copyEl.textContent='Copied';setTimeout(function(){copyEl.textContent='Copy'},1400)});
-    });
-    root.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
-      key=t.getAttribute('data-game');last=[];if(copyEl)copyEl.hidden=true;
-      root.querySelectorAll('.tab').forEach(function(o){o.setAttribute('aria-selected',o===t?'true':'false')});
-      head();blank();
-    })});
-    head();blank();
-  });
-})();
-</script>
+
 <script>
 (function(){
   var cards=document.querySelectorAll('[data-score]'); if(!cards.length||!window.fetch) return;

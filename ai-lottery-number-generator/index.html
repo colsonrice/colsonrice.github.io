@@ -3,19 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Lottery Number Generator: Powerball, Mega Millions, EuroMillions | PowerPlayAI</title>
+<title>AI Lottery Number Generator: Powerball, Mega Millions, EuroMillions</title>
 <meta name="description" content="Generate lottery numbers free. A random line right here in your browser, or AI-powered picks in the PowerPlayAI iPhone app, which saves every line and checks it against the real draw.">
 <link rel="canonical" href="https://www.squatchcraft.com/ai-lottery-number-generator/">
-<meta name="apple-itunes-app" content="app-id=6737205069">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6737205069, affiliate-data=pt=100346802&ct=webgen">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PowerPlayAI">
-<meta property="og:title" content="AI Lottery Number Generator: Powerball, Mega Millions, EuroMillions | PowerPlayAI">
+<meta property="og:title" content="AI Lottery Number Generator: Powerball, Mega Millions, EuroMillions">
 <meta property="og:description" content="Generate lottery numbers free. A random line right here in your browser, or AI-powered picks in the PowerPlayAI iPhone app, which saves every line and checks it against the real draw.">
 <meta property="og:url" content="https://www.squatchcraft.com/ai-lottery-number-generator/">
-<meta property="og:image" content="https://www.squatchcraft.com/assets/icons/powerplayai.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.squatchcraft.com/assets/web/powerplayai-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.squatchcraft.com/assets/web/powerplayai-og.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/favicon-192.png">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="PowerPlayAI for language models">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,900&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -138,22 +143,106 @@ td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
 footer{border-top:1px solid var(--border);margin-top:30px;padding:30px 0 56px;color:var(--faint);font-size:.8rem}
 footer .disc{max-width:70ch;margin-bottom:12px;line-height:1.6}
 footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+
+/* site navigation */
+.nav-links{flex-wrap:nowrap}
+@media(max-width:760px){nav{flex-wrap:wrap}.nav-links{order:3;width:100%;overflow-x:auto;gap:16px;padding-bottom:4px;-webkit-overflow-scrolling:touch}.nav-links a.plain{display:inline!important;white-space:nowrap}.nav-links .nav-cta{display:none}.nav-cta.top{display:inline-block}}
+@media(min-width:761px){.nav-cta.top{display:none}}
+.crumbs{font-family:var(--mono);font-size:.72rem;color:var(--faint);margin:6px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--ink)}
+.byline{font-family:var(--mono);font-size:.74rem;color:var(--faint);margin-top:18px}
+.byline a{color:var(--muted)}
+h2[id],h3[id]{scroll-margin-top:16px}
+.prose h3{margin:26px 0 8px}
+.prose ol{color:var(--muted);max-width:66ch;margin:0 0 14px 22px}
+.prose .wide{max-width:none}
+.answer .k{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.answer p+p{margin-top:10px}
+.answer a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--gold)}
+.toc{margin:26px 0 0;padding:16px 20px;border:1px solid var(--border);border-radius:14px;background:var(--surface);font-size:.92rem}
+.toc b{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:8px;font-weight:500}
+.toc a{color:var(--muted);text-decoration:none;display:inline-block;margin:0 16px 6px 0}
+.toc a:hover{color:var(--ink)}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+caption{caption-side:bottom;text-align:left;font-family:var(--mono);font-size:.72rem;color:var(--faint);padding:12px 16px;border-top:1px solid var(--border)}
+table.tight{min-width:0}
+@media(max-width:520px){table.tight th,table.tight td{padding:11px 10px;font-size:.86rem}table.tight td:first-child{white-space:normal}}
+.ball.sm{width:32px;height:32px;font-size:.84rem;animation:none}
+.ball.still{animation:none}
+td .balls{flex-wrap:nowrap;gap:5px}
+.latest{position:relative;background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--border);border-radius:22px;padding:24px;margin-top:22px;overflow:hidden}
+.latest::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,var(--game),transparent);opacity:.85}
+.latest .when{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-bottom:14px}
+.latest .balls{gap:9px}
+.latest .ball{width:52px;height:52px;font-size:1.2rem}
+@media(max-width:430px){.latest .ball{width:42px;height:42px;font-size:1rem}.latest .balls{gap:6px}}
+.next{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:baseline;margin-top:18px;padding-top:16px;border-top:1px dashed var(--border);font-size:.92rem;color:var(--muted)}
+.next b{color:var(--ink);font-family:var(--mono);font-weight:500}
+.grid-heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px;margin-top:18px}
+.cell{border:1px solid var(--border);border-radius:12px;padding:9px 6px;text-align:center;background:color-mix(in srgb,var(--game) calc(var(--heat)*38%),var(--surface))}
+.cell .n{font-weight:700;font-size:1.02rem;color:var(--ink)}
+.cell .c{font-family:var(--mono);font-size:.68rem;color:var(--muted)}
+.checker{margin-top:18px;padding:22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+.checker .inputs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.checker input{width:58px;min-height:48px;text-align:center;font:600 1.05rem var(--sans);color:var(--ink);background:var(--surface-2);border:1px solid var(--border);border-radius:12px}
+.checker input.sp{border-color:var(--game)}
+.checker .plus{color:var(--faint);font-family:var(--mono)}
+.checker output{display:block;color:var(--muted);font-size:.95rem;margin-top:10px;max-width:62ch}
+.checker output b{color:var(--ink)}
+.calc{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:14px 0}
+.calc label{display:block;font-size:.84rem;color:var(--muted)}
+.calc input{display:block;width:100%;margin-top:6px;min-height:48px;padding:0 12px;font:600 1.05rem var(--sans);color:var(--ink);background:var(--surface-2);border:1px solid var(--border);border-radius:12px}
+.big{font-family:var(--mono);font-size:clamp(1.3rem,4vw,2rem);color:var(--gold);font-variant-numeric:tabular-nums;margin:6px 0}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 14px;margin-top:20px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.shots figure{flex:0 0 auto;width:min(62vw,250px);scroll-snap-align:start}
+.shots img{width:100%;height:auto;border-radius:26px;border:1px solid var(--border);display:block;background:var(--surface)}
+.shots figcaption{font-size:.82rem;color:var(--muted);margin-top:10px;line-height:1.45}
+.hero-cta{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.hero-cta .sub{font-family:var(--mono);font-size:.74rem;color:var(--faint)}
+.rating{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.rating b{color:var(--gold);font-weight:500}
+.kv{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:10px 22px;margin:16px 0;font-size:.95rem}
+.kv dt{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding-top:3px}
+.kv dd{color:var(--muted)}
+.kv dd b{color:var(--ink)}
+@media(max-width:520px){.kv{grid-template-columns:1fr;gap:2px 0}.kv dd{margin-bottom:10px}}
+.terms dt{font-family:var(--serif);font-weight:600;font-size:1.08rem;color:var(--ink);margin-top:20px}
+.terms dd{color:var(--muted);max-width:66ch;margin-top:4px}
+.related{margin-top:44px}
+.related h2{margin-top:0}
+.bars{margin-top:16px}
+.bar{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center;margin-bottom:10px;font-size:.88rem;color:var(--muted)}
+.bar .t{height:10px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:99px;background:var(--gold)}
+.bar .v{font-family:var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
+/* footer */
+.fcols{display:grid;gap:26px 22px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:30px}
+.fcols h4{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:10px}
+.fcols a{display:block;color:var(--faint);text-decoration:none;font-size:.86rem;padding:4px 0}
+.fcols a:hover{color:var(--ink)}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PowerPlayAI","operatingSystem":"iOS","applicationCategory":"UtilitiesApplication","description":"AI-powered lottery number generator for Powerball, Mega Millions and EuroMillions that saves every line and checks it against the real draw.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://apps.apple.com/app/id6737205069"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this lottery number generator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The generator on this page is free, needs no account and has no limit. The PowerPlayAI app is free to download too, with two of its four engines free to use."}},{"@type":"Question","name":"Are the numbers really random?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each line is drawn with your browser's built-in secure random source, without repeats, the same way a quick pick at a shop works. Nothing is sent to us and nothing is stored."}},{"@type":"Question","name":"Can AI predict lottery numbers?","acceptedAnswer":{"@type":"Answer","text":"In theory no: a fair draw is random. We are testing it in public anyway. Every line the Enhanced model makes is checked against the real draw, and so far those lines have matched at least one main number more often than chance, which may be luck and is not a prize. See the live experiment."}},{"@type":"Question","name":"What is the difference between a quick pick and an AI pick?","acceptedAnswer":{"@type":"Answer","text":"A quick pick is plain chance. An AI pick is shaped by a model that has read past draws. Both have the same chance in any single drawing. The difference is in which numbers you end up holding and, in the app, in what happens next: the line is saved, checked and scored for you."}},{"@type":"Question","name":"Which games does it cover?","acceptedAnswer":{"@type":"Answer","text":"Powerball and Mega Millions in the United States, and EuroMillions in Europe. There is a page for each: Powerball, Mega Millions and EuroMillions."}},{"@type":"Question","name":"Does generating numbers buy a ticket?","acceptedAnswer":{"@type":"Answer","text":"No. This page and the app make and track numbers. Tickets are bought from an official lottery retailer."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["SoftwareApplication","MobileApplication"],"@id":"https://www.squatchcraft.com/powerplayai.html#app","name":"PowerPlayAI","alternateName":["Power Play AI","PowerPlayAI Lottery Generator"],"operatingSystem":"iOS 16.0 or later","applicationCategory":"UtilitiesApplication","description":"AI-powered lottery number generator for Powerball, Mega Millions and EuroMillions that saves every line, checks it against the real draw and keeps the full record, misses included. Includes a ticket scanner.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://www.squatchcraft.com/powerplayai.html","downloadUrl":"https://apps.apple.com/app/id6737205069","installUrl":"https://apps.apple.com/app/id6737205069","image":"https://www.squatchcraft.com/assets/icons/powerplayai.png","author":{"@type":"Organization","@id":"https://www.squatchcraft.com/#squatchcraft","name":"SquatchCraft LLC","url":"https://www.squatchcraft.com/","logo":"https://www.squatchcraft.com/assets/icons/powerplayai.png"},"publisher":{"@type":"Organization","@id":"https://www.squatchcraft.com/#squatchcraft","name":"SquatchCraft LLC","url":"https://www.squatchcraft.com/","logo":"https://www.squatchcraft.com/assets/icons/powerplayai.png"},"softwareVersion":"5.6","aggregateRating":{"@type":"AggregateRating","ratingValue":4.4,"ratingCount":57,"bestRating":5,"worstRating":1}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"PowerPlayAI","item":"https://www.squatchcraft.com/powerplayai.html"},{"@type":"ListItem","position":2,"name":"This page","item":"https://www.squatchcraft.com/ai-lottery-number-generator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this lottery number generator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The generator on this page is free, needs no account and has no limit. The PowerPlayAI app is free to download too, with two of its four engines free to use."}},{"@type":"Question","name":"Are the numbers really random?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each line is drawn with your browser's built-in secure random source, without repeats, the same way a quick pick at a shop works. Nothing is sent to us and nothing is stored."}},{"@type":"Question","name":"Can AI predict lottery numbers?","acceptedAnswer":{"@type":"Answer","text":"In theory no: a fair draw is random. We’re testing it in public anyway. Every line the Enhanced model makes is checked against the real draw, and so far those lines have matched at least one main number more often than chance, which may be luck and isn’t a prize. See the live experiment."}},{"@type":"Question","name":"What is the difference between a quick pick and an AI pick?","acceptedAnswer":{"@type":"Answer","text":"A quick pick is plain chance. An AI pick is shaped by a model that has read past draws. Both have the same chance in any single drawing. The difference is in which numbers you end up holding and, in the app, in what happens next: the line is saved, checked and scored for you."}},{"@type":"Question","name":"Which games does it cover?","acceptedAnswer":{"@type":"Answer","text":"Powerball and Mega Millions in the United States, and EuroMillions in Europe. There’s a page for each: Powerball, Mega Millions and EuroMillions."}},{"@type":"Question","name":"Does generating numbers buy a ticket?","acceptedAnswer":{"@type":"Answer","text":"No. This page and the app make and track numbers. Tickets are bought from an official lottery retailer."}}]}</script>
 </head>
 <body>
 <div class="wrap">
-  <nav>
+  <nav aria-label="PowerPlayAI">
     <a class="brand" href="/powerplayai.html"><span class="dot"></span> PowerPlayAI</a>
+    <a class="nav-cta top" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webgen&mt=8">Get the app</a>
     <div class="nav-links">
       <a class="plain" href="/ai-lottery-number-generator/">Generator</a>
+      <a class="plain" href="/lottery-guides/">Guides and numbers</a>
+      <a class="plain" href="/powerplayai-how-it-works/">How it works</a>
+      <a class="plain" href="/powerplayai-proof.html">Evidence</a>
       <a class="plain" href="/powerplayai-picks/">Published picks</a>
-      <a class="nav-cta" href="https://apps.apple.com/app/id6737205069?ct=webgen">Get the app</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webgen&mt=8">Get the app</a>
     </div>
   </nav>
   <header class="hero">
-    <div class="eyebrow">Free · no sign-up · nothing leaves your browser</div>
+    <div class="crumbs" aria-label="Breadcrumb"><a href="/powerplayai.html">PowerPlayAI</a><span aria-hidden="true">/</span><span>AI number generator</span></div>
+    <div class="eyebrow" style="margin-top:22px">Free · no sign-up · nothing leaves your browser</div>
     <h1>AI lottery number <em>generator</em></h1>
     <p class="lead">Pick a game and tap Generate for a random line right here. For AI-powered picks that are saved, checked against the real draw and scored, hits and misses alike, use the PowerPlayAI app.</p>
   </header>
@@ -172,57 +261,63 @@ footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
   <noscript><p class="note">This generator needs JavaScript. The app works without a browser.</p></noscript>
   <p class="note"><b>What this is:</b> a plain random line, like a quick pick, made in your browser with its built-in secure random source. Nothing is sent anywhere or saved. The AI-powered engines run in the app. Generating numbers does not buy a ticket.</p>
 </div>
-<div class="app"><p><b>Want the AI-powered engines?</b> They run on your iPhone in PowerPlayAI, along with a ticket scanner and a sealed result for every draw.</p><a class="btn" href="https://apps.apple.com/app/id6737205069?ct=webgen">Download PowerPlayAI, free</a></div>
+<div class="app"><p><b>Want the AI-powered engines?</b> They run on your iPhone in PowerPlayAI, along with a ticket scanner and a sealed result for every draw.</p><a class="btn" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webgen&mt=8">Download PowerPlayAI, free</a></div>
 <h2>This page and the app, side by side</h2>
 
 <div class="tbl"><table>
 <thead><tr><th></th><th>This page</th><th>PowerPlayAI on iPhone</th></tr></thead>
 <tbody>
 <tr><td>How a line is made</td><td>At random, in your browser</td><td>Four engines to choose from: Base learns from draw history, Random Balanced spreads a clean quick pick across the range, and Neuron and Quantum come with the Enhanced subscription</td></tr>
-<tr><td>Saves your numbers</td><td>No</td><td>Every line, filed under the draw it is for</td></tr>
+<tr><td>Saves your numbers</td><td>No</td><td>Every line, filed under the draw it’s for</td></tr>
 <tr><td>Checks the draw</td><td>No</td><td>Automatically. The result stays sealed until you choose to open it</td></tr>
 <tr><td>Checks a paper ticket</td><td>No</td><td>Point the camera at it, or type the numbers in</td></tr>
 <tr><td>Keeps a record</td><td>No</td><td>Every result, the misses included</td></tr>
 <tr><td>Cost</td><td>Free</td><td>Free to download, with two engines free. No account, no ads</td></tr>
 </tbody></table></div>
 
-<h2>What "AI" means here, and what it does not</h2>
+<h2>What "AI" means here, and what it doesn’t</h2>
 <div class="prose">
-<p>The engines in the app read past draws on your phone and shape a line from them. That changes <b>which numbers you get</b>. It does not change the odds. Every drawing is random and independent, and every possible line is exactly as likely as every other, whoever or whatever chose it.</p>
-<p>So we do not ask you to take the picks on faith. Our house picks for Powerball and Mega Millions are <a href="/powerplayai-picks/">published before each draw and scored after it</a>, and the <a href="/powerplayai-dashboard/">community results</a> show how lines made in the app have done, on good nights and bad ones. Whether a model's picks match more often in practice is something we are <a href="/can-ai-predict-lottery-numbers/">testing in public</a>.</p>
+<p>The engines in the app read past draws on your phone and shape a line from them. That changes <b>which numbers you get</b>. It doesn’t change the odds. Every drawing is random and independent, and every possible line is exactly as likely as every other, whoever or whatever chose it.</p>
+<p>So we don’t ask you to take the picks on faith. Our house picks for Powerball and Mega Millions are <a href="/powerplayai-picks/">published before each draw and scored after it</a>, and the <a href="/powerplayai-dashboard/">community results</a> show how lines made in the app have done, on good nights and bad ones. Whether a model's picks match more often in practice is something we’re <a href="/can-ai-predict-lottery-numbers/">testing in public</a>.</p>
 </div>
 <h2>A generator for each game</h2>
 <div class="cards">
 <a class="card" href="/powerball-number-generator/" style="--game:#e4342b">
   <h3>Powerball number generator</h3>
-  <p>five numbers from 1 to 69 and one Powerball from 1 to 26. Drawn Monday, Wednesday and Saturday.</p>
+  <p>Five numbers from 1 to 69 and one Powerball from 1 to 26. Drawn Monday, Wednesday and Saturday.</p>
   <div class="mono">292,201,338 possible lines</div>
 </a>
 <a class="card" href="/mega-millions-number-generator/" style="--game:#f5b301">
   <h3>Mega Millions number generator</h3>
-  <p>five numbers from 1 to 70 and one Mega Ball from 1 to 24. Drawn Tuesday and Friday.</p>
+  <p>Five numbers from 1 to 70 and one Mega Ball from 1 to 24. Drawn Tuesday and Friday.</p>
   <div class="mono">290,472,336 possible lines</div>
 </a>
 <a class="card" href="/euromillions-number-generator/" style="--game:#3d7bff">
   <h3>EuroMillions number generator</h3>
-  <p>five numbers from 1 to 50 and two Lucky Stars from 1 to 12. Drawn Tuesday and Friday.</p>
+  <p>Five numbers from 1 to 50 and two Lucky Stars from 1 to 12. Drawn Tuesday and Friday.</p>
   <div class="mono">139,838,160 possible lines</div>
 </a></div>
-<h2>Questions people ask</h2><div class="faq"><details><summary>Is this lottery number generator free?</summary><p>Yes. The generator on this page is free, needs no account and has no limit. The PowerPlayAI app is free to download too, with two of its four engines free to use.</p></details><details><summary>Are the numbers really random?</summary><p>Yes. Each line is drawn with your browser's built-in secure random source, without repeats, the same way a quick pick at a shop works. Nothing is sent to us and nothing is stored.</p></details><details><summary>Can AI predict lottery numbers?</summary><p>In theory no: a fair draw is random. We are testing it in public anyway. Every line the Enhanced model makes is checked against the real draw, and so far those lines have matched at least one main number more often than chance, which may be luck and is not a prize. <a href="/can-ai-predict-lottery-numbers/">See the live experiment</a>.</p></details><details><summary>What is the difference between a quick pick and an AI pick?</summary><p>A quick pick is plain chance. An AI pick is shaped by a model that has read past draws. Both have the same chance in any single drawing. The difference is in which numbers you end up holding and, in the app, in what happens next: the line is saved, checked and scored for you.</p></details><details><summary>Which games does it cover?</summary><p>Powerball and Mega Millions in the United States, and EuroMillions in Europe. There is a page for each: <a href="/powerball-number-generator/">Powerball</a>, <a href="/mega-millions-number-generator/">Mega Millions</a> and <a href="/euromillions-number-generator/">EuroMillions</a>.</p></details><details><summary>Does generating numbers buy a ticket?</summary><p>No. This page and the app make and track numbers. Tickets are bought from an official lottery retailer.</p></details></div>
+<h2 id="questions">Questions people ask</h2><div class="faq"><details><summary>Is this lottery number generator free?</summary><p>Yes. The generator on this page is free, needs no account and has no limit. The PowerPlayAI app is free to download too, with two of its four engines free to use.</p></details><details><summary>Are the numbers really random?</summary><p>Yes. Each line is drawn with your browser's built-in secure random source, without repeats, the same way a quick pick at a shop works. Nothing is sent to us and nothing is stored.</p></details><details><summary>Can AI predict lottery numbers?</summary><p>In theory no: a fair draw is random. We’re testing it in public anyway. Every line the Enhanced model makes is checked against the real draw, and so far those lines have matched at least one main number more often than chance, which may be luck and isn’t a prize. <a href="/can-ai-predict-lottery-numbers/">See the live experiment</a>.</p></details><details><summary>What is the difference between a quick pick and an AI pick?</summary><p>A quick pick is plain chance. An AI pick is shaped by a model that has read past draws. Both have the same chance in any single drawing. The difference is in which numbers you end up holding and, in the app, in what happens next: the line is saved, checked and scored for you.</p></details><details><summary>Which games does it cover?</summary><p>Powerball and Mega Millions in the United States, and EuroMillions in Europe. There’s a page for each: <a href="/powerball-number-generator/">Powerball</a>, <a href="/mega-millions-number-generator/">Mega Millions</a> and <a href="/euromillions-number-generator/">EuroMillions</a>.</p></details><details><summary>Does generating numbers buy a ticket?</summary><p>No. This page and the app make and track numbers. Tickets are bought from an official lottery retailer.</p></details></div>
   <div class="final">
     <h2>Keep every line. See how it did.</h2>
-    <p>PowerPlayAI makes your numbers, saves them for the draw, and shows you the result when you are ready to look. Free to download on iPhone.</p>
-    <a class="btn" href="https://apps.apple.com/app/id6737205069?ct=webgen">Download PowerPlayAI, free</a>
+    <p>PowerPlayAI makes your numbers, saves them for the draw, and shows you the result when you're ready to look. Free to download on iPhone.</p>
+    <a class="btn" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webgen&mt=8">Download PowerPlayAI, free</a>
   </div>
   </main>
   <footer>
+    <div class="fcols">
+<div><h4>Tools</h4><a href="/ai-lottery-number-generator/">AI number generator</a><a href="/powerball-number-generator/">Powerball generator</a><a href="/mega-millions-number-generator/">Mega Millions generator</a><a href="/euromillions-number-generator/">EuroMillions generator</a><a href="/lottery-odds-calculator/">Odds calculator</a></div>
+<div><h4>Winning numbers</h4><a href="/powerball-winning-numbers/">Powerball winning numbers</a><a href="/mega-millions-winning-numbers/">Mega Millions winning numbers</a><a href="/powerball-number-frequency/">Powerball number frequency</a><a href="/mega-millions-number-frequency/">Mega Millions number frequency</a><a href="/lottery-draw-times/">Draw days and times</a></div>
+<div><h4>Guides</h4><a href="/how-to-play-powerball/">How to play Powerball</a><a href="/how-to-play-mega-millions/">How to play Mega Millions</a><a href="/how-to-play-euromillions/">How to play EuroMillions</a><a href="/powerball-odds/">Powerball odds</a><a href="/mega-millions-odds/">Mega Millions odds</a><a href="/euromillions-odds/">EuroMillions odds</a><a href="/powerball-vs-mega-millions/">Powerball vs Mega Millions</a><a href="/can-ai-predict-lottery-numbers/">Can AI predict the lottery?</a><a href="/quick-pick-vs-choosing-your-own-numbers/">Quick pick vs your own numbers</a><a href="/hot-cold-overdue-numbers/">Hot, cold and overdue numbers</a><a href="/lottery-number-coverage/">Ticket packs and coverage</a><a href="/how-to-choose-a-lottery-app/">How to choose a lottery app</a><a href="/lottery-glossary/">Lottery glossary</a><a href="/responsible-play/">Responsible play</a><a href="/lottery-guides/">Guides and numbers</a></div>
+<div><h4>PowerPlayAI</h4><a href="/powerplayai.html">PowerPlayAI</a><a href="/powerplayai-how-it-works/">How it works</a><a href="/lottery-ticket-scanner/">Ticket scanner</a><a href="/powerplayai-faq/">Questions and answers</a><a href="/powerplayai-about/">About and fact sheet</a><a href="/powerplayai-proof.html">The evidence</a><a href="/powerplayai-methodology.html">The method</a><a href="/powerplayai-picks/">Published picks</a><a href="/powerplayai-dashboard/">Community results</a></div>
+</div>
     <p class="disc">Not affiliated with MUSL, Powerball, Mega Millions, or EuroMillions. For entertainment. You must be of legal age to play the lottery in your jurisdiction. Lottery draws are random. No app or model changes the odds of any drawing, and generating numbers does not buy a ticket.</p>
-    <p>© SquatchCraft LLC · <a href="/ai-lottery-number-generator/">Number generator</a> · <a href="/powerball-number-generator/">Powerball</a> · <a href="/mega-millions-number-generator/">Mega Millions</a> · <a href="/euromillions-number-generator/">EuroMillions</a> · <a href="/can-ai-predict-lottery-numbers/">Can AI predict the lottery?</a> · <a href="/powerplayai-picks/">Published picks</a> · <a href="/powerplayai-dashboard/">Community results</a> · <a href="/powerplayai-privacy.html">Privacy</a></p>
+    <p>© SquatchCraft LLC · <a href="/">SquatchCraft</a> · <a href="/powerplayai-privacy.html">Privacy</a> · <a href="/responsible-play/">Responsible play</a> · <a href="/llms.txt">llms.txt</a></p>
   </footer>
 </div>
 <script>
 (function(){
-  var GAMES = {"powerball":{"name":"Powerball","slug":"powerball-number-generator","color":"#e4342b","main":5,"mainMax":69,"special":1,"specialMax":26,"specialName":"Powerball","specialPlural":"Powerball","days":"Monday, Wednesday and Saturday","where":"the United States"},"megamillions":{"name":"Mega Millions","slug":"mega-millions-number-generator","color":"#f5b301","main":5,"mainMax":70,"special":1,"specialMax":24,"specialName":"Mega Ball","specialPlural":"Mega Ball","days":"Tuesday and Friday","where":"the United States"},"euromillions":{"name":"EuroMillions","slug":"euromillions-number-generator","color":"#3d7bff","main":5,"mainMax":50,"special":2,"specialMax":12,"specialName":"Lucky Star","specialPlural":"Lucky Stars","days":"Tuesday and Friday","where":"nine European countries, including the UK, Ireland, France, Spain and Portugal"}};
+  var GAMES = {"powerball":{"name":"Powerball","color":"#e4342b","main":5,"mainMax":69,"special":1,"specialMax":26,"specialName":"Powerball","specialPlural":"Powerball"},"megamillions":{"name":"Mega Millions","color":"#f5b301","main":5,"mainMax":70,"special":1,"specialMax":24,"specialName":"Mega Ball","specialPlural":"Mega Ball"},"euromillions":{"name":"EuroMillions","color":"#3d7bff","main":5,"mainMax":50,"special":2,"specialMax":12,"specialName":"Lucky Star","specialPlural":"Lucky Stars"}};
   function rnd(max){var lim=Math.floor(4294967296/max)*max,b=new Uint32Array(1);do{crypto.getRandomValues(b)}while(b[0]>=lim);return 1+(b[0]%max)}
   function draw(n,max){var s=[];while(s.length<n){var v=rnd(max);if(s.indexOf(v)<0)s.push(v)}return s.sort(function(a,b){return a-b})}
   function pad(n){return n<10?'0'+n:''+n}

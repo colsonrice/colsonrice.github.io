@@ -1,18 +1,61 @@
 # PowerPlayAI
 
-> PowerPlayAI is an iPhone app that generates lottery numbers for Powerball, Mega Millions and EuroMillions with AI-powered engines that run on the device, saves every line, checks it against the real draw and keeps the full record, misses included. It is for entertainment. Lottery draws are random: no app or model can predict them or change the odds, and PowerPlayAI does not claim to.
+> PowerPlayAI is an iPhone app that generates lottery numbers for Powerball, Mega Millions and EuroMillions with AI-powered engines that run on the device, saves every line, checks it against the real draw and keeps the full record, misses included. It also scans paper tickets. It is for entertainment. Lottery draws are random: no app or model can predict them or change the odds, and PowerPlayAI does not claim to.
 
-## Pages
-- [AI lottery number generator](https://www.squatchcraft.com/ai-lottery-number-generator/): free random generator in the browser for all three games, and how it differs from the app
-- [Powerball number generator](https://www.squatchcraft.com/powerball-number-generator/): 5 of 1-69 plus 1 Powerball of 1-26
-- [Mega Millions number generator](https://www.squatchcraft.com/mega-millions-number-generator/): 5 of 1-70 plus 1 Mega Ball of 1-24
-- [EuroMillions number generator](https://www.squatchcraft.com/euromillions-number-generator/): 5 of 1-50 plus 2 Lucky Stars of 1-12
-- [Can AI predict lottery numbers?](https://www.squatchcraft.com/can-ai-predict-lottery-numbers/): a live public experiment. In theory no, because draws are random; the page shows the running count of how often lines made by the app's Enhanced model matched at least one main number, against random picks and pure chance. Matching one number is not a prize and the result may be luck
-- [Published picks](https://www.squatchcraft.com/powerplayai-picks/): house picks posted before every Powerball and Mega Millions draw and scored afterwards
-- [Community results](https://www.squatchcraft.com/powerplayai-dashboard/): how lines made in the app have done
-- [Privacy policy](https://www.squatchcraft.com/powerplayai-privacy.html)
-
-## App
-- App Store: https://apps.apple.com/app/id6737205069
-- Free to download. Two of four engines are free; a subscription unlocks the other two, unlimited ticket scans and every pack size.
+## Key facts
+- Name: PowerPlayAI (also written "Power Play AI"). Publisher: SquatchCraft LLC, an independent studio in Indiana, USA.
+- Platform: iPhone, with an Apple Watch app and widgets. App Store: https://apps.apple.com/app/id6737205069
+- Games: Powerball and Mega Millions (United States), EuroMillions (Europe).
+- Cost: free to download. Two of four engines (Base, Random Balanced) are free. An optional monthly subscription, Enhanced, adds the Neuron and Quantum engines, unlimited ticket scans and every ticket pack size. No ads, no account.
+- App Store rating: 4.4 out of 5 from 57 ratings, as of 2026-12-10. Current version: 5.6.
+- What it does: makes a line, saves it for its draw, checks it against the winning numbers, keeps the result sealed until the user opens it, and keeps every result, misses included.
+- What it does not do: predict draws, change the odds, sell tickets or confirm prizes.
+- Evidence: the Neuron engine came first of 107 models scored on the same 1,170 real Powerball drawings, measured by how often a line matched at least one main number; replayed 40 times with fresh randomness, 39 runs finished ahead of random picking. Matching one number is not a prize, prize-level results were level with random, the test covers Powerball only, and it describes past drawings.
+- Odds, computed from the rules: Powerball jackpot 1 in 292,201,338 (5 of 69 plus 1 of 26); Mega Millions jackpot 1 in 290,472,336 (5 of 70 plus 1 of 24, since April 8, 2025); EuroMillions jackpot 1 in 139,838,160 (5 of 50 plus 2 of 12).
 - Not affiliated with MUSL, Powerball, Mega Millions or EuroMillions.
+
+## The app
+- [PowerPlayAI](https://www.squatchcraft.com/powerplayai.html): PowerPlayAI makes Powerball, Mega Millions and EuroMillions numbers on your iPhone, saves every line, checks it against the real draw and keeps score. Hits and misses.
+- [How it works](https://www.squatchcraft.com/powerplayai-how-it-works/): How PowerPlayAI makes lottery numbers, saves them for the draw, checks them and keeps score. The four engines, ticket packs, sealed results, widgets and what's free.
+- [Ticket scanner](https://www.squatchcraft.com/lottery-ticket-scanner/): Scan a Powerball, Mega Millions or EuroMillions ticket with your iPhone camera. PowerPlayAI reads every play and checks it against the draw. Five scans a month are free.
+- [Questions and answers](https://www.squatchcraft.com/powerplayai-faq/): What PowerPlayAI is, what its AI does and doesn't do, what's free, how results and ticket scans work, and what data it collects. Short, plain answers.
+- [About and fact sheet](https://www.squatchcraft.com/powerplayai-about/): The plain facts about PowerPlayAI: what it is, who makes it, what it costs, which games it covers, what it claims and what it doesn't. With contact details.
+- [The evidence](https://www.squatchcraft.com/powerplayai-proof.html): We built 107 models, scored them all on the same 1,170 real Powerball drawings and shipped the one that came first. The results, the caveats and the models that lost.
+- [The method](https://www.squatchcraft.com/powerplayai-methodology.html): How the Neuron engine was benchmarked on 1,170 real Powerball drawings, how the live counts work, and what none of it can tell you about the next draw.
+- [Published picks](https://www.squatchcraft.com/powerplayai-picks/): House picks posted before every Powerball and Mega Millions draw, and scored afterwards.
+- [Community results](https://www.squatchcraft.com/powerplayai-dashboard/): How lines made in the app have done, engine by engine, good nights and bad.
+- [Privacy policy](https://www.squatchcraft.com/powerplayai-privacy.html): what the app collects and why
+
+## Tools
+- [AI number generator](https://www.squatchcraft.com/ai-lottery-number-generator/): Generate lottery numbers free. A random line right here in your browser, or AI-powered picks in the PowerPlayAI iPhone app, which saves every line and checks it against the real draw.
+- [Powerball generator](https://www.squatchcraft.com/powerball-number-generator/): Generate Powerball numbers free: five from 1 to 69 plus one Powerball from 1 to 26. A random line here, or AI-powered picks saved and checked against the draw in the PowerPlayAI app.
+- [Mega Millions generator](https://www.squatchcraft.com/mega-millions-number-generator/): Generate Mega Millions numbers free: five from 1 to 70 plus one Mega Ball from 1 to 24. A random line here, or AI-powered picks saved and checked against the draw in the PowerPlayAI app.
+- [EuroMillions generator](https://www.squatchcraft.com/euromillions-number-generator/): Generate EuroMillions numbers free: five from 1 to 50 plus two Lucky Stars from 1 to 12. A random line here, or AI-powered picks saved and checked against the draw in the PowerPlayAI app.
+- [Odds calculator](https://www.squatchcraft.com/lottery-odds-calculator/): A free lottery odds calculator. Enter how many numbers you pick and the size of the pool to see the jackpot odds for Powerball, Mega Millions, EuroMillions or any other game.
+
+## Winning numbers and frequency
+- [Powerball winning numbers](https://www.squatchcraft.com/powerball-winning-numbers/): The latest Powerball winning numbers, the next draw time in your time zone, and 1,444 past draws you can check your own numbers against.
+- [Mega Millions winning numbers](https://www.squatchcraft.com/mega-millions-winning-numbers/): The latest Mega Millions winning numbers, the next draw time in your time zone, and 951 past draws you can check your own numbers against.
+- [Powerball number frequency](https://www.squatchcraft.com/powerball-number-frequency/): How often every Powerball number has been drawn across 1,444 draws: the most common, the least common and the longest absent. Updated after each draw.
+- [Mega Millions number frequency](https://www.squatchcraft.com/mega-millions-number-frequency/): How often every Mega Millions number has been drawn across 951 draws: the most common, the least common and the longest absent. Updated after each draw.
+- [Draw days and times](https://www.squatchcraft.com/lottery-draw-times/): When Powerball, Mega Millions and EuroMillions are drawn, with a live countdown to each next draw in your own time zone.
+
+## Guides
+- [How to play Powerball](https://www.squatchcraft.com/how-to-play-powerball/): How Powerball works: pick 5 numbers from 1 to 69 and 1 Powerball from 1 to 26. What a ticket costs, when it's drawn, every prize and the odds of each.
+- [How to play Mega Millions](https://www.squatchcraft.com/how-to-play-mega-millions/): How Mega Millions works: pick 5 numbers from 1 to 70 and 1 Mega Ball from 1 to 24. What a ticket costs, when it's drawn, every prize and the odds of each.
+- [How to play EuroMillions](https://www.squatchcraft.com/how-to-play-euromillions/): How EuroMillions works: pick 5 numbers from 1 to 50 and 2 Lucky Stars from 1 to 12. What a ticket costs, when it's drawn, every prize and the odds of each.
+- [Powerball odds](https://www.squatchcraft.com/powerball-odds/): The odds of the Powerball jackpot are 1 in 292,201,338. See the odds of every prize tier, worked out from the rules, and what those numbers mean in real life.
+- [Mega Millions odds](https://www.squatchcraft.com/mega-millions-odds/): The odds of the Mega Millions jackpot are 1 in 290,472,336. See the odds of every prize tier, worked out from the rules, and what those numbers mean in real life.
+- [EuroMillions odds](https://www.squatchcraft.com/euromillions-odds/): The odds of the EuroMillions jackpot are 1 in 139,838,160. See the odds of every prize tier, worked out from the rules, and what those numbers mean in real life.
+- [Powerball vs Mega Millions](https://www.squatchcraft.com/powerball-vs-mega-millions/): Powerball and Mega Millions side by side: ticket price, jackpot odds, odds of any prize, draw nights, starting jackpots and how the smaller prizes differ.
+- [Can AI predict the lottery?](https://www.squatchcraft.com/can-ai-predict-lottery-numbers/): Every draw is random, so in theory no. We test it anyway: every pick the Enhanced model makes in PowerPlayAI is checked against the real draw. See the running count against random.
+- [Quick pick vs your own numbers](https://www.squatchcraft.com/quick-pick-vs-choosing-your-own-numbers/): Quick pick and hand-picked numbers have exactly the same chance of being drawn. What your choice can change is how many people you'd share a jackpot with.
+- [Hot, cold and overdue numbers](https://www.squatchcraft.com/hot-cold-overdue-numbers/): Hot numbers have come up most, cold numbers least, overdue numbers not for a while. Here's what that tells you about the next draw: nothing. And why it's still fun.
+- [Ticket packs and coverage](https://www.squatchcraft.com/lottery-number-coverage/): What it means to cover more of the board with a set of lottery lines, how ticket packs differ from wheeling, and what coverage does and doesn't do for you.
+- [How to choose a lottery app](https://www.squatchcraft.com/how-to-choose-a-lottery-app/): Eight questions that separate an honest lottery number app from one that's overselling: randomness, records, pricing, rules, privacy, prizes, canceling and coverage.
+- [Lottery glossary](https://www.squatchcraft.com/lottery-glossary/): 26 lottery terms explained in a sentence or two each: annuity, cash option, quick pick, Power Play, multiplier, rollover, pari-mutuel, hot and cold numbers and more.
+- [Responsible play](https://www.squatchcraft.com/responsible-play/): The lottery is entertainment with long odds. Simple ways to keep it that way, the signs it's becoming a problem, and free, confidential helplines in the US, UK and Ireland.
+- [Guides and numbers](https://www.squatchcraft.com/lottery-guides/): Plain-English guides to Powerball, Mega Millions and EuroMillions: how to play, the odds of every prize, winning numbers, number frequency and free tools.
+
+## Optional
+- [Full text of every page](https://www.squatchcraft.com/llms-full.txt)

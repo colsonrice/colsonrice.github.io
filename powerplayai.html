@@ -1,118 +1,341 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PowerPlayAI, AI lotto picks &amp; ticket scanner | SquatchCraft</title>
-  <meta name="description" content="PowerPlayAI delivers smart, AI-powered number picks for Powerball, Mega Millions, and EuroMillions, with draw history analysis and a ticket scanner. Privacy-first, on-device.">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/favicon-192.png">
-  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
-  <link rel="apple-touch-icon" href="assets/icons/favicon-192.png">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body data-app="powerplayai">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PowerPlayAI: AI Lottery Number Generator and Ticket Scanner</title>
+<meta name="description" content="PowerPlayAI makes Powerball, Mega Millions and EuroMillions numbers on your iPhone, saves every line, checks it against the real draw and keeps score. Hits and misses.">
+<link rel="canonical" href="https://www.squatchcraft.com/powerplayai.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6737205069, affiliate-data=pt=100346802&ct=webhome">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PowerPlayAI">
+<meta property="og:title" content="PowerPlayAI: AI Lottery Number Generator and Ticket Scanner">
+<meta property="og:description" content="PowerPlayAI makes Powerball, Mega Millions and EuroMillions numbers on your iPhone, saves every line, checks it against the real draw and keeps score. Hits and misses.">
+<meta property="og:url" content="https://www.squatchcraft.com/powerplayai.html">
+<meta property="og:image" content="https://www.squatchcraft.com/assets/web/powerplayai-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.squatchcraft.com/assets/web/powerplayai-og.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/icons/favicon-192.png">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="PowerPlayAI for language models">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,900&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08080d;--bg-2:#0d0d15;--surface:#14141f;--surface-2:#1b1b29;--border:#262636;--ink:#f2f1f7;--muted:#a3a3b8;--faint:#77778f;
+--accent:#8b7bff;--accent-glow:rgba(139,123,255,.45);--gold:#f2c14e;--gold-glow:rgba(242,193,78,.35);--green:#4ad991;--ball:#f4f1e6;--ball-ink:#14141f;--game:#8b7bff;
+--serif:'Fraunces',Georgia,serif;--sans:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(60% 45% at 15% 0%,rgba(139,123,255,.14),transparent 60%),radial-gradient(50% 40% at 100% 15%,rgba(242,193,78,.08),transparent 55%),radial-gradient(70% 50% at 50% 110%,rgba(139,123,255,.10),transparent 60%)}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.brand .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent-glow)}
+.nav-links{display:flex;align-items:center;gap:18px;font-size:.9rem}
+.nav-links a.plain{color:var(--muted);text-decoration:none}
+.nav-links a.plain:hover{color:var(--ink)}
+@media(max-width:560px){.nav-links a.plain{display:none}}
+.nav-cta{font-weight:600;font-size:.9rem;padding:9px 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;white-space:nowrap}
+.hero{padding:44px 0 26px}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:9px;margin-bottom:20px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--accent);opacity:.6}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.3rem,7vw,4.4rem);line-height:1;letter-spacing:-.025em;margin-bottom:22px;text-wrap:balance}
+h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+.lead{font-size:clamp(1.05rem,2vw,1.22rem);color:var(--muted);max-width:56ch}
+.lead a,.prose a,.faq a,.note a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--accent)}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.55rem,3.4vw,2.2rem);letter-spacing:-.02em;line-height:1.15;margin:54px 0 16px;text-wrap:balance}
+h3{font-family:var(--serif);font-weight:600;font-size:1.15rem;margin:0 0 6px}
+.prose p{color:var(--muted);max-width:66ch;margin-bottom:14px}
+.prose p b,.prose li b{color:var(--ink);font-weight:600}
+.prose ul{color:var(--muted);max-width:66ch;margin:0 0 14px 20px}
+.prose li{margin-bottom:8px}
 
-  <nav class="nav">
-    <div class="nav-inner">
-      <a class="brand" href="index.html"><span class="dot"></span>SquatchCraft</a>
-      <ul class="nav-links">
-        <li><a href="index.html#apps">Apps</a></li>
-        <li><a href="powerplayai-proof.html">Proof</a></li>
-        <li><a href="powerplayai-methodology.html">Methodology</a></li>
-        <li><a href="/ai-lottery-number-generator/">Generator</a></li>
-        <li><a href="https://apps.apple.com/us/app/powerplayai-ai-lotto-numbers/id6737205069" class="nav-cta" target="_blank" rel="noopener">Get PowerPlayAI</a></li>
-      </ul>
-      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+/* generator */
+.gen{position:relative;background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--border);border-radius:22px;padding:24px;margin-top:22px;overflow:hidden}
+.gen::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,var(--game),transparent);opacity:.85}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{font-family:var(--sans);font-weight:600;font-size:.9rem;color:var(--muted);background:transparent;border:1px solid var(--border);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:44px}
+.tab[aria-selected="true"]{color:var(--bg);background:var(--ink);border-color:var(--ink)}
+.gen-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.gen-game{font-family:var(--serif);font-weight:600;font-size:1.5rem}
+.gen-rule{font-family:var(--mono);font-size:.76rem;color:var(--muted)}
+.lines{min-height:62px;margin:14px 0 6px}
+.line{display:flex;align-items:center;gap:10px;padding:10px 0;flex-wrap:wrap}
+.line+.line{border-top:1px dashed var(--border)}
+.balls{display:flex;gap:7px;flex-wrap:wrap}
+.ball{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:1rem;font-variant-numeric:tabular-nums;background:radial-gradient(circle at 35% 28%,#fff,var(--ball) 70%);color:var(--ball-ink);box-shadow:inset 0 -3px 6px rgba(0,0,0,.18),0 2px 5px rgba(0,0,0,.35);animation:pop .45s cubic-bezier(.2,.9,.3,1.3) both}
+.ball.special{color:#fff;background:radial-gradient(circle at 35% 28%,color-mix(in srgb,var(--game) 55%,#fff),var(--game) 75%);box-shadow:inset 0 -3px 6px rgba(0,0,0,.25),0 0 12px color-mix(in srgb,var(--game) 40%,transparent)}
+.ball.blank{background:transparent;border:1px dashed var(--border);box-shadow:none;color:var(--faint);animation:none}
+@keyframes pop{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){.ball{animation:none}html{scroll-behavior:auto}}
+@media(max-width:430px){.gen{padding:20px 16px}.ball{width:36px;height:36px;font-size:.9rem}.balls{gap:5px}}
+.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.go{font-family:var(--sans);font-weight:700;font-size:1.02rem;padding:14px 30px;border-radius:999px;border:0;cursor:pointer;background:var(--gold);color:#241a00;box-shadow:0 6px 20px var(--gold-glow);min-height:48px}
+.go:hover{transform:translateY(-1px)}
+.go:focus-visible,.tab:focus-visible,.ghost:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.ghost{font-family:var(--sans);font-weight:600;font-size:.9rem;color:var(--ink);background:transparent;border:1px solid var(--border);border-radius:999px;padding:11px 18px;cursor:pointer;min-height:44px}
+.count{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;color:var(--muted)}
+.count select{font:inherit;color:var(--ink);background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:9px 10px;min-height:44px}
+.note{font-family:var(--mono);font-size:.74rem;color:var(--faint);margin-top:16px;padding-top:14px;border-top:1px dashed var(--border);line-height:1.6}
+.note b{color:var(--muted);font-weight:500}
+
+/* app strip */
+.app{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:18px;padding:20px 22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+.app p{color:var(--muted);font-size:.95rem;max-width:46ch}
+.app p b{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.98rem;padding:13px 24px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;white-space:nowrap}
+.btn:hover{box-shadow:0 10px 30px var(--accent-glow)}
+
+/* facts + cards + table */
+.facts{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin:18px 0}
+.fact{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.fact .k{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
+.fact .v{font-family:var(--mono);font-size:1.02rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:18px}
+.card{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--game);opacity:.8}
+.card:hover{border-color:var(--faint)}
+.card p{color:var(--muted);font-size:.9rem}
+.card .mono{font-family:var(--mono);font-size:.74rem;color:var(--faint);margin-top:10px}
+.tbl{overflow-x:auto;margin-top:16px;border:1px solid var(--border);border-radius:16px}
+table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:520px}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:500;background:var(--bg-2)}
+td{color:var(--muted)}
+td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:18px}
+.step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px}
+.step .n{font-family:var(--mono);font-size:.7rem;color:var(--accent);letter-spacing:.15em;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.92rem}
+.answer{margin-top:22px;padding:22px 24px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--border));border-radius:18px;background:color-mix(in srgb,var(--gold) 6%,var(--surface))}
+.answer p{color:var(--ink);font-size:1.08rem;max-width:62ch}
+
+.scores{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:18px}
+.score{position:relative;background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--border);border-radius:20px;padding:22px;overflow:hidden}
+.score::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,var(--game),transparent);opacity:.85}
+.score-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;margin-bottom:14px}
+.row .lbl{font-size:.86rem;color:var(--muted)}
+.row .val{font-family:var(--mono);font-size:1.05rem;font-variant-numeric:tabular-nums;color:var(--ink);grid-row:1;grid-column:2}
+.row .track{grid-column:1/-1;height:8px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.row .fill{display:block;height:100%;border-radius:99px;background:var(--faint);transition:width .6s ease}
+.row .fill.enh{background:var(--gold);box-shadow:0 0 12px var(--gold-glow)}
+.row:first-of-type .val{color:var(--gold);font-size:1.5rem;font-weight:600}
+.score-n{font-family:var(--mono);font-size:.72rem;color:var(--faint);margin-top:4px}
+/* faq + final + footer */
+.faq details{border-top:1px solid var(--border);padding:16px 0}
+.faq details:last-child{border-bottom:1px solid var(--border)}
+.faq summary{cursor:pointer;font-weight:600;font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--mono);color:var(--accent)}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{color:var(--muted);max-width:66ch;margin-top:10px}
+.final{text-align:center;margin:64px 0 36px;padding:48px 24px;border:1px solid var(--border);border-radius:24px;background:radial-gradient(120% 120% at 50% 0%,rgba(139,123,255,.12),transparent 60%),var(--bg-2)}
+.final h2{font-weight:900;font-size:clamp(1.8rem,4.5vw,2.8rem);margin:0 0 12px}
+.final p{color:var(--muted);max-width:46ch;margin:0 auto 24px}
+footer{border-top:1px solid var(--border);margin-top:30px;padding:30px 0 56px;color:var(--faint);font-size:.8rem}
+footer .disc{max-width:70ch;margin-bottom:12px;line-height:1.6}
+footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+
+/* site navigation */
+.nav-links{flex-wrap:nowrap}
+@media(max-width:760px){nav{flex-wrap:wrap}.nav-links{order:3;width:100%;overflow-x:auto;gap:16px;padding-bottom:4px;-webkit-overflow-scrolling:touch}.nav-links a.plain{display:inline!important;white-space:nowrap}.nav-links .nav-cta{display:none}.nav-cta.top{display:inline-block}}
+@media(min-width:761px){.nav-cta.top{display:none}}
+.crumbs{font-family:var(--mono);font-size:.72rem;color:var(--faint);margin:6px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--ink)}
+.byline{font-family:var(--mono);font-size:.74rem;color:var(--faint);margin-top:18px}
+.byline a{color:var(--muted)}
+h2[id],h3[id]{scroll-margin-top:16px}
+.prose h3{margin:26px 0 8px}
+.prose ol{color:var(--muted);max-width:66ch;margin:0 0 14px 22px}
+.prose .wide{max-width:none}
+.answer .k{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.answer p+p{margin-top:10px}
+.answer a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--gold)}
+.toc{margin:26px 0 0;padding:16px 20px;border:1px solid var(--border);border-radius:14px;background:var(--surface);font-size:.92rem}
+.toc b{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:8px;font-weight:500}
+.toc a{color:var(--muted);text-decoration:none;display:inline-block;margin:0 16px 6px 0}
+.toc a:hover{color:var(--ink)}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+caption{caption-side:bottom;text-align:left;font-family:var(--mono);font-size:.72rem;color:var(--faint);padding:12px 16px;border-top:1px solid var(--border)}
+table.tight{min-width:0}
+@media(max-width:520px){table.tight th,table.tight td{padding:11px 10px;font-size:.86rem}table.tight td:first-child{white-space:normal}}
+.ball.sm{width:32px;height:32px;font-size:.84rem;animation:none}
+.ball.still{animation:none}
+td .balls{flex-wrap:nowrap;gap:5px}
+.latest{position:relative;background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--border);border-radius:22px;padding:24px;margin-top:22px;overflow:hidden}
+.latest::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,var(--game),transparent);opacity:.85}
+.latest .when{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-bottom:14px}
+.latest .balls{gap:9px}
+.latest .ball{width:52px;height:52px;font-size:1.2rem}
+@media(max-width:430px){.latest .ball{width:42px;height:42px;font-size:1rem}.latest .balls{gap:6px}}
+.next{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:baseline;margin-top:18px;padding-top:16px;border-top:1px dashed var(--border);font-size:.92rem;color:var(--muted)}
+.next b{color:var(--ink);font-family:var(--mono);font-weight:500}
+.grid-heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px;margin-top:18px}
+.cell{border:1px solid var(--border);border-radius:12px;padding:9px 6px;text-align:center;background:color-mix(in srgb,var(--game) calc(var(--heat)*38%),var(--surface))}
+.cell .n{font-weight:700;font-size:1.02rem;color:var(--ink)}
+.cell .c{font-family:var(--mono);font-size:.68rem;color:var(--muted)}
+.checker{margin-top:18px;padding:22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+.checker .inputs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.checker input{width:58px;min-height:48px;text-align:center;font:600 1.05rem var(--sans);color:var(--ink);background:var(--surface-2);border:1px solid var(--border);border-radius:12px}
+.checker input.sp{border-color:var(--game)}
+.checker .plus{color:var(--faint);font-family:var(--mono)}
+.checker output{display:block;color:var(--muted);font-size:.95rem;margin-top:10px;max-width:62ch}
+.checker output b{color:var(--ink)}
+.calc{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:14px 0}
+.calc label{display:block;font-size:.84rem;color:var(--muted)}
+.calc input{display:block;width:100%;margin-top:6px;min-height:48px;padding:0 12px;font:600 1.05rem var(--sans);color:var(--ink);background:var(--surface-2);border:1px solid var(--border);border-radius:12px}
+.big{font-family:var(--mono);font-size:clamp(1.3rem,4vw,2rem);color:var(--gold);font-variant-numeric:tabular-nums;margin:6px 0}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 14px;margin-top:20px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.shots figure{flex:0 0 auto;width:min(62vw,250px);scroll-snap-align:start}
+.shots img{width:100%;height:auto;border-radius:26px;border:1px solid var(--border);display:block;background:var(--surface)}
+.shots figcaption{font-size:.82rem;color:var(--muted);margin-top:10px;line-height:1.45}
+.hero-cta{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.hero-cta .sub{font-family:var(--mono);font-size:.74rem;color:var(--faint)}
+.rating{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.rating b{color:var(--gold);font-weight:500}
+.kv{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:10px 22px;margin:16px 0;font-size:.95rem}
+.kv dt{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding-top:3px}
+.kv dd{color:var(--muted)}
+.kv dd b{color:var(--ink)}
+@media(max-width:520px){.kv{grid-template-columns:1fr;gap:2px 0}.kv dd{margin-bottom:10px}}
+.terms dt{font-family:var(--serif);font-weight:600;font-size:1.08rem;color:var(--ink);margin-top:20px}
+.terms dd{color:var(--muted);max-width:66ch;margin-top:4px}
+.related{margin-top:44px}
+.related h2{margin-top:0}
+.bars{margin-top:16px}
+.bar{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center;margin-bottom:10px;font-size:.88rem;color:var(--muted)}
+.bar .t{height:10px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:99px;background:var(--gold)}
+.bar .v{font-family:var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
+/* footer */
+.fcols{display:grid;gap:26px 22px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:30px}
+.fcols h4{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:10px}
+.fcols a{display:block;color:var(--faint);text-decoration:none;font-size:.86rem;padding:4px 0}
+.fcols a:hover{color:var(--ink)}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["SoftwareApplication","MobileApplication"],"@id":"https://www.squatchcraft.com/powerplayai.html#app","name":"PowerPlayAI","alternateName":["Power Play AI","PowerPlayAI Lottery Generator"],"operatingSystem":"iOS 16.0 or later","applicationCategory":"UtilitiesApplication","description":"AI-powered lottery number generator for Powerball, Mega Millions and EuroMillions that saves every line, checks it against the real draw and keeps the full record, misses included. Includes a ticket scanner.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://www.squatchcraft.com/powerplayai.html","downloadUrl":"https://apps.apple.com/app/id6737205069","installUrl":"https://apps.apple.com/app/id6737205069","image":"https://www.squatchcraft.com/assets/icons/powerplayai.png","author":{"@type":"Organization","@id":"https://www.squatchcraft.com/#squatchcraft","name":"SquatchCraft LLC","url":"https://www.squatchcraft.com/","logo":"https://www.squatchcraft.com/assets/icons/powerplayai.png"},"publisher":{"@type":"Organization","@id":"https://www.squatchcraft.com/#squatchcraft","name":"SquatchCraft LLC","url":"https://www.squatchcraft.com/","logo":"https://www.squatchcraft.com/assets/icons/powerplayai.png"},"softwareVersion":"5.6","aggregateRating":{"@type":"AggregateRating","ratingValue":4.4,"ratingCount":57,"bestRating":5,"worstRating":1}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is PowerPlayAI?","acceptedAnswer":{"@type":"Answer","text":"PowerPlayAI is an iPhone app that makes lottery numbers for Powerball, Mega Millions and EuroMillions, saves every line, checks it against the real draw and keeps the full record, misses included. It also scans paper tickets. It's made by SquatchCraft LLC and it's free to download."}},{"@type":"Question","name":"Can PowerPlayAI predict the lottery?","acceptedAnswer":{"@type":"Answer","text":"No, and nothing can. Lottery draws are random, and every possible line has the same chance in every drawing. What the app does is make a line, remember it, check it and keep score, so you can see how its picks have really done. Here's the running count."}},{"@type":"Question","name":"Is PowerPlayAI free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The app is free to download, with two of its four engines, saved lines, sealed results, a starter ticket pack and five ticket scans a month included. A monthly subscription called Enhanced adds the Neuron and Quantum engines, unlimited scans and every pack size."}},{"@type":"Question","name":"Which lotteries does it cover?","acceptedAnswer":{"@type":"Answer","text":"Powerball and Mega Millions in the United States, and EuroMillions in Europe. The app opens on the games sold where you are, and you can switch region in Settings."}},{"@type":"Question","name":"Does the app buy tickets?","acceptedAnswer":{"@type":"Answer","text":"No. PowerPlayAI makes and tracks numbers. You buy tickets from an official lottery retailer, and the app isn't affiliated with any lottery."}},{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"No. There are no accounts and no ads, and we don't sell data. The engines run on your phone. The app does send a small amount of anonymous usage data, which you can switch off in Settings. The privacy policy lists all of it."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.squatchcraft.com/powerplayai.html#website","name":"PowerPlayAI","url":"https://www.squatchcraft.com/powerplayai.html","publisher":{"@type":"Organization","name":"SquatchCraft LLC","url":"https://www.squatchcraft.com/"}}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="PowerPlayAI">
+    <a class="brand" href="/powerplayai.html"><span class="dot"></span> PowerPlayAI</a>
+    <a class="nav-cta top" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webhome&mt=8">Get the app</a>
+    <div class="nav-links">
+      <a class="plain" href="/ai-lottery-number-generator/">Generator</a>
+      <a class="plain" href="/lottery-guides/">Guides and numbers</a>
+      <a class="plain" href="/powerplayai-how-it-works/">How it works</a>
+      <a class="plain" href="/powerplayai-proof.html">Evidence</a>
+      <a class="plain" href="/powerplayai-picks/">Published picks</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webhome&mt=8">Get the app</a>
     </div>
   </nav>
-
+  <header class="hero">
+    
+    <div class="eyebrow">iPhone and Apple Watch · free to download</div>
+    <h1>Lottery numbers that <em>keep the receipts.</em></h1>
+    <p class="lead">PowerPlayAI makes your Powerball, Mega Millions or EuroMillions line in one tap, saves it for the draw, checks it against the real numbers and keeps score. Hits and misses.</p><div class="hero-cta"><a class="btn" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webhome&mt=8">Download on the App Store</a><span class="rating"><b>4.4 out of 5</b> on the App Store · 57 ratings as of December 10, 2026</span></div>
+  </header>
   <main>
-    <section class="app-hero shell">
-      <div class="app-hero-text reveal">
-        <div class="icon-tile"><img src="assets/icons/powerplayai.png" alt="PowerPlayAI icon"></div>
-        <span class="eyebrow">Productivity · iPhone &amp; Apple Watch</span>
-        <h1 style="margin-top:18px;">AI lottery numbers. <span class="serif gradient-text">Sealed results.</span> Published receipts.</h1>
-        <p class="tagline">AI-powered number picks for Powerball, Mega Millions, and EuroMillions.</p>
-        <p class="summary">An independent, privacy-first lottery analysis app. On-device prediction, ticket scanning, draw history charts, number heatmaps, and an Enhanced Model that's been simulated against millions of real Powerball draws.</p>
-        <div class="app-hero-actions">
-          <a class="btn btn-primary btn-arrow" href="https://apps.apple.com/us/app/powerplayai-ai-lotto-numbers/id6737205069" target="_blank" rel="noopener">Get on the App Store</a>
-          <a class="btn btn-ghost" href="powerplayai-proof.html">See the proof</a>
-        </div>
-      </div>
-      <div class="app-hero-device reveal">
-        <div class="phones">
-          <div class="phone back-left"><img src="assets/screenshots/powerplayai/2.png" alt=""></div>
-          <div class="phone front"><img src="assets/screenshots/powerplayai/1.png" alt="PowerPlayAI home"></div>
-          <div class="phone back-right"><img src="assets/screenshots/powerplayai/3.png" alt=""></div>
-        </div>
-      </div>
-    </section>
 
-    <section id="features" class="shell" style="padding-top:0;">
-      <div class="section-head reveal">
-        <div class="section-head-text">
-          <span class="eyebrow">What it does</span>
-          <h2>Statistically curious, deliberately simple.</h2>
-        </div>
-      </div>
-      <div class="features">
-        <div class="feature reveal"><div class="ico">🧠</div><h3>Enhanced Model</h3><p>An on-device statistical engine — walk-forward tested on 1.98M simulated tickets against real draws. Instant picks, no cloud, no guarantees.</p></div>
-        <div class="feature reveal"><div class="ico">🎟️</div><h3>Ticket Scanner</h3><p>Snap a photo of a ticket and instantly capture and check the numbers against drawn results.</p></div>
-        <div class="feature reveal"><div class="ico">🔥</div><h3>Heatmaps &amp; history</h3><p>See which numbers run hot, which run cold, and how draws cluster over time.</p></div>
-        <div class="feature reveal"><div class="ico">👥</div><h3>Pools</h3><p>Generate multiple draws at once, share a full set with your office or family pool in a tap.</p></div>
-        <div class="feature reveal"><div class="ico">⌚</div><h3>Apple Watch</h3><p>Pick on the go and check your favorites from your wrist.</p></div>
-        <div class="feature reveal"><div class="ico">🔒</div><h3>Privacy-first</h3><p>No signup required. All prediction runs on-device.</p></div>
-      </div>
-    </section>
-
-    <section class="shell" style="padding-top:0;">
-      <div class="section-head reveal">
-        <div class="section-head-text">
-          <span class="eyebrow">Screenshots</span>
-          <h2>Inside the app.</h2>
-        </div>
-      </div>
-      <div class="shots reveal">
-        <div class="shots-track">
-          <div class="shot"><img src="assets/screenshots/powerplayai/1.png" alt="PowerPlayAI screenshot 1" loading="lazy"></div>
-          <div class="shot"><img src="assets/screenshots/powerplayai/2.png" alt="PowerPlayAI screenshot 2" loading="lazy"></div>
-          <div class="shot"><img src="assets/screenshots/powerplayai/3.png" alt="PowerPlayAI screenshot 3" loading="lazy"></div>
-          <div class="shot"><img src="assets/screenshots/powerplayai/4.png" alt="PowerPlayAI screenshot 4" loading="lazy"></div>
-          <div class="shot"><img src="assets/screenshots/powerplayai/5.png" alt="PowerPlayAI screenshot 5" loading="lazy"></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="shell" style="padding-top:0;">
-      <div class="about reveal">
-        <div>
-          <span class="eyebrow">The receipts</span>
-          <h2 style="margin-top:14px;">The Enhanced Model, tested.</h2>
-          <p>We tested the Enhanced Model against random picks on real Powerball draws and published the method and the results. Read them and judge for yourself. Lottery draws are random, and no model changes the odds of a drawing.</p>
-        </div>
-        <div>
-          <a class="btn btn-primary btn-arrow" href="powerplayai-proof.html">Read the proof</a>
-          <div style="margin-top:14px;">
-            <a href="powerplayai-methodology.html" style="color:var(--text-mute); font-size:.92rem;">Methodology</a>
-            <span style="color:var(--text-dim); margin:0 8px;">·</span>
-            <a href="powerplayai-privacy.html" style="color:var(--text-mute); font-size:.92rem;">Privacy</a>
-            <span style="color:var(--text-dim); margin:0 8px;">·</span>
-            <a href="/ai-lottery-number-generator/" style="color:var(--text-mute); font-size:.92rem;">Free number generator</a>
-            <span style="color:var(--text-dim); margin:0 8px;">·</span>
-            <a href="/can-ai-predict-lottery-numbers/" style="color:var(--text-mute); font-size:.92rem;">Can AI predict the lottery?</a>
-          </div>
-        </div>
-      </div>
-    </section>
+<h2 style="margin-top:22px">How it works</h2>
+<div class="steps">
+  <div class="step"><div class="n">01 · GET YOUR NUMBERS</div><h3>One tap, one line</h3><p>Pick a game and an engine. Two engines are free, and all four run on your phone.</p></div>
+  <div class="step"><div class="n">02 · SAVED FOR THE DRAW</div><h3>Nothing to remember</h3><p>Your line is filed under the draw it's for, with a countdown. Scan a paper ticket and it's filed too.</p></div>
+  <div class="step"><div class="n">03 · SEALED RESULT</div><h3>No spoilers</h3><p>After the draw, your result waits. Open it when you like, ball by ball, or skip the ceremony.</p></div>
+  <div class="step"><div class="n">04 · THE RECORD</div><h3>Every result stays</h3><p>Good nights and bad ones. A track record only counts if the misses are still in it.</p></div>
+</div>
+<div class="shots"><figure><img src="/assets/screenshots/powerplayai/app-home.webp" width="600" height="1305" loading="lazy" alt="PowerPlayAI on iPhone. Home: your line, the jackpot and a countdown to the draw."><figcaption>Home: your line, the jackpot and a countdown to the draw.</figcaption></figure><figure><img src="/assets/screenshots/powerplayai/app-your-numbers.webp" width="600" height="1305" loading="lazy" alt="PowerPlayAI on iPhone. Your Numbers: every line waiting on a draw."><figcaption>Your Numbers: every line waiting on a draw.</figcaption></figure><figure><img src="/assets/screenshots/powerplayai/app-reveal.webp" width="600" height="1305" loading="lazy" alt="PowerPlayAI on iPhone. Open a result when you're ready and see how each line did."><figcaption>Open a result when you're ready and see how each line did.</figcaption></figure><figure><img src="/assets/screenshots/powerplayai/app-results.webp" width="600" height="1305" loading="lazy" alt="PowerPlayAI on iPhone. Results: every draw scored, misses included."><figcaption>Results: every draw scored, misses included.</figcaption></figure><figure><img src="/assets/screenshots/powerplayai/app-packs.webp" width="600" height="1305" loading="lazy" alt="PowerPlayAI on iPhone. Ticket packs: more of the board, less repetition."><figcaption>Ticket packs: more of the board, less repetition.</figcaption></figure></div>
+<p class="note" style="border-top:0;padding-top:0;margin-top:0">Screens from PowerPlayAI 5.6 with sample lines and results.</p>
+<h2>What's inside</h2>
+<div class="cards">
+<a class="card" href="/powerplayai-how-it-works/" style="--game:var(--accent)">
+  <h3>Four engines</h3>
+  <p>Base and Random Balanced are free. Neuron and Quantum come with Enhanced. Here's what each one does.</p>
+</a>
+<a class="card" href="/lottery-ticket-scanner/" style="--game:var(--accent)">
+  <h3>Ticket scanner</h3>
+  <p>Point your camera at a ticket. The app reads every play and checks it against the draw.</p>
+</a>
+<a class="card" href="/lottery-number-coverage/" style="--game:var(--accent)">
+  <h3>Ticket packs</h3>
+  <p>Sets of lines that cover more numbers with less repetition. Coverage is arithmetic, not a forecast.</p>
+</a>
+<a class="card" href="/hot-cold-overdue-numbers/" style="--game:var(--accent)">
+  <h3>Hot, cold and overdue</h3>
+  <p>A heatmap read straight off real draw history. Interesting as history. Useless as a crystal ball.</p>
+</a>
+<a class="card" href="/powerplayai-how-it-works/#widgets" style="--game:var(--accent)">
+  <h3>Widgets and Apple Watch</h3>
+  <p>The jackpot and a live countdown on your lock screen, home screen and wrist.</p>
+</a>
+<a class="card" href="/powerplayai-privacy.html" style="--game:var(--accent)">
+  <h3>Private by design</h3>
+  <p>No account. No ads. No selling data. The engines run on your phone.</p>
+</a></div>
+<h2>Straight about the odds</h2>
+<div class="prose">
+<p>Lottery draws are random. No app changes that, this one included. An engine changes <b>which numbers you hold</b>, not how likely they are to come up.</p>
+<p>So we don't ask you to take anything on trust. We <a href="/powerplayai-proof.html">publish the benchmark</a> behind the Neuron engine, including the 106 models that lost to it. Our house picks go up on a <a href="/powerplayai-picks/">public page before every draw</a> and get scored after. And the <a href="/powerplayai-dashboard/">community results</a> show how lines made in the app have done, on good nights and bad ones.</p>
+</div>
+<h2>Free, and what Enhanced adds</h2>
+<div class="tbl"><table><caption>Enhanced is an auto-renewing monthly subscription. The App Store shows the price for your country, and you can cancel any time in your Apple account settings.</caption>
+<thead><tr><th scope="col"></th><th scope="col">Free</th><th scope="col">Enhanced subscription</th></tr></thead>
+<tbody><tr><td>Engines</td><td>Base and Random Balanced</td><td>All four, including Neuron and Quantum</td></tr>
+<tr><td>Saved lines and results</td><td>Yes, every line</td><td>Yes, every line</td></tr>
+<tr><td>Sealed results</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Ticket scans</td><td>Five a month</td><td>Unlimited</td></tr>
+<tr><td>Ticket packs</td><td>Starter pack</td><td>Every pack size</td></tr>
+<tr><td>Widgets and Apple Watch</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Ads</td><td>None</td><td>None</td></tr></tbody></table></div>
+<h2>Three games</h2>
+<div class="cards">
+<a class="card" href="/how-to-play-powerball/" style="--game:#e4342b">
+  <h3>Powerball</h3>
+  <p>5 numbers from 1 to 69 plus 1 Powerball from 1 to 26. Drawn Monday, Wednesday and Saturday.</p>
+  <div class="mono">How to play, odds and numbers</div>
+</a>
+<a class="card" href="/how-to-play-mega-millions/" style="--game:#f5b301">
+  <h3>Mega Millions</h3>
+  <p>5 numbers from 1 to 70 plus 1 Mega Ball from 1 to 24. Drawn Tuesday and Friday.</p>
+  <div class="mono">How to play, odds and numbers</div>
+</a>
+<a class="card" href="/how-to-play-euromillions/" style="--game:#3d7bff">
+  <h3>EuroMillions</h3>
+  <p>5 numbers from 1 to 50 plus 2 Lucky Stars from 1 to 12. Drawn Tuesday and Friday.</p>
+  <div class="mono">How to play, odds and numbers</div>
+</a></div>
+<h2>Try it right here</h2>
+<div class="prose"><p>Want a line this second? The <a href="/ai-lottery-number-generator/">free number generator</a> makes a random one in your browser. Curious about the math? Start with <a href="/lottery-guides/">the guides</a>: how each game works, what the odds really are, and why "hot" numbers aren't.</p></div>
+<h2 id="questions">Questions people ask about PowerPlayAI</h2><div class="faq"><details><summary>What is PowerPlayAI?</summary><p>PowerPlayAI is an iPhone app that makes lottery numbers for Powerball, Mega Millions and EuroMillions, saves every line, checks it against the real draw and keeps the full record, misses included. It also scans paper tickets. It's made by SquatchCraft LLC and it's free to download.</p></details><details><summary>Can PowerPlayAI predict the lottery?</summary><p>No, and nothing can. Lottery draws are random, and every possible line has the same chance in every drawing. What the app does is make a line, remember it, check it and keep score, so you can see how its picks have really done. <a href="/can-ai-predict-lottery-numbers/">Here's the running count</a>.</p></details><details><summary>Is PowerPlayAI free?</summary><p>Yes. The app is free to download, with two of its four engines, saved lines, sealed results, a starter ticket pack and five ticket scans a month included. A monthly subscription called Enhanced adds the Neuron and Quantum engines, unlimited scans and every pack size.</p></details><details><summary>Which lotteries does it cover?</summary><p>Powerball and Mega Millions in the United States, and EuroMillions in Europe. The app opens on the games sold where you are, and you can switch region in Settings.</p></details><details><summary>Does the app buy tickets?</summary><p>No. PowerPlayAI makes and tracks numbers. You buy tickets from an official lottery retailer, and the app isn't affiliated with any lottery.</p></details><details><summary>Do I need an account?</summary><p>No. There are no accounts and no ads, and we don't sell data. The engines run on your phone. The app does send a small amount of anonymous usage data, which you can switch off in Settings. The <a href="/powerplayai-privacy.html">privacy policy</a> lists all of it.</p></details></div>
+<div class="prose" style="margin-top:22px"><p>More answers on the <a href="/powerplayai-faq/">questions page</a>, and the plain facts on the <a href="/powerplayai-about/">fact sheet</a>.</p></div>
+  <div class="final">
+    <h2>Your next line is one tap away.</h2>
+    <p>Make it before the draw. Open the result when you're ready. Free to download on iPhone, with no account and no ads.</p>
+    <a class="btn" href="https://apps.apple.com/app/apple-store/id6737205069?pt=100346802&ct=webhome&mt=8">Download PowerPlayAI, free</a>
+  </div>
   </main>
-
-  <footer class="footer">
-    <div class="shell footer-bottom">
-      <a class="brand" href="index.html"><span class="dot"></span>SquatchCraft</a>
-      <span>© 2026 SquatchCraft LLC, All rights reserved.</span>
-    </div>
+  <footer>
+    <div class="fcols">
+<div><h4>Tools</h4><a href="/ai-lottery-number-generator/">AI number generator</a><a href="/powerball-number-generator/">Powerball generator</a><a href="/mega-millions-number-generator/">Mega Millions generator</a><a href="/euromillions-number-generator/">EuroMillions generator</a><a href="/lottery-odds-calculator/">Odds calculator</a></div>
+<div><h4>Winning numbers</h4><a href="/powerball-winning-numbers/">Powerball winning numbers</a><a href="/mega-millions-winning-numbers/">Mega Millions winning numbers</a><a href="/powerball-number-frequency/">Powerball number frequency</a><a href="/mega-millions-number-frequency/">Mega Millions number frequency</a><a href="/lottery-draw-times/">Draw days and times</a></div>
+<div><h4>Guides</h4><a href="/how-to-play-powerball/">How to play Powerball</a><a href="/how-to-play-mega-millions/">How to play Mega Millions</a><a href="/how-to-play-euromillions/">How to play EuroMillions</a><a href="/powerball-odds/">Powerball odds</a><a href="/mega-millions-odds/">Mega Millions odds</a><a href="/euromillions-odds/">EuroMillions odds</a><a href="/powerball-vs-mega-millions/">Powerball vs Mega Millions</a><a href="/can-ai-predict-lottery-numbers/">Can AI predict the lottery?</a><a href="/quick-pick-vs-choosing-your-own-numbers/">Quick pick vs your own numbers</a><a href="/hot-cold-overdue-numbers/">Hot, cold and overdue numbers</a><a href="/lottery-number-coverage/">Ticket packs and coverage</a><a href="/how-to-choose-a-lottery-app/">How to choose a lottery app</a><a href="/lottery-glossary/">Lottery glossary</a><a href="/responsible-play/">Responsible play</a><a href="/lottery-guides/">Guides and numbers</a></div>
+<div><h4>PowerPlayAI</h4><a href="/powerplayai.html">PowerPlayAI</a><a href="/powerplayai-how-it-works/">How it works</a><a href="/lottery-ticket-scanner/">Ticket scanner</a><a href="/powerplayai-faq/">Questions and answers</a><a href="/powerplayai-about/">About and fact sheet</a><a href="/powerplayai-proof.html">The evidence</a><a href="/powerplayai-methodology.html">The method</a><a href="/powerplayai-picks/">Published picks</a><a href="/powerplayai-dashboard/">Community results</a></div>
+</div>
+    <p class="disc">Not affiliated with MUSL, Powerball, Mega Millions, or EuroMillions. For entertainment. You must be of legal age to play the lottery in your jurisdiction. Lottery draws are random. No app or model changes the odds of any drawing, and generating numbers does not buy a ticket.</p>
+    <p>© SquatchCraft LLC · <a href="/">SquatchCraft</a> · <a href="/powerplayai-privacy.html">Privacy</a> · <a href="/responsible-play/">Responsible play</a> · <a href="/llms.txt">llms.txt</a></p>
   </footer>
+</div>
 
-  <script src="script.js"></script>
 </body>
 </html>
