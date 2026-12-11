@@ -3572,5 +3572,81 @@
         "specialMatch": false
       }
     ]
+  },
+  {
+    "game": "powerball",
+    "drawDate": "2026-12-09",
+    "winning": [
+      11,
+      19,
+      46,
+      47,
+      60,
+      5
+    ],
+    "picks": [
+      [
+        2,
+        13,
+        20,
+        33,
+        46,
+        12
+      ],
+      [
+        4,
+        12,
+        15,
+        48,
+        63,
+        3
+      ],
+      [
+        7,
+        18,
+        44,
+        52,
+        65,
+        15
+      ],
+      [
+        9,
+        21,
+        45,
+        55,
+        64,
+        10
+      ],
+      [
+        3,
+        14,
+        50,
+        59,
+        64,
+        23
+      ]
+    ],
+    "results": [
+      {
+        "mainMatches": 1,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      }
+    ]
   }
 ]
