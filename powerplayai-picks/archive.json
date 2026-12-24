@@ -4256,5 +4256,81 @@
         "specialMatch": false
       }
     ]
+  },
+  {
+    "game": "powerball",
+    "drawDate": "2026-12-23",
+    "winning": [
+      31,
+      41,
+      46,
+      55,
+      64,
+      19
+    ],
+    "picks": [
+      [
+        7,
+        10,
+        40,
+        53,
+        54,
+        12
+      ],
+      [
+        13,
+        35,
+        38,
+        39,
+        65,
+        26
+      ],
+      [
+        22,
+        23,
+        28,
+        33,
+        65,
+        2
+      ],
+      [
+        27,
+        39,
+        44,
+        48,
+        68,
+        14
+      ],
+      [
+        24,
+        26,
+        29,
+        49,
+        64,
+        4
+      ]
+    ],
+    "results": [
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 0,
+        "specialMatch": false
+      },
+      {
+        "mainMatches": 1,
+        "specialMatch": false
+      }
+    ]
   }
 ]
